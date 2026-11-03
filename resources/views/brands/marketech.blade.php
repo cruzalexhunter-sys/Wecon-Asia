@@ -58,7 +58,7 @@
                 <span class="sep">/</span>
                 <span>Our Brands</span>
                 <span class="sep">/</span>
-                <span class="current">Marketech APAC</span>
+                <span class="current">MARKETECH APAC</span>
             </nav>
 
             <div class="brand-hero-badge">
@@ -70,7 +70,7 @@
             </h1>
 
             <p class="brand-hero-desc">
-                Marketech APAC is the dedicated digital media and community platform spotlighting breakthrough innovations in marketing technology, digital advertising, consumer experience, and brand strategy across Southeast Asia, East Asia, South Asia, and ANZ.
+                MARKETECH APAC is the dedicated digital media and community platform spotlighting breakthrough innovations in marketing technology, digital advertising, consumer experience, and brand strategy across Southeast Asia, East Asia, South Asia, and ANZ.
             </p>
 
             <div class="brand-hero-actions">

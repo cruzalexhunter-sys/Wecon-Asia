@@ -1760,7 +1760,7 @@
             <!-- Navigation Links -->
             <ul class="nav-links" id="navLinks">
                 <li><a href="{{ route('home') }}#about" id="nav-about">About</a></li>
-                <li><a href="{{ route('brands.marketech') }}" id="nav-marketech" class="@yield('active-marketech')">Marketech APAC</a></li>
+                <li><a href="{{ route('brands.marketech') }}" id="nav-marketech" class="@yield('active-marketech')">MARKETECH APAC</a></li>
                 <li><a href="{{ route('brands.uptech') }}" id="nav-uptech" class="@yield('active-uptech')">Uptech Media</a></li>
                 <li><a href="{{ route('brands.hrforward') }}" id="nav-hrforward" class="@yield('active-hrforward')">HR Forward Asia</a></li>
                 <li><a href="#contact" id="nav-contact" class="open-contact-modal" onclick="document.getElementById('modal-contact-team').classList.add('open'); document.body.style.overflow='hidden'; return false;">Contact</a></li>
@@ -1833,7 +1833,7 @@
                         <!-- Brand 1: Marketech APAC -->
                         <details class="footer-pub-accordion">
                             <summary class="footer-pub-summary">
-                                <span>Marketech APAC</span>
+                                <span>MARKETECH APAC</span>
                                 <span class="footer-pub-chevron">&#9662;</span>
                             </summary>
                             <div class="footer-pub-content">
