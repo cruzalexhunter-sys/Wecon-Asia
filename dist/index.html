@@ -507,44 +507,81 @@
             height: 8px;
             border-radius: 50%;
         }
-        .hero-visual-wrap {
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 100%;
-            max-width: 580px;
-            margin: 0 auto;
-        }
-        .hero-visual-glow {
-            position: absolute;
-            inset: -8%;
-            background: radial-gradient(ellipse at center, rgba(18, 97, 181, 0.28) 0%, rgba(200, 150, 42, 0.12) 50%, transparent 72%);
-            filter: blur(50px);
-            z-index: 1;
-            pointer-events: none;
-            border-radius: 50%;
-        }
-        .hero-photo-card {
+        /* Hero Brand Slideshow (Logos Only, Single Display per Brand) */
+        .hero-brand-slideshow {
             position: relative;
             z-index: 2;
             width: 100%;
+            max-width: 560px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             animation: heroVisualFloat 6s ease-in-out infinite;
+            user-select: none;
         }
         @keyframes heroVisualFloat {
             0%, 100% { transform: translateY(0); }
             50% { transform: translateY(-10px); }
         }
-        .hero-photo-img {
+        .hero-slideshow-glow {
+            position: absolute;
+            inset: -12%;
+            background: radial-gradient(ellipse at center, rgba(18, 97, 181, 0.28) 0%, rgba(200, 150, 42, 0.14) 45%, transparent 72%);
+            filter: blur(55px);
+            z-index: 1;
+            pointer-events: none;
+            border-radius: 50%;
+            transition: background 0.8s ease;
+        }
+        .hero-slideshow-container {
+            position: relative;
+            z-index: 2;
             width: 100%;
+            height: 360px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-brand-slide {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transform: scale(0.94);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+            text-decoration: none;
+        }
+        .hero-brand-slide.active {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: auto;
+            z-index: 3;
+        }
+        .hero-brand-icon-wrap {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+        }
+        .hero-brand-icon-img {
+            max-width: 100%;
+            max-height: 330px;
+            width: auto;
             height: auto;
             object-fit: contain;
-            display: block;
-            filter: drop-shadow(0 20px 40px rgba(11, 43, 85, 0.22));
-            transition: transform 0.4s ease;
+            filter: drop-shadow(0 20px 38px rgba(11, 43, 85, 0.24));
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
         }
-        .hero-photo-card:hover .hero-photo-img {
-            transform: scale(1.02);
+        .hero-brand-slide:hover .hero-brand-icon-img {
+            transform: scale(1.04);
+            filter: drop-shadow(0 26px 46px rgba(11, 43, 85, 0.32));
         }
 
         /* Floating Interactive Badges on Hero */
@@ -2469,10 +2506,15 @@
             display: none;
         }
         .footer-pub-chevron {
-            font-size: 0.68rem;
-            color: #64748B;
+            font-size: 1.15rem;
+            color: #94A3B8;
             margin-left: 0.5rem;
-            transition: transform 0.2s ease, color 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+            transform-origin: center;
+            transition: transform 0.25s ease, color 0.2s ease;
         }
         .footer-pub-accordion[open] .footer-pub-chevron {
             transform: rotate(180deg);
@@ -2665,7 +2707,10 @@
                 grid-template-columns: 1fr;
                 gap: 3rem;
             }
-            .hero-visual-wrap { max-width: 500px; margin-top: 1rem; }
+            .hero-brand-slideshow { max-width: 480px; margin-top: 1.25rem; }
+            .hero-slideshow-container { height: 320px; }
+            .hero-brand-icon-wrap { height: 100%; }
+            .hero-brand-icon-img { max-height: 290px; }
             .ecosystem-grid, .award-panel.active, .insights-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
@@ -2734,7 +2779,7 @@
                 justify-content: center;
                 width: 100%;
             }
-            .ecosystem-grid, .award-panel.active, .insights-grid, .journey-grid, .about-brands-grid {
+            .ecosystem-grid, .award-panel.active, .insights-grid, .journey-grid, .about-brands-grid, .testimonials-grid, .why-grid {
                 grid-template-columns: 1fr;
             }
             .featured-stats-grid { grid-template-columns: repeat(3, 1fr); }
@@ -2746,6 +2791,9 @@
             .section-padding { padding: 4.5rem 0; }
             .container { padding: 0 1.25rem; }
             .hero-floating-badge { display: none; }
+            .hero-slideshow-container { height: 240px; }
+            .hero-brand-icon-wrap { height: 100%; }
+            .hero-brand-icon-img { max-height: 220px; }
             .event-card { flex: 0 0 310px; }
             .speaker-card { flex: 0 0 260px; }
             .featured-stats-grid { grid-template-columns: 1fr; }
@@ -2753,6 +2801,7 @@
             .wheel-grid { grid-template-columns: 1fr; }
             .about-pill-matrix { grid-template-columns: 1fr; }
             .why-grid { grid-template-columns: 1fr; }
+            .testimonials-grid { grid-template-columns: 1fr; }
         }
 
         /* ===== CONTACT TEAM MODAL (SECTION 9) ===== */
@@ -3070,13 +3119,40 @@
                 WECON Asia brings together industry leaders, organizations, professionals, and communities through events, awards, media, and meaningful business experiences.
             </p>
         </div>
-            <!-- Central Hero Graphic -->
-            <div class="hero-photo-card">
-                <img src="/images/hero-visual.png" 
-                     alt="WECON Asia Business Ecosystem" 
-                     class="hero-photo-img" 
-                     id="hero-visual-photo"
-                     onerror="this.onerror=null; this.closest('.hero-photo-card').style.display='none';">
+        <!-- Right Side: Brand Icons Slideshow (Logos Only, Single Display per Brand) -->
+        <div class="hero-brand-slideshow" id="heroBrandSlideshow">
+            <div class="hero-slideshow-glow"></div>
+
+            <div class="hero-slideshow-container" id="heroSlideshowContainer">
+                <!-- Slide 1: MarkeTech APAC -->
+                <a href="/marketech-apac" class="hero-brand-slide active" data-index="0" aria-label="MarkeTech APAC">
+                    <div class="hero-brand-icon-wrap">
+                        <img src="/images/Icons/MarkeTech Apac.png" 
+                             alt="MarkeTech APAC" 
+                             class="hero-brand-icon-img"
+                             loading="eager">
+                    </div>
+                </a>
+
+                <!-- Slide 2: UpTech Media -->
+                <a href="/uptech-media" class="hero-brand-slide" data-index="1" aria-label="UpTech Media">
+                    <div class="hero-brand-icon-wrap">
+                        <img src="/images/Icons/UpTech Media.png" 
+                             alt="UpTech Media" 
+                             class="hero-brand-icon-img"
+                             loading="eager">
+                    </div>
+                </a>
+
+                <!-- Slide 3: HR Forward Asia -->
+                <a href="/hr-forward-asia" class="hero-brand-slide" data-index="2" aria-label="HR Forward Asia">
+                    <div class="hero-brand-icon-wrap">
+                        <img src="/images/Icons/HR Forward Asia.png" 
+                             alt="HR Forward Asia" 
+                             class="hero-brand-icon-img"
+                             loading="eager">
+                    </div>
+                </a>
             </div>
         </div>
     </div>
@@ -3420,9 +3496,8 @@
                 <h4 class="footer-col-title">WECON</h4>
                 <ul class="footer-links">
                     <li><a href="#about">About WECON</a></li>
-                    <li><a href="#why-wecon">Our values and Visions</a></li>
-                    <li><a href="#why-wecon">Our Story</a></li>
-                    <li><a href="#journey" class="open-careers-modal">careers</a></li>
+                    <li><a href="/vision-mission">Our Vision & Mission</a></li>
+                    <li><a href="/our-story">Our Story</a></li>
                 </ul>
             </div>
 
@@ -4590,6 +4665,82 @@
             }
         });
     });
+
+    // 14. Hero Brand Icons Slideshow (Logos Only, Single Display per Brand)
+    (function initHeroBrandSlideshow() {
+        const slideshow = document.getElementById('heroBrandSlideshow');
+        if (!slideshow) return;
+
+        const slides = slideshow.querySelectorAll('.hero-brand-slide');
+        if (!slides.length) return;
+
+        let currentIndex = 0;
+        let slideTimer = null;
+        const autoPlayDelay = 3200;
+
+        function showSlide(index) {
+            currentIndex = (index + slides.length) % slides.length;
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === currentIndex);
+            });
+        }
+
+        function nextSlide() {
+            showSlide(currentIndex + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentIndex - 1);
+        }
+
+        function startAutoPlay() {
+            stopAutoPlay();
+            slideTimer = setInterval(nextSlide, autoPlayDelay);
+        }
+
+        function stopAutoPlay() {
+            if (slideTimer) {
+                clearInterval(slideTimer);
+                slideTimer = null;
+            }
+        }
+
+        // Pause on mouse hover for desktop
+        slideshow.addEventListener('mouseenter', stopAutoPlay);
+        slideshow.addEventListener('mouseleave', startAutoPlay);
+
+        // Touch swipe support for mobile
+        let touchStartX = 0;
+        let touchEndX = 0;
+        const swipeThreshold = 35;
+
+        slideshow.addEventListener('touchstart', function(e) {
+            touchStartX = e.changedTouches[0].screenX;
+            stopAutoPlay();
+        }, { passive: true });
+
+        slideshow.addEventListener('touchend', function(e) {
+            touchEndX = e.changedTouches[0].screenX;
+            if (touchStartX - touchEndX > swipeThreshold) {
+                nextSlide();
+            } else if (touchEndX - touchStartX > swipeThreshold) {
+                prevSlide();
+            }
+            startAutoPlay();
+        }, { passive: true });
+
+        // Pause when tab is not active
+        document.addEventListener('visibilitychange', function() {
+            if (document.hidden) {
+                stopAutoPlay();
+            } else {
+                startAutoPlay();
+            }
+        });
+
+        // Initialize autoplay
+        startAutoPlay();
+    })();
 </script>
 </body>
 </html>

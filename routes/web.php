@@ -21,9 +21,26 @@ Route::get('/events', function () {
     return redirect()->away('https://marketech-apac.com/featured-events/');
 });
 
+// Company Profile & Narrative Pages
+Route::get('/our-story', function () {
+    return view('pages.story');
+})->name('our-story');
+
+Route::get('/vision-mission', function () {
+    return view('pages.vision-mission');
+})->name('vision-mission');
+
+Route::get('/our-vision-and-mission', function () {
+    return redirect()->route('vision-mission');
+});
+
+Route::get('/story', function () {
+    return redirect()->route('our-story');
+});
+
 // Brand Ecosystem Showcase Directory & Dedicated Pages
 Route::get('/brands', function () {
-    return view('brands.index');
+    return redirect('/#about');
 })->name('brands.index');
 
 Route::get('/marketech-apac', function () {

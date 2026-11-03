@@ -1268,10 +1268,15 @@
             display: none;
         }
         .footer-pub-chevron {
-            font-size: 0.68rem;
-            color: #64748B;
+            font-size: 1.15rem;
+            color: #94A3B8;
             margin-left: 0.5rem;
-            transition: transform 0.2s ease, color 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+            transform-origin: center;
+            transition: transform 0.25s ease, color 0.2s ease;
         }
         .footer-pub-accordion[open] .footer-pub-chevron {
             transform: rotate(180deg);
@@ -1401,6 +1406,8 @@
             .brand-hero-logo-wrap::before { width: 220px; height: 220px; }
             .brand-hero-floating-logo, .brand-hero-floating-icon { max-width: 200px; max-height: 200px; margin: 0 auto; }
             .sister-grid { grid-template-columns: 1fr; }
+            .offerings-grid { grid-template-columns: 1fr; }
+            .articles-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 640px) {
@@ -1758,16 +1765,16 @@
                 <li><a href="{{ route('brands.hrforward') }}" id="nav-hrforward" class="@yield('active-hrforward')">HR Forward Asia</a></li>
                 <li><a href="#contact" id="nav-contact" class="open-contact-modal" onclick="document.getElementById('modal-contact-team').classList.add('open'); document.body.style.overflow='hidden'; return false;">Contact</a></li>
                 <li class="mobile-cta">
-                    <a href="@yield('brand-landing-url', route('home'))" target="_blank" rel="noopener noreferrer" class="nav-cta-btn">
-                        Visit Official Website &rarr;
+                    <a href="@yield('brand-landing-url', route('home'))" target="@yield('brand-landing-target', '_blank')" rel="noopener noreferrer" class="nav-cta-btn">
+                        {!! $__env->yieldContent('nav-cta-text', 'Visit Official Website &rarr;') !!}
                     </a>
                 </li>
             </ul>
 
-            <!-- Right Side CTA: Link to Brand's Landing Page -->
+            <!-- Right Side CTA: Link to Brand's Landing Page or Connected -->
             <div class="nav-cta-wrapper">
-                <a href="@yield('brand-landing-url', route('home'))" target="_blank" rel="noopener noreferrer" class="nav-cta-btn" id="nav-connected-btn">
-                    Visit Official Site &rarr;
+                <a href="@yield('brand-landing-url', route('home'))" target="@yield('brand-landing-target', '_blank')" rel="noopener noreferrer" class="nav-cta-btn" id="nav-connected-btn">
+                    {!! $__env->yieldContent('nav-cta-text', 'Visit Official Site &rarr;') !!}
                 </a>
             </div>
         </div>
@@ -1814,9 +1821,8 @@
                     <h4 class="footer-col-title">WECON</h4>
                     <ul class="footer-links">
                         <li><a href="{{ route('home') }}#about">About WECON</a></li>
-                        <li><a href="{{ route('home') }}#why-wecon">Our values and Visions</a></li>
-                        <li><a href="{{ route('home') }}#why-wecon">Our Story</a></li>
-                        <li><a href="{{ route('home') }}#journey">careers</a></li>
+                        <li><a href="{{ route('vision-mission') }}">Our Vision & Mission</a></li>
+                        <li><a href="{{ route('our-story') }}">Our Story</a></li>
                     </ul>
                 </div>
 

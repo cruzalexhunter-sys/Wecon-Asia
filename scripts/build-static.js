@@ -59,7 +59,9 @@ if (fs.existsSync(manifestPath)) {
 // Route mapping for static URLs
 const routeMap = {
     'home': '/',
-    'brands.index': '/brands',
+    'our-story': '/our-story',
+    'vision-mission': '/vision-mission',
+    'brands.index': '/#about',
     'brands.marketech': '/marketech-apac',
     'brands.uptech': '/uptech-media',
     'brands.hrforward': '/hr-forward-asia',
@@ -187,6 +189,14 @@ function renderBrandPage(brandBladePath, activeTab, brandLandingUrl) {
     const contentMatch = brandContent.match(/@section\('content'\)([\s\S]*?)@endsection/);
     const mainContent = contentMatch ? contentMatch[1] : '';
 
+    // Extract nav-cta-text
+    const ctaTextMatch = brandContent.match(/@section\('nav-cta-text',\s*['"](.*?)['"]\)/);
+    const ctaText = ctaTextMatch ? ctaTextMatch[1] : 'Visit Official Site &rarr;';
+
+    // Extract brand-landing-target
+    const targetMatch = brandContent.match(/@section\('brand-landing-target',\s*['"](.*?)['"]\)/);
+    const target = targetMatch ? targetMatch[1] : '_blank';
+
     // Inject into layout
     let result = layout;
     result = result.replace(/@yield\('title'[^)]*\)/g, title);
@@ -198,6 +208,9 @@ function renderBrandPage(brandBladePath, activeTab, brandLandingUrl) {
     result = result.replace(/@yield\('active-hrforward'\)/g, activeTab === 'hrforward' ? 'active' : '');
     result = result.replace(/@yield\('active-brands'\)/g, activeTab === 'brands' ? 'active' : '');
     result = result.replace(/@yield\('brand-landing-url'[^)]*\)/g, brandLandingUrl);
+    result = result.replace(/@yield\('brand-landing-target'[^)]*\)/g, target);
+    result = result.replace(/\{!!\s*\$__env->yieldContent\('nav-cta-text'[^)]*\)\s*!!\}/g, ctaText);
+    result = result.replace(/@yield\('nav-cta-text'[^)]*\)/g, ctaText);
     result = result.replace(/@yield\('extra-styles'\)/g, '');
     result = result.replace(/@yield\('extra-scripts'\)/g, '');
     result = result.replace(/@yield\([^)]*\)/g, '');
@@ -254,11 +267,36 @@ const hrforwardHtml = renderBrandPage(
 writePageWithAliases('hr-forward-asia', hrforwardHtml, ['brands.hrforward', 'brands/hr-forward-asia']);
 console.log('✓ Successfully generated dist/hr-forward-asia.html and aliases');
 
-// Build Brands Directory
-const brandsHtml = renderBrandPage(
-    path.join(viewsDir, 'brands', 'index.blade.php'),
-    'brands',
-    '/'
+// Build Brands Redirect to Landing Page "Who We Are" (/#about)
+const brandsRedirectHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url=/#about">
+    <link rel="canonical" href="/#about">
+    <title>Redirecting to WECON Asia...</title>
+</head>
+<body>
+    <script>window.location.replace('/#about');</script>
+</body>
+</html>`;
+writePageWithAliases('brands', brandsRedirectHtml, ['brands.index']);
+console.log('✓ Successfully generated redirect for dist/brands.html and aliases to /#about');
+
+// Build Our Story
+const storyHtml = renderBrandPage(
+    path.join(viewsDir, 'pages', 'story.blade.php'),
+    'story',
+    '/#stay-connected'
 );
-writePageWithAliases('brands', brandsHtml, ['brands.index']);
-console.log('✓ Successfully generated dist/brands.html and aliases');
+writePageWithAliases('our-story', storyHtml, ['story']);
+console.log('✓ Successfully generated dist/our-story.html and aliases');
+
+// Build Vision & Mission
+const vmHtml = renderBrandPage(
+    path.join(viewsDir, 'pages', 'vision-mission.blade.php'),
+    'vision-mission',
+    '/#stay-connected'
+);
+writePageWithAliases('vision-mission', vmHtml, ['our-vision-and-mission']);
+console.log('✓ Successfully generated dist/vision-mission.html and aliases');
