@@ -1,7 +1,7 @@
 @extends('layouts.brand')
 
-@section('title', 'Our Brands | WECON Asia Media Ecosystem')
-@section('meta-description', 'Introducing WECON Asia\'s three specialized media brands: Marketech APAC, Uptech Media, and HR Forward Asia.')
+@section('title', 'Our Brands | WECON ASIA Media Ecosystem')
+@section('meta-description', 'Introducing WECON ASIA\'s three specialized media brands: MARKETECH APAC, Uptech Media, and HR Forward Asia.')
 @section('active-brands', 'active')
 @section('brand-landing-url', route('home'))
 
@@ -318,10 +318,10 @@
 <!-- ===== SIMPLE & CLEAN HERO ===== -->
 <section class="brands-simple-hero">
     <div class="container reveal">
-        <span class="hero-kicker">WECON Asia Ecosystem</span>
+        <span class="hero-kicker">WECON ASIA Ecosystem</span>
         <h1 class="hero-heading">Introducing Our Three Media Brands</h1>
         <p class="hero-subheading">
-            WECON Asia operates three specialized publications connecting marketing, technology, and human capital leaders across the Asia-Pacific region.
+            WECON ASIA operates three specialized publications connecting marketing, technology, and human capital leaders across the Asia-Pacific region.
         </p>
     </div>
 </section>
@@ -338,7 +338,7 @@
                 <!-- Header with Logo and Designated Color Tag -->
                 <div class="card-head-area">
                     <div class="brand-logo-holder">
-                        <img src="{{ asset('images/marketech-logo.png') }}" alt="Marketech APAC Logo">
+                        <img src="{{ asset('images/marketech-logo.png') }}" alt="MARKETECH APAC Logo">
                     </div>
                     <span class="brand-designated-tag">
                         <span class="tag-dot"></span>
@@ -408,7 +408,7 @@
                         <ul class="item-pill-list">
                             <li class="item-pill"><span class="bullet-accent">&#8226;</span> APAC Consumer Engagement & Loyalty Reports</li>
                             <li class="item-pill"><span class="bullet-accent">&#8226;</span> Cookieless Era & First-Party Data Benchmark Studies</li>
-                            <li class="item-pill"><span class="bullet-accent">&#8226;</span> Daily Marketing, MarTech, Platforms & SME Insights</li>
+                            <li class="item-pill"><span class="bullet-accent">&#8226;</span> Daily Marketing, Technology, Platforms & SME Insights</li>
                         </ul>
                     </div>
 
@@ -501,7 +501,7 @@
                         <ul class="item-pill-list">
                             <li class="item-pill"><span class="bullet-accent">&#8226;</span> State of Enterprise AI Adoption in APAC Report</li>
                             <li class="item-pill"><span class="bullet-accent">&#8226;</span> Zero-Trust Security & Ransomware Defense Benchmarks</li>
-                            <li class="item-pill"><span class="bullet-accent">&#8226;</span> Daily Verified Coverage: Cloud, Fintech, CX & Data</li>
+                            <li class="item-pill"><span class="bullet-accent">&#8226;</span> Daily Coverage: AI, Cybersecurity, CX, Data, E-commerce & Fintech</li>
                         </ul>
                     </div>
 
@@ -594,7 +594,7 @@
                         <ul class="item-pill-list">
                             <li class="item-pill"><span class="bullet-accent">&#8226;</span> Pan-Asian Salary, Compensation & Benefits Benchmarks</li>
                             <li class="item-pill"><span class="bullet-accent">&#8226;</span> APAC Hybrid Workplace Sentiment & Productivity Surveys</li>
-                            <li class="item-pill"><span class="bullet-accent">&#8226;</span> Daily Reporting on Talent, HRIS Tech & Leadership</li>
+                            <li class="item-pill"><span class="bullet-accent">&#8226;</span> Daily Reporting: Talent Development, Leadership, Employee Experience, Total Rewards, HR Tech, Recruitment & Legal Landscape</li>
                         </ul>
                     </div>
 
@@ -618,13 +618,13 @@
 <section style="background: #FFFFFF; border-top: 1px solid var(--border); padding: 3rem 2rem; text-align: center;">
     <div style="max-width: 760px; margin: 0 auto;" class="reveal">
         <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--navy); margin-bottom: 0.5rem;">
-            Part of the WECON Asia Media Group
+            Part of the WECON ASIA Media Group
         </h3>
         <p style="font-size: 0.95rem; color: var(--text-body); line-height: 1.6; margin-bottom: 1.25rem;">
             Empowering modern business organizations across marketing, technology, and workforce strategy.
         </p>
         <a href="{{ route('home') }}#final-cta" style="display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.65rem 1.65rem; border-radius: 9999px; font-size: 0.88rem; font-weight: 600; color: var(--navy); background: #FFFFFF; border: 1.5px solid var(--border); text-decoration: none;">
-            Contact WECON Team &rarr;
+            Contact WECON ASIA Team &rarr;
         </a>
     </div>
 </section>

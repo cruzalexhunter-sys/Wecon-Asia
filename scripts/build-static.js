@@ -66,7 +66,8 @@ const routeMap = {
     'brands.uptech': '/uptech-media',
     'brands.hrforward': '/hr-forward-asia',
     'contact.submit': '/api/contact',
-    'newsletter.subscribe': '/api/newsletter'
+    'newsletter.subscribe': '/api/newsletter',
+    'interest.submit': '/api/interest'
 };
 
 function cleanBladeSyntax(html) {
@@ -94,7 +95,7 @@ function cleanBladeSyntax(html) {
     // 5. Replace auth/route blocks with static explore button
     const authRegex = /@if\s*\(Route::has\('login'\)\)[\s\S]*?@endif/g;
     html = html.replace(authRegex, () => {
-        return '<a href="#insights" class="nav-cta-btn" id="nav-explore-btn">Explore WECON <span class="cta-arrow">&rarr;</span></a>';
+        return '<a href="#insights" class="nav-cta-btn" id="nav-explore-btn">Explore WECON ASIA <span class="cta-arrow">&rarr;</span></a>';
     });
 
     // 6. Replace route and URL helpers
@@ -175,11 +176,11 @@ function renderBrandPage(brandBladePath, activeTab, brandLandingUrl) {
 
     // Extract title
     const titleMatch = brandContent.match(/@section\('title',\s*['"](.*?)['"]\)/);
-    const title = titleMatch ? titleMatch[1].replace(/\\'/g, "'") : 'WECON Asia';
+    const title = titleMatch ? titleMatch[1].replace(/\\'/g, "'") : 'WECON ASIA';
 
     // Extract meta-description
     const metaMatch = brandContent.match(/@section\('meta-description',\s*['"](.*?)['"]\)/);
-    const metaDesc = metaMatch ? metaMatch[1].replace(/\\'/g, "'") : 'WECON Asia Media Ecosystem';
+    const metaDesc = metaMatch ? metaMatch[1].replace(/\\'/g, "'") : 'WECON ASIA Media Ecosystem';
 
     // Extract brand-tokens
     const tokensMatch = brandContent.match(/@section\('brand-tokens'\)([\s\S]*?)@endsection/);
@@ -191,11 +192,15 @@ function renderBrandPage(brandBladePath, activeTab, brandLandingUrl) {
 
     // Extract nav-cta-text
     const ctaTextMatch = brandContent.match(/@section\('nav-cta-text',\s*['"](.*?)['"]\)/);
-    const ctaText = ctaTextMatch ? ctaTextMatch[1] : 'Visit Official Site &rarr;';
+    const ctaText = ctaTextMatch ? ctaTextMatch[1] : 'Visit Official Site';
 
     // Extract brand-landing-target
     const targetMatch = brandContent.match(/@section\('brand-landing-target',\s*['"](.*?)['"]\)/);
     const target = targetMatch ? targetMatch[1] : '_blank';
+
+    // Extract brand-contact-title
+    const contactTitleMatch = brandContent.match(/@section\('brand-contact-title',\s*['"](.*?)['"]\)/);
+    const contactTitle = contactTitleMatch ? contactTitleMatch[1] : 'Connect with WECON ASIA TEAM';
 
     // Inject into layout
     let result = layout;
@@ -207,8 +212,9 @@ function renderBrandPage(brandBladePath, activeTab, brandLandingUrl) {
     result = result.replace(/@yield\('active-uptech'\)/g, activeTab === 'uptech' ? 'active' : '');
     result = result.replace(/@yield\('active-hrforward'\)/g, activeTab === 'hrforward' ? 'active' : '');
     result = result.replace(/@yield\('active-brands'\)/g, activeTab === 'brands' ? 'active' : '');
-    result = result.replace(/@yield\('brand-landing-url'[^)]*\)/g, brandLandingUrl);
+    result = result.replace(/@yield\('brand-landing-url'(?:,\s*route\([^)]*\)|,[^)]*)?\)/g, brandLandingUrl);
     result = result.replace(/@yield\('brand-landing-target'[^)]*\)/g, target);
+    result = result.replace(/@yield\('brand-contact-title'[^)]*\)/g, contactTitle);
     result = result.replace(/\{!!\s*\$__env->yieldContent\('nav-cta-text'[^)]*\)\s*!!\}/g, ctaText);
     result = result.replace(/@yield\('nav-cta-text'[^)]*\)/g, ctaText);
     result = result.replace(/@yield\('extra-styles'\)/g, '');
@@ -274,7 +280,7 @@ const brandsRedirectHtml = `<!DOCTYPE html>
     <meta charset="utf-8">
     <meta http-equiv="refresh" content="0; url=/#about">
     <link rel="canonical" href="/#about">
-    <title>Redirecting to WECON Asia...</title>
+    <title>Redirecting to WECON ASIA...</title>
 </head>
 <body>
     <script>window.location.replace('/#about');</script>

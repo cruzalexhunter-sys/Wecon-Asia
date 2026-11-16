@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="WECON is an Asia-Pacific media, events, awards, and business information ecosystem connecting ideas, industry leaders, and transformative opportunities.">
-    <title>WECON | Connecting Ideas, People, and Opportunities</title>
+    <meta name="description" content="WECON ASIA is an Asia-Pacific media, events, awards, and business information ecosystem connecting ideas, industry leaders, and transformative opportunities.">
+    <title>WECON ASIA | Connecting Ideas, People, and Opportunities</title>
     <meta name="csrf-token" content="">
     
     <!-- Fonts -->
@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="/assets/app-CIy5YROm.css">
+    <link rel="stylesheet" href="/assets/app-D5zPh8z1.css">
     <script type="module" src="/assets/app-DMsN-rLE.js"></script>
 
     <style>
@@ -872,14 +872,17 @@
             transition: height 0.3s ease;
         }
         .about-brand-card.brand-marketech::before { background: linear-gradient(90deg, #DC2626, #EF4444); }
-        .about-brand-card.brand-uptech::before { background: linear-gradient(90deg, var(--blue), #38bdf8); }
-        .about-brand-card.brand-hrforward::before { background: linear-gradient(90deg, #059669, #10B981); }
+        .about-brand-card.brand-uptech::before { background: linear-gradient(90deg, #0D9488, #14B8A6); }
+        .about-brand-card.brand-hrforward::before { background: linear-gradient(90deg, #C06C44, #D77C50); }
 
         .about-brand-card:hover {
             transform: translateY(-6px);
             box-shadow: 0 20px 45px -8px rgba(11, 43, 85, 0.14);
             border-color: rgba(18, 97, 181, 0.25);
         }
+        .about-brand-card.brand-marketech:hover { border-color: rgba(220, 38, 38, 0.35); }
+        .about-brand-card.brand-uptech:hover { border-color: rgba(13, 148, 136, 0.35); }
+        .about-brand-card.brand-hrforward:hover { border-color: rgba(192, 108, 68, 0.35); }
         .about-brand-card:hover::before {
             height: 6px;
         }
@@ -2029,14 +2032,35 @@
             font-family: Georgia, serif;
             opacity: 0.7;
         }
-        .testimonial-badge {
-            font-size: 0.72rem;
-            font-weight: 700;
-            color: var(--blue);
-            background: var(--blue-subtle);
-            padding: 0.35rem 0.75rem;
-            border-radius: 9999px;
-            letter-spacing: 0.02em;
+        .testimonial-card.brand-marketech:hover { border-color: rgba(220, 38, 38, 0.35); }
+        .testimonial-card.brand-uptech:hover { border-color: rgba(13, 148, 136, 0.35); }
+        .testimonial-card.brand-hrforward:hover { border-color: rgba(192, 108, 68, 0.35); }
+
+        .testimonial-badge.badge-marketech {
+            color: #DC2626;
+            background: rgba(220, 38, 38, 0.09);
+            border: 1px solid rgba(220, 38, 38, 0.22);
+        }
+        .testimonial-quote-mark.quote-marketech {
+            color: #DC2626;
+        }
+
+        .testimonial-badge.badge-uptech {
+            color: #0D9488;
+            background: rgba(13, 148, 136, 0.09);
+            border: 1px solid rgba(13, 148, 136, 0.22);
+        }
+        .testimonial-quote-mark.quote-uptech {
+            color: #0D9488;
+        }
+
+        .testimonial-badge.badge-hrforward {
+            color: #C06C44;
+            background: rgba(192, 108, 68, 0.1);
+            border: 1px solid rgba(192, 108, 68, 0.24);
+        }
+        .testimonial-quote-mark.quote-hrforward {
+            color: #C06C44;
         }
         .testimonial-text {
             font-size: 0.95rem;
@@ -2075,12 +2099,27 @@
         #modal-interest .modal-container {
             max-width: 640px;
             max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            overflow: hidden;
+        }
+        .interest-modal-header {
+            padding: 2.25rem 3.5rem 1.25rem 2.25rem;
+            flex-shrink: 0;
+            background: #FFFFFF;
+            position: relative;
+            z-index: 5;
+            border-bottom: 1px solid var(--border-light, #F1F5F9);
+        }
+        .interest-modal-body {
+            padding: 1.5rem 2.25rem 2rem;
             overflow-y: auto;
-            padding: 2.25rem 2.25rem 2rem;
+            flex: 1;
             scrollbar-width: none !important;
             -ms-overflow-style: none !important;
         }
-        #modal-interest .modal-container::-webkit-scrollbar {
+        .interest-modal-body::-webkit-scrollbar {
             display: none !important;
             width: 0 !important;
             height: 0 !important;
@@ -2108,7 +2147,7 @@
             letter-spacing: 0.05em;
         }
         .interest-modal-group label .req {
-            color: var(--red, #EF4444);
+            color: var(--blue, #1261B5);
             margin-left: 2px;
         }
         .interest-modal-input {
@@ -2156,48 +2195,135 @@
             cursor: pointer;
             border-radius: 4px;
         }
+        .testimonial-badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--blue);
+            background: var(--blue-subtle);
+            padding: 0.35rem 0.75rem;
+            border-radius: 9999px;
+            letter-spacing: 0.02em;
+        }
+        .interest-brand-checkgrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.65rem;
+        }
+        .interest-brand-checkitem {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.65rem 0.85rem;
+            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            background: #F8FAFC;
+            cursor: pointer;
+            transition: border-color 0.2s ease;
+            user-select: none;
+        }
+        .interest-brand-checkitem:hover {
+            border-color: #CBD5E1;
+        }
+        .interest-brand-checkitem input[type="checkbox"] {
+            margin: 0;
+            width: 16px;
+            height: 16px;
+            accent-color: var(--blue, #1261B5);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .brand-check-title {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--navy);
+            flex: 1;
+        }
         .interest-modal-submit-wrap {
             display: flex;
             flex-direction: column;
             gap: 0.55rem;
-            margin-top: 0.25rem;
+            margin-top: 0.35rem;
         }
-        .interest-btn-disabled {
+        .btn-submit-interest {
             width: 100%;
-            padding: 0.95rem 1.5rem;
+            padding: 0.85rem 1.5rem;
             border-radius: 12px;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 700;
             font-family: inherit;
-            border: 1.5px solid #CBD5E1;
-            background: #E2E8F0;
-            color: #64748B;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.6rem;
-            cursor: not-allowed !important;
-            pointer-events: none !important;
-            opacity: 0.75;
-            user-select: none;
-            box-shadow: none;
+            gap: 0.5rem;
+            background: var(--blue, #1261B5);
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            transition: all 0.22s ease;
+            box-shadow: 0 4px 14px rgba(18, 97, 181, 0.2);
         }
-        .interest-form-notice {
-            font-size: 0.8rem;
-            color: var(--text-muted);
+        .btn-submit-interest:hover {
+            background: var(--navy, #0B2B55);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(11, 43, 85, 0.25);
+        }
+        .btn-submit-interest:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .interest-status-banner {
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
             text-align: center;
-            font-style: italic;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.35rem;
+        }
+        .interest-status-banner.success {
+            background: #EFF6FF;
+            color: #1261B5;
+            border: 1px solid #BFDBFE;
+        }
+        .interest-status-banner.error {
+            background: #F8FAFC;
+            color: #0F172A;
+            border: 1px solid #CBD5E1;
         }
 
         @media (max-width: 600px) {
+            .modal-overlay {
+                padding: 0.75rem;
+            }
+            #modal-interest .modal-container {
+                max-height: 94vh;
+                width: 100%;
+                margin: 0;
+            }
+            .interest-modal-header {
+                padding: 1.25rem 3rem 0.85rem 1.15rem;
+            }
+            .interest-modal-header .modal-title {
+                font-size: 1.35rem;
+            }
+            .interest-modal-header .modal-subtitle {
+                font-size: 0.82rem;
+            }
+            .interest-modal-body {
+                padding: 1rem 1.15rem 1.5rem;
+            }
+            .modal-close-btn {
+                top: 14px;
+                right: 14px;
+                width: 32px;
+                height: 32px;
+            }
             .interest-modal-row {
                 grid-template-columns: 1fr;
             }
             .interest-modal-checkgrid {
+                grid-template-columns: 1fr;
+            }
+            .interest-brand-checkgrid {
                 grid-template-columns: 1fr;
             }
         }
@@ -2651,6 +2777,7 @@
             font-size: 1.25rem;
             cursor: pointer;
             transition: all 0.2s ease;
+            z-index: 20;
         }
         .modal-close-btn:hover {
             background: var(--navy);
@@ -2885,7 +3012,7 @@
             gap: 0.3rem;
             font-size: 0.74rem;
             font-weight: 600;
-            color: #E11D48;
+            color: #1261B5;
             text-decoration: none;
             transition: color 0.2s;
         }
@@ -2900,23 +3027,51 @@
         }
         .contact-chat-icons {
             display: flex;
-            gap: 0.45rem;
+            align-items: center;
+            gap: 0.5rem;
         }
         .chat-icon-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 24px;
-            height: 24px;
+            width: 26px;
+            height: 26px;
             border-radius: 50%;
             background: #F1F5F9;
-            color: #0B2B55;
-            font-size: 0.68rem;
+            color: #334155;
             text-decoration: none;
-            transition: all 0.2s;
+            transition: all 0.2s ease;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
         }
-        .chat-icon-btn:hover {
-            transform: scale(1.1);
+        .chat-icon-btn svg {
+            display: block;
+        }
+        .chat-icon-btn.chat-icon-phone {
+            background: #EFF6FF;
+            color: #1D4ED8;
+        }
+        .chat-icon-btn.chat-icon-phone:hover {
+            background: #1D4ED8;
+            color: #FFFFFF;
+            transform: scale(1.12);
+        }
+        .chat-icon-btn.chat-icon-viber {
+            background: #F5F3FF;
+            color: #7360F2;
+        }
+        .chat-icon-btn.chat-icon-viber:hover {
+            background: #7360F2;
+            color: #FFFFFF;
+            transform: scale(1.12);
+        }
+        .chat-icon-btn.chat-icon-whatsapp {
+            background: #ECFDF5;
+            color: #16A34A;
+        }
+        .chat-icon-btn.chat-icon-whatsapp:hover {
+            background: #25D366;
+            color: #FFFFFF;
+            transform: scale(1.12);
         }
         .contact-email-dept {
             font-size: 0.73rem;
@@ -2986,6 +3141,52 @@
             padding: 0.4rem 0.65rem;
             line-height: 1.35;
         }
+        .contact-brands-group {
+            margin: 0.1rem 0 0.05rem;
+        }
+        .contact-brands-label {
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #0F172A;
+            margin-bottom: 0.3rem;
+        }
+        .contact-brands-checkgrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.45rem;
+        }
+        .contact-brand-checkitem {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.4rem 0.55rem;
+            border: 1px solid #CBD5E1;
+            border-radius: 6px;
+            background: #F8FAFC;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: #1E293B;
+            cursor: pointer;
+            transition: border-color 0.2s, background-color 0.2s;
+            user-select: none;
+        }
+        .contact-brand-checkitem:hover {
+            border-color: #1261B5;
+            background: #EFF6FF;
+        }
+        .contact-brand-checkitem:has(input:checked) {
+            border-color: #1261B5;
+            background: #EFF6FF;
+            color: #0B2B55;
+        }
+        .contact-brand-checkitem input[type="checkbox"] {
+            width: 13px;
+            height: 13px;
+            margin: 0;
+            accent-color: #1261B5;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
         .contact-consent-quote {
             font-size: 0.66rem;
             color: #475569;
@@ -3006,7 +3207,7 @@
             width: 13px;
             height: 13px;
             cursor: pointer;
-            accent-color: #E11D48;
+            accent-color: #1261B5;
             flex-shrink: 0;
         }
         .contact-consent-label a {
@@ -3022,7 +3223,7 @@
         }
         .btn-submit-contact-red {
             width: 100%;
-            background: #DC2626;
+            background: #1261B5;
             color: #FFFFFF;
             font-size: 0.86rem;
             font-weight: 700;
@@ -3034,7 +3235,7 @@
             transition: background 0.2s ease, transform 0.1s;
         }
         .btn-submit-contact-red:hover {
-            background: #B91C1C;
+            background: #0B2B55;
         }
         .contact-form-status {
             padding: 0.5rem 0.75rem;
@@ -3061,6 +3262,7 @@
         }
         @media (max-width: 600px) {
             .contact-form-row { grid-template-columns: 1fr; }
+            .contact-brands-checkgrid { grid-template-columns: 1fr; }
             .contact-team-modal-container { padding: 1.25rem 1rem; }
         }
     </style>
@@ -3074,7 +3276,7 @@
 <nav id="navbar" role="navigation" aria-label="Main Navigation">
     <div class="nav-container">
         <!-- Logo Lockup -->
-        <a href="#hero" class="nav-logo" aria-label="WECON Home">
+        <a href="#hero" class="nav-logo" aria-label="WECON ASIA Home">
             <img src="/images/WECON ASIA (2LINE)_Horizontal_Coloured.png" alt="WECON ASIA" class="nav-logo-img" onerror="this.style.display='none'">
         </a>
 
@@ -3091,7 +3293,6 @@
             <li><a href="/marketech-apac" id="nav-marketech">MARKETECH APAC</a></li>
             <li><a href="/uptech-media" id="nav-uptech">Uptech Media</a></li>
             <li><a href="/hr-forward-asia" id="nav-hrforward">HR Forward Asia</a></li>
-            <li><a href="#contact" id="nav-contact" class="open-contact-modal" onclick="document.getElementById('modal-contact-team').classList.add('open'); document.body.style.overflow='hidden'; return false;">Contact</a></li>
             <li class="mobile-cta">
                 <a href="#stay-connected" class="nav-cta-btn">Stay Connected <span class="cta-arrow">&rarr;</span></a>
             </li>
@@ -3116,7 +3317,7 @@
                 Connecting Ideas, <span class="highlight">People</span>, and Opportunities
             </h1>
             <p class="hero-desc">
-                WECON Asia brings together industry leaders, organizations, professionals, and communities through events, awards, media, and meaningful business experiences.
+                WECON ASIA brings together industry leaders, organizations, professionals, and communities through events, awards, media, and meaningful business experiences.
             </p>
         </div>
         <!-- Right Side: Brand Icons Slideshow (Logos Only, Single Display per Brand) -->
@@ -3124,11 +3325,11 @@
             <div class="hero-slideshow-glow"></div>
 
             <div class="hero-slideshow-container" id="heroSlideshowContainer">
-                <!-- Slide 1: MarkeTech APAC -->
-                <a href="/marketech-apac" class="hero-brand-slide active" data-index="0" aria-label="MarkeTech APAC">
+                <!-- Slide 1: MARKETECH APAC -->
+                <a href="/marketech-apac" class="hero-brand-slide active" data-index="0" aria-label="MARKETECH APAC">
                     <div class="hero-brand-icon-wrap">
                         <img src="/images/Icons/MarkeTech Apac.png" 
-                             alt="MarkeTech APAC" 
+                             alt="MARKETECH APAC" 
                              class="hero-brand-icon-img"
                              loading="eager">
                     </div>
@@ -3177,7 +3378,7 @@
                     More Than Media.<br><span class="accent-red">A Connected Business Ecosystem.</span>
                 </h2>
                 <p class="about-text">
-                    WECON Asia Media Group, Inc. is a forward-thinking business media, events, and industry intelligence ecosystem that connects enterprise leaders, innovators, and professionals across Asia Pacific. Through premier conferences, prestigious awards, insightful editorial coverage, and curated networking, we shape industries and catalyze growth.
+                    WECON ASIA Media Group, Inc. is a forward-thinking business media, events, and industry intelligence ecosystem that connects enterprise leaders, innovators, and professionals across Asia Pacific. Through premier conferences, prestigious awards, insightful editorial coverage, and curated networking, we shape industries and catalyze growth.
                 </p>
             </div>
 
@@ -3186,34 +3387,34 @@
                 <div class="about-slideshow-container" id="about-photo-slider">
                     <div class="about-slides-track" id="about-photo-track">
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/1-whats-next-in-marketing.png" alt="WECON Asia Event 1" class="about-slide-img" loading="eager" />
+                            <img src="/images/events/marketech/1-whats-next-in-marketing.png" alt="WECON ASIA Event 1" class="about-slide-img" loading="eager" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/2-retail-ecommerce-innovation.png" alt="WECON Asia Event 2" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/2-retail-ecommerce-innovation.png" alt="WECON ASIA Event 2" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/3-digital-experience-asia.png" alt="WECON Asia Event 3" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/3-digital-experience-asia.png" alt="WECON ASIA Event 3" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/4-advertising-summit-asia.png" alt="WECON Asia Event 4" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/4-advertising-summit-asia.png" alt="WECON ASIA Event 4" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/5-next-awards.png" alt="WECON Asia Event 5" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/5-next-awards.png" alt="WECON ASIA Event 5" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/6-empowered-women-awards.png" alt="WECON Asia Event 6" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/6-empowered-women-awards.png" alt="WECON ASIA Event 6" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/7-marketing-technology-awards.png" alt="WECON Asia Event 7" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/7-marketing-technology-awards.png" alt="WECON ASIA Event 7" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/8-advertising-awards-asia-pacific.png" alt="WECON Asia Event 8" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/8-advertising-awards-asia-pacific.png" alt="WECON ASIA Event 8" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/9-content-marketing-awards.png" alt="WECON Asia Event 9" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/9-content-marketing-awards.png" alt="WECON ASIA Event 9" class="about-slide-img" loading="lazy" />
                         </div>
                         <div class="about-photo-slide">
-                            <img src="/images/events/marketech/10-retail-ecommerce-excellence-awards.png" alt="WECON Asia Event 10" class="about-slide-img" loading="lazy" />
+                            <img src="/images/events/marketech/10-retail-ecommerce-excellence-awards.png" alt="WECON ASIA Event 10" class="about-slide-img" loading="lazy" />
                         </div>
                     </div>
                 </div>           
@@ -3281,7 +3482,7 @@
 <section id="why-wecon" class="section-padding">
     <div class="container">
         <div class="section-header reveal">
-            <h2 class="section-title">Why Engage with WECON?</h2>
+            <h2 class="section-title">Why Engage with WECON ASIA?</h2>
             <p class="section-desc">
                 Through our specialized brands, we connect industries, empower professionals, and create opportunities for businesses to thrive across Asia.
             </p>
@@ -3293,7 +3494,7 @@
                 <div class="why-step">01</div>
                 <h3 class="why-title">Industry Connections</h3>
                 <p class="why-desc">
-                   Connect with industry leaders, decision-makers, and professionals through Marketech APAC, UpTech Media, and HR Forward Asia, creating opportunities for networking, collaboration, and meaningful business relationships.
+                   Connect with industry leaders, decision-makers, and professionals through MARKETECH APAC, UpTech Media, and HR Forward Asia, creating opportunities for networking, collaboration, and meaningful business relationships.
                 </p>
                 <span class="why-tag">&#x2714; INDUSTRY NETWORKING</span>
             </div>
@@ -3303,7 +3504,7 @@
                 <div class="why-step">02</div>
                 <h3 class="why-title">Knowledge & Insights</h3>
                 <p class="why-desc">
-                   Gain valuable insights, explore emerging trends, and learn from industry experts through the conferences, media platforms, and professional communities developed by Marketech APAC, UpTech Media, and HR Forward Asia.
+                   Gain valuable insights, explore emerging trends, and learn from industry experts through the conferences, media platforms, and professional communities developed by MARKETECH APAC, UpTech Media, and HR Forward Asia.
                 </p>
                 <span class="why-tag">&#x2714; INDUSTRY INTELLIGENCE</span>
             </div>
@@ -3313,7 +3514,7 @@
                 <div class="why-step">03</div>
                 <h3 class="why-title">Engagement & Recognition</h3>
                 <p class="why-desc">
-                    Participate in industry conferences, contribute to professional discussions, and celebrate achievements through the events and awards opportunities offered by our brands, including Marketech APAC, UpTech Media, and HR Forward Asia.
+                    Participate in industry conferences, contribute to professional discussions, and celebrate achievements through the events and awards opportunities offered by our brands, including MARKETECH APAC, UpTech Media, and HR Forward Asia.
                 </p>
                 <span class="why-tag">&#x2714; ACTIVE PARTICIPATION</span>
             </div>
@@ -3323,7 +3524,7 @@
                 <div class="why-step">04</div>
                 <h3 class="why-title">Business Growth</h3>
                 <p class="why-desc">
-                  Strengthen your brand presence, build strategic partnerships, and explore new business opportunities by engaging with the audiences and industry networks connected through Marketech APAC, UpTech Media, and HR Forward Asia.
+                  Strengthen your brand presence, build strategic partnerships, and explore new business opportunities by engaging with the audiences and industry networks connected through MARKETECH APAC, UpTech Media, and HR Forward Asia.
                 </p>
                 <span class="why-tag">&#x2714; STRATEGIC GROWTH</span>
             </div>
@@ -3343,61 +3544,60 @@
         <div class="section-header reveal">
             <h2 class="section-title">Let&rsquo;s Stay Connected</h2>
             <p class="section-desc">
-                Tell us about your organization&rsquo;s goals and interests. Whether you are seeking delegate passes, exploring award nominations, or seeking thought leadership partnerships, our team will connect you with the most relevant WECON initiatives.
+                Tell us about your organization&rsquo;s goals and interests across our three specialized publications. Whether you are seeking thought leadership collaborations, award nominations, summit passes, or sharing executive insights, our team will connect you with the most relevant WECON ASIA initiatives.
             </p>
         </div>
 
-        <!-- 1. Conference Testimonials Grid -->
-        <!-- NOTE: Confirmed attendee testimonials can be dropped in here once finalized -->
+        <!-- 1. Conference & Publication Testimonials Grid -->
         <div class="testimonials-grid">
-            <!-- Testimonial 1 -->
-            <div class="testimonial-card reveal" style="transition-delay: 0.05s">
+            <!-- Testimonial 1: MARKETECH APAC (MA) -->
+            <div class="testimonial-card brand-marketech reveal" style="transition-delay: 0.05s">
                 <div class="testimonial-top">
                     <div class="testimonial-badge-wrap">
-                        <span class="testimonial-quote-mark">&ldquo;</span>
-                        <span class="testimonial-badge">HR Leaders Summit APAC</span>
+                        <span class="testimonial-quote-mark quote-marketech">&ldquo;</span>
+                        <span class="testimonial-badge badge-marketech">MARKETECH APAC</span>
                     </div>
                     <p class="testimonial-text">
-                        &ldquo;WECON delivers one of the rare conference settings in the Asia-Pacific where candid, actionable case studies take priority over generic theory. The peer exchanges with enterprise HR executives directly informed our talent strategy.&rdquo;
+                        &ldquo;MARKETECH APAC has become our indispensable compass for marketing technology and brand innovation across Asia-Pacific. From exclusive CMO conversations to high-impact marketing summits and prestigious regional awards, their reporting directly informs our omnichannel growth strategies.&rdquo;
                     </p>
                 </div>
                 <div class="testimonial-author">
-                    <span class="testimonial-role">Chief People Officer</span>
-                    <span class="testimonial-org">Regional Financial & Banking Group</span>
+                    <span class="testimonial-role">Regional Marketing &amp; Growth Director</span>
+                    <span class="testimonial-org">Consumer Brands Alliance APAC</span>
                 </div>
             </div>
 
-            <!-- Testimonial 2 -->
-            <div class="testimonial-card reveal" style="transition-delay: 0.12s">
+            <!-- Testimonial 2: UpTech Media (UM) -->
+            <div class="testimonial-card brand-uptech reveal" style="transition-delay: 0.12s">
                 <div class="testimonial-top">
                     <div class="testimonial-badge-wrap">
-                        <span class="testimonial-quote-mark">&ldquo;</span>
-                        <span class="testimonial-badge">Digital Transformation Forum</span>
+                        <span class="testimonial-quote-mark quote-uptech">&ldquo;</span>
+                        <span class="testimonial-badge badge-uptech">UpTech Media</span>
                     </div>
                     <p class="testimonial-text">
-                        &ldquo;The strategic caliber of speakers and attendees at WECON is outstanding. We walked away with high-value commercial partnerships and a clearer view of AI adoption and enterprise governance across Southeast Asia.&rdquo;
+                        &ldquo;The editorial depth and strategic caliber of UpTech Media is exceptional. Their verified evaluations of enterprise AI, cybersecurity, fintech, and cloud data architecture give our leadership team actionable clarity for navigating high-stakes digital transformation.&rdquo;
                     </p>
                 </div>
                 <div class="testimonial-author">
-                    <span class="testimonial-role">VP of Technology & Digital Innovation</span>
+                    <span class="testimonial-role">VP of Technology &amp; Digital Innovation</span>
                     <span class="testimonial-org">Enterprise Cloud Solutions Provider</span>
                 </div>
             </div>
 
-            <!-- Testimonial 3 -->
-            <div class="testimonial-card reveal" style="transition-delay: 0.19s">
+            <!-- Testimonial 3: HR Forward Asia (HR) -->
+            <div class="testimonial-card brand-hrforward reveal" style="transition-delay: 0.19s">
                 <div class="testimonial-top">
                     <div class="testimonial-badge-wrap">
-                        <span class="testimonial-quote-mark">&ldquo;</span>
-                        <span class="testimonial-badge">MarTech Asia Conference</span>
+                        <span class="testimonial-quote-mark quote-hrforward">&ldquo;</span>
+                        <span class="testimonial-badge badge-hrforward">HR Forward Asia</span>
                     </div>
                     <p class="testimonial-text">
-                        &ldquo;An exceptional gathering of brand leaders, innovators, and decision-makers. WECON’s forums provide a truly unified regional perspective that has proven indispensable for our cross-border expansion.&rdquo;
+                        &ldquo;HR Forward Asia delivers one of the most vital human capital platforms in the region. The peer exchanges with enterprise HR executives, total rewards frameworks, and talent development insights directly shape our cross-border workforce strategy and leadership culture.&rdquo;
                     </p>
                 </div>
                 <div class="testimonial-author">
-                    <span class="testimonial-role">Regional Marketing & Growth Director</span>
-                    <span class="testimonial-org">Consumer Brands Alliance APAC</span>
+                    <span class="testimonial-role">Chief People Officer</span>
+                    <span class="testimonial-org">Regional Financial &amp; Banking Group</span>
                 </div>
             </div>
         </div>
@@ -3405,7 +3605,7 @@
         <!-- Centered Action Button -->
         <div class="journey-actions reveal" style="transition-delay: 0.25s">
             <button type="button" class="btn btn-primary open-interest-modal" id="open-interest-btn" style="padding: 0.68rem 1.85rem; font-size: 0.88rem; box-shadow: var(--shadow-md); border-radius: 9999px;">
-                <span>Express Your Interest</span>
+                <span>Express Your Interest / Share Feedback</span>
                 <span class="cta-arrow">&rarr;</span>
             </button>
         </div>
@@ -3439,7 +3639,7 @@
                         </div>
                         <div class="form-checkboxes">
                             <label class="form-checkbox-item">
-                                <input type="checkbox" name="interests[]" value="events" checked> Marketech APAC
+                                <input type="checkbox" name="interests[]" value="events" checked> MARKETECH APAC
                             </label>
                             <label class="form-checkbox-item">
                                 <input type="checkbox" name="interests[]" value="awards" checked> UpTech Media  
@@ -3466,11 +3666,11 @@
         <div class="footer-grid">
             <!-- Brand Column -->
             <div class="footer-brand-col">
-                <a href="#hero" class="footer-logo-link" aria-label="WECON Home">
+                <a href="#hero" class="footer-logo-link" aria-label="WECON ASIA Home">
                     <img src="/images/wecon-asia-logo-tight.png" alt="WECON ASIA" class="footer-logo-img" onerror="this.style.display='none';">
                 </a>
                 <p>
-                    Wecon Asia Media Group, Inc. is an Asia-Pacific media, events, and business information ecosystem connecting leaders, ideas, and transformative opportunities.
+                    WECON ASIA Media Group, Inc. is an Asia-Pacific media, events, and business information ecosystem connecting leaders, ideas, and transformative opportunities.
                 </p>
 
                 <!-- Address Location & Company Number (Text Only) -->
@@ -3491,11 +3691,11 @@
                 </div>
             </div>
 
-            <!-- Column 1: WECON -->
+            <!-- Column 1: WECON ASIA -->
             <div>
-                <h4 class="footer-col-title">WECON</h4>
+                <h4 class="footer-col-title">WECON ASIA</h4>
                 <ul class="footer-links">
-                    <li><a href="#about">About WECON</a></li>
+                    <li><a href="#about">About WECON ASIA</a></li>
                     <li><a href="/vision-mission">Our Vision & Mission</a></li>
                     <li><a href="/our-story">Our Story</a></li>
                 </ul>
@@ -3505,10 +3705,10 @@
             <div>
                 <h4 class="footer-col-title">PUBLICATIONS</h4>
                 <div class="footer-pub-dropdowns">
-                    <!-- Brand 1: Marketech APAC -->
+                    <!-- Brand 1: MARKETECH APAC -->
                     <details class="footer-pub-accordion">
                         <summary class="footer-pub-summary">
-                            <span>Marketech APAC</span>
+                            <span>MARKETECH APAC</span>
                             <span class="footer-pub-chevron">&#9662;</span>
                         </summary>
                         <div class="footer-pub-content">
@@ -3589,11 +3789,11 @@
         <!-- Footer Bottom Bar -->
         <div class="footer-bottom">
             <div>
-                &copy; 2025 WECON Asia Media Group, Inc. All rights reserved.
+                &copy; 2025 WECON ASIA Media Group, Inc. All rights reserved.
             </div>
             <div class="footer-legal-links">
-                <a href="#privacy" onclick="alert('Privacy Policy: WECON adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>
-                <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>
+                <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>
+                <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>
                 <a href="#sitemap">Sitemap</a>
             </div>
         </div>
@@ -3614,7 +3814,7 @@
                     Get In Touch with Us
                 </h2>
                 <p class="contact-team-subtext">
-                    Connect with us to stay up-to-date on the latest marketing news and events, network with other marketing professionals, and gain access to exclusive insights and resources.
+                    Connect with WECON ASIA to stay up-to-date on the latest industry news and events, network with professionals across Asia-Pacific, and gain access to exclusive insights and resources.
                 </p>
 
                 <!-- Office Card -->
@@ -3646,9 +3846,15 @@
                         +63 917 319 5762
                     </div>
                     <div class="contact-chat-icons">
-                        <a href="tel:+639173195762" class="chat-icon-btn" title="Phone Call">&#x1F4DE;</a>
-                        <a href="#" target="_blank" rel="noopener" class="chat-icon-btn" title="Viber">&#x1F4AC;</a>
-                        <a href="#" target="_blank" rel="noopener" class="chat-icon-btn" title="WhatsApp">&#x1F4AC;</a>
+                        <a href="tel:+639173195762" class="chat-icon-btn chat-icon-phone" title="Phone Call" aria-label="Phone Call">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                        <a href="viber://chat?number=%2B639173195762" target="_blank" rel="noopener" class="chat-icon-btn chat-icon-viber" title="Viber" aria-label="Viber">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M11.4 0C9.473.028 5.333.344 3.02 2.467 1.302 4.187.696 6.7.633 9.817.57 12.933.488 18.776 6.12 20.36h.003l-.004 2.416s-.037.977.61 1.177c.777.242 1.234-.5 1.98-1.302.407-.44.972-1.084 1.397-1.58 3.85.326 6.812-.416 7.15-.525.776-.252 5.176-.816 5.892-6.657.74-6.02-.36-9.83-2.34-11.546-.596-.55-3.006-2.3-8.375-2.323 0 0-.395-.025-1.037-.017zm.058 1.693c.545-.004.88.017.88.017 4.542.02 6.717 1.388 7.222 1.846 1.675 1.435 2.53 4.868 1.906 9.897v.002c-.604 4.878-4.174 5.184-4.832 5.395-.28.09-2.882.737-6.153.524 0 0-2.436 2.94-3.197 3.704-.12.12-.26.167-.352.144-.13-.033-.166-.188-.165-.414l.02-4.018c-4.762-1.32-4.485-6.292-4.43-8.895.054-2.604.543-4.738 1.996-6.173 1.96-1.773 5.474-2.018 7.11-2.03zm.38 2.602c-.167 0-.303.135-.304.302 0 .167.133.303.3.305 1.624.01 2.946.537 4.028 1.592 1.073 1.046 1.62 2.468 1.633 4.334.002.167.14.3.307.3.166-.002.3-.138.3-.304-.014-1.984-.618-3.596-1.816-4.764-1.19-1.16-2.692-1.753-4.447-1.765zm-3.96.695c-.19-.032-.4.005-.616.117l-.01.002c-.43.247-.816.562-1.146.932-.002.004-.006.004-.008.008-.267.323-.42.638-.46.948-.008.046-.01.093-.007.14 0 .136.022.27.065.4l.013.01c.135.48.473 1.276 1.205 2.604.42.768.903 1.5 1.446 2.186.27.344.56.673.87.984l.132.132c.31.308.64.6.984.87.686.543 1.418 1.027 2.186 1.447 1.328.733 2.126 1.07 2.604 1.206l.01.014c.13.042.265.064.402.063.046.002.092 0 .138-.008.31-.036.627-.19.948-.46.004 0 .003-.002.008-.005.37-.33.683-.72.93-1.148l.003-.01c.225-.432.15-.842-.18-1.12-.004 0-.698-.58-1.037-.83-.36-.255-.73-.492-1.113-.71-.51-.285-1.032-.106-1.248.174l-.447.564c-.23.283-.657.246-.657.246-3.12-.796-3.955-3.955-3.955-3.955s-.037-.426.248-.656l.563-.448c.277-.215.456-.737.17-1.248-.217-.383-.454-.756-.71-1.115-.25-.34-.826-1.033-.83-1.035-.137-.165-.31-.265-.502-.297zm4.49.88c-.158.002-.29.124-.3.282-.01.167.115.312.282.324 1.16.085 2.017.466 2.645 1.15.63.688.93 1.524.906 2.57-.002.168.13.306.3.31.166.003.305-.13.31-.297.025-1.175-.334-2.193-1.067-2.994-.74-.81-1.777-1.253-3.05-1.346h-.024zm.463 1.63c-.16.002-.29.127-.3.287-.008.167.12.31.288.32.523.028.875.175 1.113.422.24.245.388.62.416 1.164.01.167.15.295.318.287.167-.008.295-.15.287-.317-.03-.644-.215-1.178-.58-1.557-.367-.378-.893-.574-1.52-.607h-.018z"/></svg>
+                        </a>
+                        <a href="https://wa.me/639173195762" target="_blank" rel="noopener" class="chat-icon-btn chat-icon-whatsapp" title="WhatsApp" aria-label="WhatsApp">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        </a>
                     </div>
                 </div>
 
@@ -3662,62 +3868,83 @@
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Editorial:</span>
-                        <a href="mailto:editorial@marketech-apac.com" class="dept-email">editorial@marketech-apac.com</a>
+                        <a href="mailto:editorial@wecon.asia" class="dept-email">editorial@wecon.asia</a>
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Sales:</span>
-                        <a href="mailto:sales@marketech-apac.com" class="dept-email">sales@marketech-apac.com</a>
+                        <a href="mailto:sales@wecon.asia" class="dept-email">sales@wecon.asia</a>
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Subscription:</span>
-                        <a href="mailto:subscription@marketech-apac.com" class="dept-email">subscription@marketech-apac.com</a>
+                        <a href="mailto:subscription@wecon.asia" class="dept-email">subscription@wecon.asia</a>
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Others:</span>
-                        <a href="mailto:management@marketech-apac.com" class="dept-email">management@marketech-apac.com</a>
+                        <a href="mailto:management@wecon.asia" class="dept-email">management@wecon.asia</a>
                     </div>
                 </div>
             </div>
 
-            <!-- RIGHT COLUMN: Connect with MARKETECH APAC TEAM Form -->
+            <!-- RIGHT COLUMN: Connect with WECON ASIA TEAM Form -->
             <div class="contact-team-right-col">
                 <h2 class="contact-form-heading">
-                    Connect with MARKETECH APAC TEAM
+                    Connect with WECON ASIA TEAM
                 </h2>
 
                 <form id="contact-team-form" class="contact-team-form">
                     
                     <!-- Row 1: First Name | Last Name -->
                     <div class="contact-form-row">
-                        <input type="text" name="first_name" class="contact-input" placeholder="First Name" required>
-                        <input type="text" name="last_name" class="contact-input" placeholder="Last Name" required>
+                        <input type="text" name="first_name" class="contact-input" placeholder="First Name *" required>
+                        <input type="text" name="last_name" class="contact-input" placeholder="Last Name *" required>
                     </div>
 
                     <!-- Row 2: Business Email | Contact Number -->
                     <div class="contact-form-row">
-                        <input type="email" name="business_email" class="contact-input" placeholder="Business Email" required>
-                        <input type="tel" name="contact_number" class="contact-input" placeholder="Contact Number">
+                        <input type="email" name="business_email" class="contact-input" placeholder="Business Email *" required>
+                        <input type="tel" name="contact_number" class="contact-input" placeholder="Contact Number *" required>
                     </div>
 
                     <!-- Row 3: Job Title | Company Name -->
                     <div class="contact-form-row">
                         <input type="text" name="job_title" class="contact-input" placeholder="Job Title">
-                        <input type="text" name="company_name" class="contact-input" placeholder="Company Name">
+                        <input type="text" name="company_name" class="contact-input" placeholder="Company Name *" required>
                     </div>
 
                     <!-- Row 4: Purpose of connecting -->
                     <div class="contact-form-group">
-                        <input type="text" name="purpose" class="contact-input" placeholder="Purpose of connecting">
+                        <input type="text" name="purpose" class="contact-input" placeholder="Purpose of connecting *" required>
                     </div>
 
                     <!-- Row 5: Please share details -->
                     <div class="contact-form-group">
-                        <textarea name="details" class="contact-input contact-textarea" placeholder="Please share details"></textarea>
+                        <textarea name="details" class="contact-input contact-textarea" placeholder="Please share details *" required></textarea>
+                    </div>
+
+                    <!-- Row 6: Brand Website Checkboxes -->
+                    <div class="contact-brands-group">
+                        <div class="contact-brands-label">
+                            Select the brand website(s) you are interested in <span class="required-flag">*</span>
+                        </div>
+                        <div class="contact-brands-checkgrid">
+                            <label class="contact-brand-checkitem">
+                                <input type="checkbox" name="brands[]" value="MARKETECH APAC">
+                                <span>MARKETECH APAC</span>
+                            </label>
+                            <label class="contact-brand-checkitem">
+                                <input type="checkbox" name="brands[]" value="UpTech Media">
+                                <span>UpTech Media</span>
+                            </label>
+                            <label class="contact-brand-checkitem">
+                                <input type="checkbox" name="brands[]" value="HR Forward Asia">
+                                <span>HR Forward Asia</span>
+                            </label>
+                        </div>
                     </div>
 
                     <!-- Consent Quote text -->
                     <p class="contact-consent-quote">
-                        By submitting the form I understand, I understand MARKETECT APAC’s Terms & Conditions and Cookies & Privacy Policy. Opt to receive marketing tips, insight, invitations, product updates and more via email from MARKETECH APAC. Please note that your consent and voluntary and you are under obligation to opt-in. even if you choose to consent now, you are welcome to come back and opt-out at any time.
+                        By submitting this form, I understand WECON ASIA’s Terms & Conditions and Cookies & Privacy Policy. Opt to receive industry insights, event invitations, updates, and more via email from WECON ASIA. Please note that your consent is voluntary and you are under no obligation to opt-in. Even if you choose to consent now, you are welcome to come back and opt-out at any time.
                     </p>
 
                     <!-- Consent Checkbox -->
@@ -3725,8 +3952,8 @@
                         <input type="checkbox" name="consent_agreed" value="1" required>
                         <span>
                             I agree to the 
-                            <a href="https://marketech-apac.com/terms-and-conditions/" target="_blank" rel="noopener noreferrer">Terms & Conditions</a>, 
-                            <a href="https://marketech-apac.com/privacy-and-cookie-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy and Cookie Policy</a>. 
+                            <a href="#terms" onclick="if(this.getAttribute('href') === '#terms'){ alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false; }">Terms & Conditions</a>, 
+                            <a href="#privacy" onclick="if(this.getAttribute('href') === '#privacy'){ alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false; }">Privacy Policy and Cookie Policy</a>. 
                             <span class="required-flag">(Required)</span>
                         </span>
                     </label>
@@ -3748,7 +3975,7 @@
     <div class="modal-container">
         <button class="modal-close-btn" aria-label="Close modal">&times;</button>
         <h3 class="modal-title" id="modal-nominate-title">Award Nomination Entry</h3>
-        <p class="modal-subtitle">Submit your organization or project for WECON Asia Industry Awards.</p>
+        <p class="modal-subtitle">Submit your organization or project for WECON ASIA Industry Awards.</p>
         <form class="modal-form" onsubmit="event.preventDefault(); alert('Nomination received! Our judging committee will review your dossier and contact you.'); document.getElementById('modal-nominate').classList.remove('open');">
             <div class="modal-input-group">
                 <label>Nomination Category</label>
@@ -3807,7 +4034,7 @@
 <div class="modal-overlay" id="modal-partner" role="dialog" aria-modal="true" aria-labelledby="modal-partner-title">
     <div class="modal-container">
         <button class="modal-close-btn" aria-label="Close modal">&times;</button>
-        <h3 class="modal-title" id="modal-partner-title">Partner with WECON</h3>
+        <h3 class="modal-title" id="modal-partner-title">Partner with WECON ASIA</h3>
         <p class="modal-subtitle">Connect with our corporate partnerships and commercial sponsorship desk.</p>
         <form class="modal-form" onsubmit="event.preventDefault(); alert('Partnership inquiry received! A senior partner manager will contact you within 24 hours.'); document.getElementById('modal-partner').classList.remove('open');">
             <div class="modal-input-group">
@@ -3884,7 +4111,7 @@
         <!-- Fixed Header (Not included in scroll) -->
         <div style="padding: 2.25rem 2.25rem 1rem; position: relative; flex-shrink: 0; border-bottom: 1px solid rgba(0,0,0,0.05); background: #FFFFFF; z-index: 2;">
             <button class="modal-close-btn" aria-label="Close modal" style="top: 1.75rem; right: 1.75rem;">&times;</button>
-            <h3 class="modal-title" id="modal-careers-title" style="margin-bottom: 0.35rem;">Careers at WECON</h3>
+            <h3 class="modal-title" id="modal-careers-title" style="margin-bottom: 0.35rem;">Careers at WECON ASIA</h3>
             <p class="modal-subtitle" style="margin-bottom: 0;">Join our cross-border team of media, event, and business innovators.</p>
         </div>
 
@@ -3933,86 +4160,107 @@
 <!-- 6. Interest Identification Modal ("Let's Stay Connected") -->
 <div class="modal-overlay" id="modal-interest" role="dialog" aria-modal="true" aria-labelledby="modal-interest-title">
     <div class="modal-container">
-        <button class="modal-close-btn" aria-label="Close modal">&times;</button>
-        <div style="margin-bottom: 1.25rem;">
+        <div class="interest-modal-header">
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
             <span class="section-tag" style="background: var(--blue-subtle); color: var(--blue); border-color: var(--blue-border); font-size: 0.72rem; padding: 0.25rem 0.65rem; margin-bottom: 0.5rem; display: inline-block;">Tailored Engagement</span>
             <h3 class="modal-title" id="modal-interest-title" style="margin-bottom: 0.35rem;">Let&rsquo;s Stay Connected</h3>
-            <p class="modal-subtitle" style="margin-bottom: 0;">Tell us about your organization&rsquo;s focus and interests. We will connect you with relevant WECON initiatives.</p>
+            <p class="modal-subtitle" style="margin-bottom: 0;">Tell us about your organization&rsquo;s focus and interests. We will connect you with relevant WECON ASIA initiatives.</p>
         </div>
 
-        <form id="interest-modal-form" onsubmit="return false;" method="dialog" autocomplete="off" class="modal-form">
-            <div class="interest-modal-fields">
-                <div class="interest-modal-row">
+        <div class="interest-modal-body">
+            <form id="interest-modal-form" autocomplete="off" class="modal-form">
+                <div class="interest-modal-fields">
+                    <div class="interest-modal-row">
+                        <div class="interest-modal-group">
+                            <label for="interest_modal_full_name">Full Name <span class="req">*</span></label>
+                            <input type="text" id="interest_modal_full_name" name="full_name" class="interest-modal-input" placeholder="e.g. Alexandra Chen" required>
+                        </div>
+                        <div class="interest-modal-group">
+                            <label for="interest_modal_work_email">Work Email <span class="req">*</span></label>
+                            <input type="email" id="interest_modal_work_email" name="work_email" class="interest-modal-input" placeholder="name@company.com" required>
+                        </div>
+                    </div>
+
+                    <div class="interest-modal-row">
+                        <div class="interest-modal-group">
+                            <label for="interest_modal_job_title">Job Title / Type</label>
+                            <input type="text" id="interest_modal_job_title" name="job_title" class="interest-modal-input" placeholder="e.g. Regional Marketing Director">
+                        </div>
+                        <div class="interest-modal-group">
+                            <label for="interest_modal_company">Company / Organization</label>
+                            <input type="text" id="interest_modal_company" name="company" class="interest-modal-input" placeholder="e.g. Consumer Brands Alliance APAC">
+                        </div>
+                    </div>
+
+                    <!-- Publication / Brand Selection -->
                     <div class="interest-modal-group">
-                        <label for="interest_modal_full_name">Full Name <span class="req">*</span></label>
-                        <input type="text" id="interest_modal_full_name" name="full_name" class="interest-modal-input" placeholder="e.g. Alexandra Chen" required>
+                        <label>Publication / Brand <span class="req">*</span></label>
+                        <div class="interest-brand-checkgrid">
+                            <label class="interest-brand-checkitem">
+                                <input type="checkbox" name="publications[]" value="MARKETECH APAC" checked>
+                                <span class="brand-check-title">MARKETECH APAC</span>
+                            </label>
+                            <label class="interest-brand-checkitem">
+                                <input type="checkbox" name="publications[]" value="UpTech Media">
+                                <span class="brand-check-title">UpTech Media</span>
+                            </label>
+                            <label class="interest-brand-checkitem">
+                                <input type="checkbox" name="publications[]" value="HR Forward Asia">
+                                <span class="brand-check-title">HR Forward Asia</span>
+                            </label>
+                        </div>
                     </div>
+
                     <div class="interest-modal-group">
-                        <label for="interest_modal_work_email">Work Email <span class="req">*</span></label>
-                        <input type="email" id="interest_modal_work_email" name="work_email" class="interest-modal-input" placeholder="name@company.com" required>
+                        <label>Areas of Interest</label>
+                        <div class="interest-modal-checkgrid">
+                            <label class="interest-modal-checkitem">
+                                <input type="checkbox" name="interests[]" value="conference_attendance" checked>
+                                <span>Conference Attendance</span>
+                            </label>
+                            <label class="interest-modal-checkitem">
+                                <input type="checkbox" name="interests[]" value="awards_nominations">
+                                <span>Awards &amp; Nominations</span>
+                            </label>
+                            <label class="interest-modal-checkitem">
+                                <input type="checkbox" name="interests[]" value="speaking_opportunities">
+                                <span>Speaking Opportunities</span>
+                            </label>
+                            <label class="interest-modal-checkitem">
+                                <input type="checkbox" name="interests[]" value="sponsorship_partnerships">
+                                <span>Sponsorship &amp; Partnerships</span>
+                            </label>
+                            <label class="interest-modal-checkitem">
+                                <input type="checkbox" name="interests[]" value="editorial_submissions">
+                                <span>Editorial Submissions</span>
+                            </label>
+                            <label class="interest-modal-checkitem">
+                                <input type="checkbox" name="interests[]" value="content_collaboration">
+                                <span>Content Collaboration</span>
+                            </label>
+                            <label class="interest-modal-checkitem" style="grid-column: 1 / -1;">
+                                <input type="checkbox" name="interests[]" value="other_inquiries">
+                                <span>Other Inquiries</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="interest-modal-group">
+                        <label for="interest_modal_message">Your Comment / Inquiry <span class="req">*</span></label>
+                        <textarea id="interest_modal_message" name="message" class="interest-modal-input" rows="3" placeholder="Share your comment, feedback, or specific engagement inquiry for the selected publication(s)..." required></textarea>
+                    </div>
+
+                    <div id="interest-form-status" class="interest-status-banner" style="display: none;"></div>
+
+                    <div class="interest-modal-submit-wrap">
+                        <button type="submit" class="btn btn-primary btn-submit-interest" id="interest-submit-btn">
+                            <span>Submit Comment &amp; Inquiry</span>
+                            <span class="cta-arrow">&rarr;</span>
+                        </button>
                     </div>
                 </div>
-
-                <div class="interest-modal-group">
-                    <label for="interest_modal_company">Company / Organization</label>
-                    <input type="text" id="interest_modal_company" name="company" class="interest-modal-input" placeholder="e.g. Acme APAC Holdings">
-                </div>
-
-                <div class="interest-modal-group">
-                    <label>Areas of Interest <span class="req">*</span></label>
-                    <div class="interest-modal-checkgrid">
-                        <label class="interest-modal-checkitem">
-                            <input type="checkbox" name="interests[]" value="conference_attendance">
-                            <span>Conference Attendance</span>
-                        </label>
-                        <label class="interest-modal-checkitem">
-                            <input type="checkbox" name="interests[]" value="awards_nominations">
-                            <span>Awards &amp; Nominations</span>
-                        </label>
-                        <label class="interest-modal-checkitem">
-                            <input type="checkbox" name="interests[]" value="speaking_opportunities">
-                            <span>Speaking Opportunities</span>
-                        </label>
-                        <label class="interest-modal-checkitem">
-                            <input type="checkbox" name="interests[]" value="sponsorship_partnerships">
-                            <span>Sponsorship &amp; Partnerships</span>
-                        </label>
-                        <label class="interest-modal-checkitem">
-                            <input type="checkbox" name="interests[]" value="editorial_submissions">
-                            <span>Editorial Submissions</span>
-                        </label>
-                        <label class="interest-modal-checkitem">
-                            <input type="checkbox" name="interests[]" value="content_collaboration">
-                            <span>Content Collaboration</span>
-                        </label>
-                        <label class="interest-modal-checkitem" style="grid-column: 1 / -1;">
-                            <input type="checkbox" name="interests[]" value="other_inquiries">
-                            <span>Other Inquiries</span>
-                        </label>
-                    </div>
-                </div>
-
-                <div class="interest-modal-group">
-                    <label for="interest_modal_message">Message / Specific Goals</label>
-                    <textarea id="interest_modal_message" name="message" class="interest-modal-input" rows="3" placeholder="Tell us how we can assist you or what summits you are interested in..."></textarea>
-                </div>
-
-                <div class="interest-modal-submit-wrap">
-                    <!-- Temporary Submission Suspension: Button is intentionally not clickable / disabled per user instruction -->
-                    <button type="button" class="interest-btn-disabled" disabled aria-disabled="true" tabindex="-1" onclick="return false;">
-                        <span>Submit Inquiry</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </button>
-                    <p class="interest-form-notice">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                        Form submissions are temporarily paused. This button is currently not clickable.
-                    </p>
-                </div>
-            </div>
-        </form>
+            </form>
+        </div>
     </div>
 </div>
 
@@ -4108,7 +4356,7 @@
         });
     });
 
-    // 7.5 Marketech APAC 10 Types Showcase Slideshow
+    // 7.5 MARKETECH APAC 10 Types Showcase Slideshow
     const marketechTrack = document.getElementById('marketech-slides-track');
     const marketechSlides = document.querySelectorAll('.marketech-slide');
     const marketechPrev = document.getElementById('marketech-prev-btn');
@@ -4478,7 +4726,7 @@
     // Modal Triggers: Event
     document.querySelectorAll('.open-event-modal').forEach(btn => {
         btn.addEventListener('click', () => {
-            const name = btn.dataset.title || 'WECON Event';
+            const name = btn.dataset.title || 'WECON ASIA Event';
             const date = btn.dataset.date || '';
             const loc = btn.dataset.location || '';
             const nameEl = document.getElementById('modal-event-name');
@@ -4508,6 +4756,88 @@
             }
         });
     });
+
+    const interestForm = document.getElementById('interest-modal-form');
+    const interestStatus = document.getElementById('interest-form-status');
+    const interestSubmitBtn = document.getElementById('interest-submit-btn');
+
+    if (interestForm) {
+        interestForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (interestStatus) {
+                interestStatus.className = 'interest-status-banner';
+                interestStatus.style.display = 'none';
+            }
+
+            const checkedPubs = interestForm.querySelectorAll('input[name="publications[]"]:checked');
+            if (checkedPubs.length === 0) {
+                if (interestStatus) {
+                    interestStatus.textContent = 'Please select at least one publication (MARKETECH APAC, UpTech Media, or HR Forward Asia).';
+                    interestStatus.className = 'interest-status-banner error';
+                    interestStatus.style.display = 'block';
+                }
+                return;
+            }
+
+            const messageInput = document.getElementById('interest_modal_message');
+            if (!messageInput || !messageInput.value.trim()) {
+                if (interestStatus) {
+                    interestStatus.textContent = 'Please enter your comment or inquiry.';
+                    interestStatus.className = 'interest-status-banner error';
+                    interestStatus.style.display = 'block';
+                }
+                return;
+            }
+
+            if (interestSubmitBtn) {
+                interestSubmitBtn.disabled = true;
+                interestSubmitBtn.innerHTML = 'Submitting...';
+            }
+
+            try {
+                const formData = new FormData(interestForm);
+                const response = await fetch("/api/interest", {
+                    method: 'POST',
+                    headers: {
+                        'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '',
+                        'Accept': 'application/json'
+                    },
+                    body: formData
+                });
+
+                const data = await response.json();
+                if (response.ok && data.success) {
+                    if (interestStatus) {
+                        interestStatus.textContent = data.message || 'Thank you! Your comment has been received.';
+                        interestStatus.className = 'interest-status-banner success';
+                        interestStatus.style.display = 'block';
+                    }
+                    interestForm.reset();
+                    const firstPub = interestForm.querySelector('input[name="publications[]"]');
+                    if (firstPub) firstPub.checked = true;
+                    setTimeout(() => {
+                        const interestModal = document.getElementById('modal-interest');
+                        if (interestModal) interestModal.classList.remove('open');
+                        document.body.style.overflow = '';
+                        if (interestStatus) interestStatus.style.display = 'none';
+                    }, 2500);
+                } else {
+                    throw new Error(data.message || 'Submission failed. Please check your inputs.');
+                }
+            } catch (err) {
+                if (interestStatus) {
+                    interestStatus.textContent = err.message || 'An error occurred while submitting. Please try again.';
+                    interestStatus.className = 'interest-status-banner error';
+                    interestStatus.style.display = 'block';
+                }
+            } finally {
+                if (interestSubmitBtn) {
+                    interestSubmitBtn.disabled = false;
+                    interestSubmitBtn.innerHTML = '<span>Submit Comment &amp; Inquiry</span> <span class="cta-arrow">&rarr;</span>';
+                }
+            }
+        });
+    }
 
     // Modal Triggers: Contact Our Team (Section 9)
     const contactTeamModal = document.getElementById('modal-contact-team');
@@ -4551,10 +4881,19 @@
     if (contactTeamForm) {
         contactTeamForm.addEventListener('submit', async (e) => {
             e.preventDefault();
-            contactSubmitBtn.disabled = true;
-            contactSubmitBtn.textContent = 'Submitting...';
             contactTeamStatus.className = 'contact-form-status';
             contactTeamStatus.style.display = 'none';
+
+            const checkedBrands = contactTeamForm.querySelectorAll('input[name="brands[]"]:checked');
+            if (checkedBrands.length === 0) {
+                contactTeamStatus.textContent = 'Please select at least one brand website you are interested in.';
+                contactTeamStatus.className = 'contact-form-status error';
+                contactTeamStatus.style.display = 'block';
+                return;
+            }
+
+            contactSubmitBtn.disabled = true;
+            contactSubmitBtn.textContent = 'Submitting...';
 
             try {
                 const formData = new FormData(contactTeamForm);

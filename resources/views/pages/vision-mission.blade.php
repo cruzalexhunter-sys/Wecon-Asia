@@ -1,7 +1,7 @@
 @extends('layouts.brand')
 
-@section('title', 'Our Vision & Mission | WECON Asia Media Group')
-@section('meta-description', 'Learn about WECON Asia\'s vision, mission, and core values led by CEO Joven Barceñas to connect ideas, people, and opportunities across the Asia-Pacific business landscape.')
+@section('title', 'Our Vision & Mission | WECON ASIA Media Group')
+@section('meta-description', 'Learn about WECON ASIA\'s vision, mission, and core values led by CEO Joven Barceñas to connect ideas, people, and opportunities across the Asia-Pacific business landscape.')
 @section('brand-landing-url', route('home') . '#stay-connected')
 @section('brand-landing-target', '_self')
 @section('nav-cta-text', 'Stay Connected')
@@ -274,7 +274,7 @@
 <section class="vm-hero">
     <div class="vm-container">
         <nav class="vm-breadcrumb" aria-label="Breadcrumb">
-            <a href="{{ route('home') }}">WECON Asia</a>
+            <a href="{{ route('home') }}">WECON ASIA</a>
             <span>/</span>
             <a href="{{ route('home') }}#about">About Us</a>
             <span>/</span>
@@ -291,7 +291,7 @@
         </h1>
 
         <p class="vm-hero-lead">
-            WECON Asia Media Group exists to bridge geographic, technological, and strategic boundaries across Asia-Pacific — connecting enterprise ideas, people, and opportunities to catalyze sustainable business growth.
+            WECON ASIA Media Group exists to bridge geographic, technological, and strategic boundaries across Asia-Pacific — connecting enterprise ideas, people, and opportunities to catalyze sustainable business growth.
         </p>
     </div>
 </section>
@@ -361,7 +361,7 @@
                     &ldquo;Our vision and mission are rooted in accountability and real-world value. When we bring Marketing, Technology, and Human Capital leaders into constructive dialogue, we accelerate answers to Asia's most pivotal enterprise challenges.&rdquo;
                 </p>
                 <div class="ceo-statement-author">
-                    — <strong>Joven Barceñas</strong>, Founder & CEO, WECON Asia Media Group, Inc.
+                    — <strong>Joven Barceñas</strong>, Founder & CEO, WECON ASIA Media Group, Inc.
                 </div>
             </div>
         </div>
@@ -373,7 +373,7 @@
 <section style="padding: 4.5rem 0; background: linear-gradient(135deg, var(--navy) 0%, #123D75 100%); color: #FFFFFF; text-align: center;">
     <div class="vm-container">
         <h2 style="font-size: 2.2rem; font-weight: 900; margin-bottom: 1rem; color: #FFFFFF;">
-            Collaborate with WECON Asia
+            Collaborate with WECON ASIA
         </h2>
         <p style="max-width: 650px; margin: 0 auto 2rem; color: #E2E8F0; font-size: 1.05rem; line-height: 1.6;">
             Discover how your organization can partner with our publications, participate in regional summits, or submit for industry recognition.

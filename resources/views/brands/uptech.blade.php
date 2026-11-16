@@ -1,6 +1,6 @@
 @extends('layouts.brand')
 
-@section('title', 'Uptech Media | Enterprise Technology & AI Intelligence | WECON Asia')
+@section('title', 'Uptech Media | Enterprise Technology & AI Intelligence | WECON ASIA')
 @section('meta-description', 'Uptech Media is a verified technology media company covering enterprise AI, cybersecurity, cloud architecture, fintech, and digital transformation across APAC.')
 @section('active-uptech', 'active')
 @section('brand-landing-url', 'https://uptech-media.com')
@@ -54,7 +54,7 @@
         <!-- Hero Left Column -->
         <div class="reveal">
             <nav class="brand-breadcrumb" aria-label="Breadcrumb">
-                <a href="{{ route('home') }}">WECON Asia</a>
+                <a href="{{ route('home') }}">WECON ASIA</a>
                 <span class="sep">/</span>
                 <span>Our Brands</span>
                 <span class="sep">/</span>
@@ -103,7 +103,6 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;" class="reveal">
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">💡</div>
                     <h3 class="briefing-card-title">Philosophy: Always Moving Upwards</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -113,7 +112,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🛡️</div>
                     <h3 class="briefing-card-title">Enterprise Depth</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -123,7 +121,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">⚡</div>
                     <h3 class="briefing-card-title">Convening Innovators</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -139,107 +136,100 @@
     <div class="container">
         <div class="section-header reveal">
             <span class="section-tag">What The Brand Does</span>
-            <h2 class="section-title">Core Technology Coverage Areas</h2>
+            <h2 class="section-title">Six Core Content Pillars</h2>
             <p class="section-desc">
-                Uptech Media delivers rigorous analysis across the mission-critical pillars powering modern enterprise operations throughout the Asia-Pacific region.
+                UpTech Media is dedicated to delivering quality content on everything about technology across six core pillars throughout the Asia-Pacific region.
             </p>
         </div>
 
         <div class="pillars-grid reveal">
-            <!-- Pillar 1 -->
+            <!-- Pillar 1: AI -->
             <div class="pillar-card" id="ai">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🤖</div>
-                    <h3 class="pillar-title">Artificial Intelligence & Automation</h3>
+                    <h3 class="pillar-title">AI</h3>
                 </div>
                 <p class="pillar-desc">
-                    Tracking real-world enterprise LLM deployments, agentic workflows, robotic process automation, and ethical AI governance across regional industries.
+                    Keeps you informed about the ever-evolving landscape of AI, from cutting-edge research and innovative applications to industry trends and societal impacts.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Generative AI in Enterprise Software</li>
-                    <li>Machine Learning Models & Data Governance</li>
-                    <li>Operational AI & Workflow Orchestration</li>
+                    <li>Cutting-Edge Research & Innovative Applications</li>
+                    <li>Enterprise Generative AI & Industry Trends</li>
+                    <li>AI Governance & Societal Impacts</li>
                 </ul>
             </div>
 
-            <!-- Pillar 2 -->
+            <!-- Pillar 2: Cybersecurity -->
             <div class="pillar-card" id="cybersecurity">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🔐</div>
-                    <h3 class="pillar-title">Cybersecurity & Threat Defense</h3>
+                    <h3 class="pillar-title">Cybersecurity</h3>
                 </div>
                 <p class="pillar-desc">
-                    Deep coverage of zero-trust architectures, ransomware response strategies, cloud security postures, and regional data protection compliance.
+                    Thoughtfully selected content offering an up-to-date and informative overview of the constantly changing cybersecurity scene, including the newest security innovations, data breaches, and cyber threats.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Zero-Trust & Identity Access Management (IAM)</li>
-                    <li>Ransomware Mitigation & Incident Response</li>
+                    <li>Newest Security Innovations & Zero-Trust</li>
+                    <li>Data Breaches & Cyber Threat Defense</li>
                     <li>APAC Regulatory Compliance & Data Sovereignty</li>
                 </ul>
             </div>
 
-            <!-- Pillar 3 -->
-            <div class="pillar-card" id="cloud">
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">☁️</div>
-                    <h3 class="pillar-title">Cloud Infrastructure & DevOps</h3>
-                </div>
-                <p class="pillar-desc">
-                    Examining hybrid cloud migrations, Kubernetes container orchestration, edge computing nodes, and scalable serverless architectures.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>Hybrid & Multi-Cloud Optimization</li>
-                    <li>Containerization & Microservices Design</li>
-                    <li>FinOps: Managing Cloud Infrastructure Costs</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 4 -->
-            <div class="pillar-card" id="fintech">
-                <span id="ecommerce" style="position: absolute; top: -90px;"></span>
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">📈</div>
-                    <h3 class="pillar-title">Fintech, E-Commerce & Digital Banking</h3>
-                </div>
-                <p class="pillar-desc">
-                    Investigating core banking modernization, digital wallets, real-time cross-border payment rails, embedded finance, and regulatory technology.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>Open Banking & API Ecosystems</li>
-                    <li>Cross-Border Digital Payments Infrastructure</li>
-                    <li>Fraud Prevention & AI-Powered RegTech</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 5 -->
+            <!-- Pillar 3: CX -->
             <div class="pillar-card" id="cx">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🎯</div>
-                    <h3 class="pillar-title">Customer Experience (CX) Tech</h3>
+                    <h3 class="pillar-title">CX</h3>
                 </div>
                 <p class="pillar-desc">
-                    Exploring AI-driven personalization engines, omnichannel contact center solutions, customer journey orchestration, and sentiment analysis tools.
+                    Explore how businesses are revolutionizing the customer journey through AI-driven personalization, real-time feedback, and innovative strategies, building lasting relationships to stay ahead in a competitive market.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Conversational AI & Customer Virtual Agents</li>
-                    <li>Real-Time CX Analytics & Feedback Loops</li>
-                    <li>Digital Experience Platforms (DXP)</li>
+                    <li>AI-Driven Personalization & Customer Journeys</li>
+                    <li>Real-Time Feedback & Sentiment Analytics</li>
+                    <li>Digital Experience Platforms & Engagement</li>
                 </ul>
             </div>
 
-            <!-- Pillar 6 -->
+            <!-- Pillar 4: Data -->
             <div class="pillar-card" id="data">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🗄️</div>
-                    <h3 class="pillar-title">Data Engineering & Analytics</h3>
+                    <h3 class="pillar-title">Data</h3>
                 </div>
                 <p class="pillar-desc">
-                    Demystifying modern data warehouses, lakehouse architectures, real-time data streaming pipelines, and predictive business analytics.
+                    Dive into the latest solutions for the growing data streams generated by humans and machines, encompassing topics such as data management, processing, operationalisation, and optimisation.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Data Mesh & Distributed Architectures</li>
-                    <li>Real-Time Stream Processing Pipelines</li>
-                    <li>Business Intelligence & Decision Support Systems</li>
+                    <li>Data Management & Processing Solutions</li>
+                    <li>Data Operationalisation & Stream Pipelines</li>
+                    <li>Enterprise Data Optimisation & Analytics</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 5: E-commerce -->
+            <div class="pillar-card" id="ecommerce">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">E-commerce</h3>
+                </div>
+                <p class="pillar-desc">
+                    Focuses on delivering updates in the digital marketplace, from breakthrough technologies and market trends to success stories and consumer behavior insights.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Digital Marketplace Breakthrough Technologies</li>
+                    <li>E-Commerce Market Trends & Success Stories</li>
+                    <li>Consumer Behavior & Checkout Insights</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 6: Fintech -->
+            <div class="pillar-card" id="fintech">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">Fintech</h3>
+                </div>
+                <p class="pillar-desc">
+                    Sheds light on how technology is revolutionizing the financial industry, covering topics like digital payments, cryptocurrencies, digital insurance platforms, and regulatory developments.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Digital Payments & Cross-Border Infrastructure</li>
+                    <li>Cryptocurrencies & Digital Insurance Platforms</li>
+                    <li>Open Banking & Regulatory Developments</li>
                 </ul>
             </div>
         </div>

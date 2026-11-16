@@ -1,7 +1,7 @@
 @extends('layouts.brand')
 
-@section('title', 'Marketech APAC | Marketing Technology & Brand Intelligence | WECON Asia')
-@section('meta-description', 'Marketech APAC is Asia-Pacific\'s premier marketing technology intelligence platform reporting on digital advertising, MarTech innovation, and brand strategy across APAC.')
+@section('title', 'MARKETECH APAC | Marketing Technology & Brand Intelligence | WECON ASIA')
+@section('meta-description', 'MARKETECH APAC is Asia-Pacific\'s premier marketing technology intelligence platform reporting on digital advertising, MarTech innovation, and brand strategy across APAC.')
 @section('active-marketech', 'active')
 @section('brand-landing-url', 'https://marketech-apac.com')
 
@@ -54,7 +54,7 @@
         <!-- Hero Left Column -->
         <div class="reveal">
             <nav class="brand-breadcrumb" aria-label="Breadcrumb">
-                <a href="{{ route('home') }}">WECON Asia</a>
+                <a href="{{ route('home') }}">WECON ASIA</a>
                 <span class="sep">/</span>
                 <span>Our Brands</span>
                 <span class="sep">/</span>
@@ -85,7 +85,7 @@
 
         <!-- Hero Right Column: Floating Brand Icon -->
         <div class="brand-hero-logo-wrap reveal" style="transition-delay: 0.15s">
-            <img src="{{ asset('images/Icons/MarkeTech Apac.png') }}" alt="Marketech APAC Icon" class="brand-hero-floating-icon">
+            <img src="{{ asset('images/Icons/MarkeTech Apac.png') }}" alt="MARKETECH APAC Icon" class="brand-hero-floating-icon">
         </div>
     </div>
 </section>
@@ -96,14 +96,13 @@
         <div class="section-header reveal">
             <h2 class="section-title">Bridging Asia-Pacific's Marketing Ecosystem</h2>
             <p class="section-desc">
-                From high-growth Southeast Asian startups to multinational enterprises in Singapore, Australia, and Hong Kong, Marketech APAC delivers the actionable insights brands need to navigate digital transformation.
+                From high-growth Southeast Asian startups to multinational enterprises in Singapore, Australia, and Hong Kong, MARKETECH APAC delivers the actionable insights brands need to navigate digital transformation.
             </p>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;" class="reveal">
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🎯</div>
                     <h3 class="briefing-card-title">Our Mission</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -113,7 +112,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🌐</div>
                     <h3 class="briefing-card-title">Pan-Asian Reach</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -123,7 +121,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🤝</div>
                     <h3 class="briefing-card-title">Collaborative Hub</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -141,72 +138,68 @@
             <span class="section-tag">What The Brand Does</span>
             <h2 class="section-title">Four Foundational Content Pillars</h2>
             <p class="section-desc">
-                Marketech APAC structures its reporting, community events, and industry dialogues around four essential sectors driving business expansion across the Asia-Pacific region.
+                MARKETECH APAC centres on delivering quality content such as the latest news, reports, trends, conversations, and insights classified under four main pillars.
             </p>
         </div>
 
         <div class="pillars-grid reveal">
-            <!-- Pillar 1 -->
-            <div class="pillar-card">
+            <!-- Pillar 1: Marketing -->
+            <div class="pillar-card" id="marketing">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🎯</div>
-                    <h3 class="pillar-title">Marketing Strategy & Brand Leadership</h3>
+                    <h3 class="pillar-title">Marketing</h3>
                 </div>
                 <p class="pillar-desc">
-                    Comprehensive reporting on brand campaigns, creative effectiveness, customer engagement frameworks, and strategic pivots from top marketing officers.
+                    Where you can find perspectives on the latest happenings in the marketing and advertising scene from brands and agencies.
                 </p>
                 <ul class="pillar-bullets">
+                    <li>Brand Campaigns & Creative Effectiveness</li>
                     <li>Exclusive CMO & Brand Leader Interviews</li>
-                    <li>Omnichannel & Social Media Case Studies</li>
-                    <li>Brand Purpose, Trust & Consumer Psychology</li>
+                    <li>Agency Perspectives & Industry Strategy</li>
                 </ul>
             </div>
 
-            <!-- Pillar 2 -->
-            <div class="pillar-card">
+            <!-- Pillar 2: Technology -->
+            <div class="pillar-card" id="technology">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">⚡</div>
-                    <h3 class="pillar-title">MarTech & AdTech Disruption</h3>
+                    <h3 class="pillar-title">Technology</h3>
                 </div>
                 <p class="pillar-desc">
-                    Critical evaluations of emerging software tools, generative AI in advertising, programmatic ecosystems, customer data platforms (CDPs), and cookieless tracking.
+                    Sheds light on the different technological news & innovations, particularly in the marketing and advertising technology space.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Generative AI for Creative & Workflow Automation</li>
-                    <li>First-Party Data & Identity Resolution</li>
-                    <li>Programmatic Advertising & Retail Media Networks</li>
+                    <li>MarTech & AdTech Innovation Updates</li>
+                    <li>Generative AI, Automation & CDPs</li>
+                    <li>First-Party Data & Programmatic Ecosystems</li>
                 </ul>
             </div>
 
-            <!-- Pillar 3 -->
-            <div class="pillar-card">
+            <!-- Pillar 3: Platforms -->
+            <div class="pillar-card" id="platforms">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🌐</div>
-                    <h3 class="pillar-title">Platforms & Consumer Touchpoints</h3>
+                    <h3 class="pillar-title">Platforms</h3>
                 </div>
                 <p class="pillar-desc">
-                    Tracking dynamic shifts across e-commerce marketplaces, SuperApps, live social shopping, messaging commerce, and streaming platforms in APAC.
+                    Focuses on delivering updates on the channels where people consume or interact, such as media, apps, e-commerce, e-sports, and more.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Social Commerce & Live Shopping Trends</li>
-                    <li>Mobile App Ecosystems & Conversational AI</li>
-                    <li>Cross-Border Marketplace Expansion</li>
+                    <li>Media, Apps & Consumer Touchpoints</li>
+                    <li>E-Commerce & Social Commerce Updates</li>
+                    <li>E-Sports, Gaming & Streaming Channels</li>
                 </ul>
             </div>
 
-            <!-- Pillar 4 -->
-            <div class="pillar-card">
+            <!-- Pillar 4: SME -->
+            <div class="pillar-card" id="sme">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🚀</div>
-                    <h3 class="pillar-title">SME & Emerging Agency Spotlights</h3>
+                    <h3 class="pillar-title">SME</h3>
                 </div>
                 <p class="pillar-desc">
-                    Demystifying modern marketing technology for growing enterprises and celebrating homegrown boutique creative shops making regional waves.
+                    Spotlights the unique marketing and digital transformation journey of small businesses across the Asia-Pacific region.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Cost-Effective Tech Stacks for SMBs</li>
-                    <li>Boutique Agency Success Stories</li>
-                    <li>Startup Growth Marketing & Scale-up Playbooks</li>
+                    <li>Small Business Marketing Spotlights</li>
+                    <li>SME Digital Transformation Journeys</li>
+                    <li>Scale-Up Growth & Emerging Agencies</li>
                 </ul>
             </div>
         </div>
@@ -217,10 +210,10 @@
 <section id="what-they-offer" class="section-padding offerings-section">
     <div class="container">
         <div class="section-header reveal">
-            <span class="section-tag">What Marketech APAC Offers</span>
+            <span class="section-tag">What MARKETECH APAC Offers</span>
             <h2 class="section-title">Programs, Platforms & Solutions</h2>
             <p class="section-desc">
-                From high-level executive summits and industry-standard awards to proprietary whitepapers, explore the complete portfolio offered by Marketech APAC.
+                From high-level executive summits and industry-standard awards to proprietary whitepapers, explore the complete portfolio offered by MARKETECH APAC.
             </p>
         </div>
 
@@ -350,7 +343,7 @@
 
 @section('extra-scripts')
 <script>
-    // Live WordPress REST API fetch for Marketech APAC
+    // Live WordPress REST API fetch for MARKETECH APAC
     async function loadLiveMarketechPosts() {
         try {
             const res = await fetch('https://marketech-apac.com/wp-json/wp/v2/posts?_embed=1&per_page=3');
@@ -364,7 +357,7 @@
             let html = '';
             posts.forEach(post => {
                 const tempDiv = document.createElement('div');
-                tempDiv.innerHTML = post.title?.rendered || 'Marketech APAC Article';
+                tempDiv.innerHTML = post.title?.rendered || 'MARKETECH APAC Article';
                 const title = tempDiv.textContent;
 
                 const excerptDiv = document.createElement('div');

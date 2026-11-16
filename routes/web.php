@@ -69,6 +69,7 @@ Route::get('/brands/hr-forward-asia', function () {
 // Public Form Submissions
 Route::post('/contact/submit', [ContactController::class, 'submitContact'])->name('contact.submit');
 Route::post('/newsletter/subscribe', [ContactController::class, 'subscribeNewsletter'])->name('newsletter.subscribe');
+Route::post('/interest/submit', [ContactController::class, 'submitInterest'])->name('interest.submit');
 
 // Graceful redirects for legacy auth/admin endpoints
 Route::any('/login', function () {

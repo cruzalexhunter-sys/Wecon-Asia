@@ -1,6 +1,6 @@
 @extends('layouts.brand')
 
-@section('title', 'HR Forward Asia | Pan-Asian Human Capital & Workplace Leadership | WECON Asia')
+@section('title', 'HR Forward Asia | Pan-Asian Human Capital & Workplace Leadership | WECON ASIA')
 @section('meta-description', 'HR Forward Asia is a pan-Asian human capital publication and community empowering HR leaders, talent strategists, recruiters, and executive management.')
 @section('active-hrforward', 'active')
 @section('brand-landing-url', 'https://hrforwardasia.com')
@@ -36,6 +36,14 @@
         box-shadow: 0 16px 36px -6px rgba(192, 108, 68, 0.15);
         border-color: rgba(192, 108, 68, 0.35);
     }
+    @media (min-width: 769px) {
+        .pillars-grid .pillar-card:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+            max-width: calc(50% - 1rem);
+            width: 100%;
+            justify-self: center;
+        }
+    }
     @media (max-width: 768px) {
         .pillars-grid {
             grid-template-columns: 1fr !important;
@@ -54,7 +62,7 @@
         <!-- Hero Left Column -->
         <div class="reveal">
             <nav class="brand-breadcrumb" aria-label="Breadcrumb">
-                <a href="{{ route('home') }}">WECON Asia</a>
+                <a href="{{ route('home') }}">WECON ASIA</a>
                 <span class="sep">/</span>
                 <span>Our Brands</span>
                 <span class="sep">/</span>
@@ -103,7 +111,6 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;" class="reveal">
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🌱</div>
                     <h3 class="briefing-card-title">Human-Centric Leadership</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -113,7 +120,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🔄</div>
                     <h3 class="briefing-card-title">Workplace Evolution</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -123,7 +129,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🚀</div>
                     <h3 class="briefing-card-title">HR Tech Synergy</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -139,108 +144,115 @@
     <div class="container">
         <div class="section-header reveal">
             <span class="section-tag">What The Brand Does</span>
-            <h2 class="section-title">Foundational Workforce Focus Areas</h2>
+            <h2 class="section-title">Seven Core Content Pillars</h2>
             <p class="section-desc">
-                HR Forward Asia focuses its editorial inquiries, regional conferences, and community roundtables around six interconnected human capital priorities.
+                HR Forward Asia focuses its timely reporting and in-depth features around seven core content pillars shaping how organisations navigate change across Asia.
             </p>
         </div>
 
         <div class="pillars-grid reveal">
-            <!-- Pillar 1 -->
-            <div class="pillar-card" id="future-of-work">
-                <span id="legal-landscape" style="position: absolute; top: -90px;"></span>
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">🏢</div>
-                    <h3 class="pillar-title">Future of Work & Hybrid Culture</h3>
-                </div>
-                <p class="pillar-desc">
-                    Analyzing flexible work models, asynchronous productivity workflows, organizational change management, and building cohesion across distributed teams.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>Hybrid & Remote Workplace Policies</li>
-                    <li>Asynchronous Collaboration & Culture Building</li>
-                    <li>Workplace Design & Digital Headquarters</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 2 -->
-            <div class="pillar-card" id="recruitment">
-                <span id="total-rewards" style="position: absolute; top: -90px;"></span>
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">🔍</div>
-                    <h3 class="pillar-title">Talent Acquisition, Total Rewards & Retention</h3>
-                </div>
-                <p class="pillar-desc">
-                    Strategies for employer branding, skills-based hiring, competitive compensation and benefits frameworks, and mitigating executive talent turnover.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>Employer Value Proposition (EVP) Strategies</li>
-                    <li>Skills-First vs. Degree-First Recruitment</li>
-                    <li>Executive Search & Critical Succession Planning</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 3 -->
-            <div class="pillar-card" id="hr-tech">
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">💻</div>
-                    <h3 class="pillar-title">People Analytics & HR Tech</h3>
-                </div>
-                <p class="pillar-desc">
-                    Navigating human resource information systems (HRIS), AI recruitment screening, predictive retention models, and employee lifecycle metrics.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>Modern HRIS & Cloud Payroll Platforms</li>
-                    <li>Predictive Turnover & Performance Analytics</li>
-                    <li>AI Ethical Guardrails in Candidate Sourcing</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 4 -->
-            <div class="pillar-card" id="leadership">
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">🌟</div>
-                    <h3 class="pillar-title">Leadership & Executive Development</h3>
-                </div>
-                <p class="pillar-desc">
-                    Equipping emerging and senior leaders with executive coaching, adaptive change leadership tools, resilience frameworks, and mentorship networks.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>C-Suite Succession & Board Readiness</li>
-                    <li>Mid-Management Upskilling & Coaching</li>
-                    <li>Cross-Cultural Executive Agility in APAC</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 5 -->
-            <div class="pillar-card" id="employee-experience">
-                <div class="pillar-header">
-                    <div class="pillar-icon-box">❤️</div>
-                    <h3 class="pillar-title">DEI & Holistic Employee Wellness</h3>
-                </div>
-                <p class="pillar-desc">
-                    Championing diverse hiring pipelines, workplace equity, neurodiversity, corporate mental health initiatives, and holistic well-being programs.
-                </p>
-                <ul class="pillar-bullets">
-                    <li>Corporate Mental Health & Burnout Prevention</li>
-                    <li>Inclusive Leadership & Gender Equity Benchmarks</li>
-                    <li>Modern Parental & Wellness Benefits Programs</li>
-                </ul>
-            </div>
-
-            <!-- Pillar 6 -->
+            <!-- Pillar 1: Talent Development -->
             <div class="pillar-card" id="talent-development">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">📚</div>
-                    <h3 class="pillar-title">Continuous Upskilling & L&D</h3>
+                    <h3 class="pillar-title">Talent Development</h3>
                 </div>
                 <p class="pillar-desc">
-                    Designing impactful learning and development curricula that prepare workforces for automation, AI literacy, and evolving industry standards.
+                    Developing skills that keep pace with change. This pillar focuses on reskilling, performance management, feedback, and how organisations manage growth, exits, and transitions.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Enterprise Microlearning & On-Demand Platforms</li>
-                    <li>Internal Mobility & Career Pathway Mapping</li>
-                    <li>Workforce Reskilling for the AI Era</li>
+                    <li>Reskilling & Continuous Upskilling</li>
+                    <li>Performance Management & Feedback Loops</li>
+                    <li>Organisational Growth, Exits & Transitions</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 2: Leadership -->
+            <div class="pillar-card" id="leadership">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">Leadership</h3>
+                </div>
+                <p class="pillar-desc">
+                    Leading people through change. We explore leadership development, organisational transformation, evolving CHRO roles, and managing multigenerational, multicultural workforces in Asia.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Leadership Development & Organisational Transformation</li>
+                    <li>Evolving CHRO & Executive Leadership Roles</li>
+                    <li>Multigenerational & Multicultural Teams in Asia</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 3: Employee Experience -->
+            <div class="pillar-card" id="employee-experience">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">Employee Experience</h3>
+                </div>
+                <p class="pillar-desc">
+                    What work feels like across Asia. We look at engagement, retention, workforce realities, and hybrid work—focusing on lived experiences rather than surface-level perks.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Engagement, Retention & Workforce Realities</li>
+                    <li>Hybrid Work & Workplace Culture</li>
+                    <li>Lived Employee Experiences & Well-Being</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 4: Total Rewards -->
+            <div class="pillar-card" id="total-rewards">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">Total Rewards</h3>
+                </div>
+                <p class="pillar-desc">
+                    Pay, benefits, and fairness at scale. This pillar covers compensation, payroll, benefits, and flexible work policies, with a focus on benchmarking and regional localisation.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Compensation, Payroll & Benefits Strategy</li>
+                    <li>Flexible Work Policies & Pay Fairness</li>
+                    <li>Benchmarking & Regional Localisation</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 5: HR Tech -->
+            <div class="pillar-card" id="hr-tech">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">HR Tech</h3>
+                </div>
+                <p class="pillar-desc">
+                    The technology shaping work and HR. From AI and automation to build-vs-buy decisions and new HR roles, this pillar examines what HR tech delivers—and what it doesn't.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>AI, Automation & Modern HRIS Platforms</li>
+                    <li>Build-vs-Buy HR Technology Decisions</li>
+                    <li>Emerging HR Roles & Workforce Analytics</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 6: Recruitment -->
+            <div class="pillar-card" id="recruitment">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">Recruitment</h3>
+                </div>
+                <p class="pillar-desc">
+                    How Asia hires. We cover employer branding, sourcing, assessment, and skills-based hiring across Asian markets, including cross-border recruitment and onboarding effectiveness.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Employer Branding, Sourcing & Assessment</li>
+                    <li>Skills-Based Hiring Across Asian Markets</li>
+                    <li>Cross-Border Recruitment & Onboarding</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 7: Legal Landscape -->
+            <div class="pillar-card" id="legal-landscape">
+                <div class="pillar-header">
+                    <h3 class="pillar-title">Legal Landscape</h3>
+                </div>
+                <p class="pillar-desc">
+                    The rules shaping work. We unpack employment law, workplace policies, and cross-border compliance to help HR leaders manage risk across Asia.
+                </p>
+                <ul class="pillar-bullets">
+                    <li>Employment Law & Workplace Policy Updates</li>
+                    <li>Cross-Border Compliance & Governance</li>
+                    <li>Managing Organisational HR Risk Across Asia</li>
                 </ul>
             </div>
         </div>

@@ -1,7 +1,7 @@
 @extends('layouts.brand')
 
-@section('title', 'Our Story | WECON Asia Media Group')
-@section('meta-description', 'Discover the story, mission, and leadership behind WECON Asia Media Group, founded by CEO Joven Barceñas to connect ideas, people, and opportunities across APAC.')
+@section('title', 'Our Story | WECON ASIA Media Group')
+@section('meta-description', 'Discover the story, mission, and leadership behind WECON ASIA Media Group, founded by CEO Joven Barceñas to connect ideas, people, and opportunities across APAC.')
 @section('brand-landing-url', route('home') . '#stay-connected')
 @section('brand-landing-target', '_self')
 @section('nav-cta-text', 'Stay connected')
@@ -344,7 +344,7 @@
 <section class="story-hero">
     <div class="story-hero-container">
         <nav class="story-breadcrumb" aria-label="Breadcrumb">
-            <a href="{{ route('home') }}">WECON Asia</a>
+            <a href="{{ route('home') }}">WECON ASIA</a>
             <span>/</span>
             <a href="{{ route('home') }}#about">About Us</a>
             <span>/</span>
@@ -352,7 +352,7 @@
         </nav>
 
         <div class="story-hero-badge">
-            <span>The WECON Heritage</span>
+            <span>The WECON ASIA Heritage</span>
         </div>
 
         <h1 class="story-hero-title">
@@ -361,7 +361,7 @@
         </h1>
 
         <p class="story-hero-lead">
-            WECON Asia Media Group was founded on a singular conviction: that Asia-Pacific's rapid economic dynamism deserves a media, events, and business intelligence ecosystem that is authentically regional, intellectually rigorous, and focused on real-world impact.
+            WECON ASIA Media Group was founded on a singular conviction: that Asia-Pacific's rapid economic dynamism deserves a media, events, and business intelligence ecosystem that is authentically regional, intellectually rigorous, and focused on real-world impact.
         </p>
 
     </div>
@@ -384,20 +384,20 @@
                     </div>
                     <h2 class="ceo-name">Joven Barceñas</h2>
                     <div class="ceo-role">Founder & Chief Executive Officer</div>
-                    <div class="ceo-company">WECON Asia Media Group, Inc.</div>
+                    <div class="ceo-company">WECON ASIA Media Group, Inc.</div>
                 </div>
 
                 <!-- CEO Message & Narrative -->
                 <div class="ceo-content-col">
                     <div class="ceo-quote-mark">&ldquo;</div>
                     <blockquote class="ceo-quote-text">
-                        At WECON Asia, our purpose extends far beyond reporting headlines. We exist to convene the thinkers, innovators, and enterprise leaders who are actively defining Asia-Pacific's commercial future — giving them the platforms and cross-border connectivity they need to thrive.
+                        At WECON ASIA, our purpose extends far beyond reporting headlines. We exist to convene the thinkers, innovators, and enterprise leaders who are actively defining Asia-Pacific's commercial future — giving them the platforms and cross-border connectivity they need to thrive.
                     </blockquote>
                     <p class="ceo-bio-text">
-                        Founded by <strong>Joven Barceñas</strong>, WECON Asia originated with a clear observation: while Asia Pacific was witnessing unprecedented commercial and technological transformation, regional business leaders often operated in isolated regional silos without a cohesive intelligence and networking bridge.
+                        Founded by <strong>Joven Barceñas</strong>, WECON ASIA originated with a clear observation: while Asia Pacific was witnessing unprecedented commercial and technological transformation, regional business leaders often operated in isolated regional silos without a cohesive intelligence and networking bridge.
                     </p>
                     <p class="ceo-bio-text">
-                        Under Joven's strategic direction, WECON Asia has evolved from launching <em>MARKETECH APAC</em> into an interconnected media group encompassing <em>UpTech Media</em> and <em>HR Forward Asia</em>. Today, WECON Asia stands as a premier platform for high-level summits, benchmark industry awards, and forward-looking journalism that champions Asian excellence on the global stage.
+                        Under Joven's strategic direction, WECON ASIA has evolved from launching <em>MARKETECH APAC</em> into an interconnected media group encompassing <em>UpTech Media</em> and <em>HR Forward Asia</em>. Today, WECON ASIA stands as a premier platform for high-level summits, benchmark industry awards, and forward-looking journalism that champions Asian excellence on the global stage.
                     </p>
                     <div class="ceo-signature-block">
                         <span class="ceo-tagline">&#x2714; Leadership Grounded in Purpose & Impact</span>
@@ -416,7 +416,7 @@
             <span class="milestones-tag">Our Milestones</span>
             <h2 class="milestones-title">The Journey of Growth</h2>
             <p class="milestones-desc">
-                Key chapters in WECON Asia's continuous trajectory of regional expansion and industry impact.
+                Key chapters in WECON ASIA's continuous trajectory of regional expansion and industry impact.
             </p>
         </div>
 
@@ -447,9 +447,9 @@
             <div class="timeline-item reveal">
                 <div class="timeline-dot"></div>
                 <div class="timeline-year">2024</div>
-                <h3 class="timeline-heading">WECON Asia Media Group & Ecosystem Expansion</h3>
+                <h3 class="timeline-heading">WECON ASIA Media Group & Ecosystem Expansion</h3>
                 <p class="timeline-body">
-                    Formally structured as WECON Asia Media Group, Inc. to house a multi-brand ecosystem. Launched <strong>UpTech Media</strong> to serve the enterprise tech sector and <strong>HR Forward Asia</strong> to empower workplace culture and leadership.
+                    Formally structured as WECON ASIA Media Group, Inc. to house a multi-brand ecosystem. Launched <strong>UpTech Media</strong> to serve the enterprise tech sector and <strong>HR Forward Asia</strong> to empower workplace culture and leadership.
                 </p>
             </div>
 

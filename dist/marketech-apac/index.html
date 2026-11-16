@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Marketech APAC | Marketing Technology & Brand Intelligence | WECON Asia</title>
-    <meta name="description" content="Marketech APAC is Asia-Pacific's premier marketing technology intelligence platform reporting on digital advertising, MarTech innovation, and brand strategy across APAC.">
+    <title>MARKETECH APAC | Marketing Technology & Brand Intelligence | WECON ASIA</title>
+    <meta name="description" content="MARKETECH APAC is Asia-Pacific's premier marketing technology intelligence platform reporting on digital advertising, MarTech innovation, and brand strategy across APAC.">
     <meta name="csrf-token" content="">
 
     <!-- Google Fonts -->
@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/assets/app-CIy5YROm.css">
+    <link rel="stylesheet" href="/assets/app-D5zPh8z1.css">
     <script type="module" src="/assets/app-DMsN-rLE.js"></script>
 
     <style>
@@ -199,6 +199,13 @@
             box-shadow: 0 6px 20px rgba(11, 43, 85, 0.25);
             filter: brightness(1.08);
             color: #FFFFFF;
+        }
+        .cta-arrow {
+            display: inline-block;
+            transition: transform 0.25s ease;
+        }
+        .nav-cta-btn:hover .cta-arrow {
+            transform: translateX(4px);
         }
         .nav-toggle {
             display: none;
@@ -1564,23 +1571,51 @@
         }
         .contact-chat-icons {
             display: flex;
-            gap: 0.45rem;
+            align-items: center;
+            gap: 0.5rem;
         }
         .chat-icon-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 24px;
-            height: 24px;
+            width: 26px;
+            height: 26px;
             border-radius: 50%;
             background: #F1F5F9;
-            color: var(--navy);
-            font-size: 0.68rem;
+            color: #334155;
             text-decoration: none;
-            transition: all 0.2s;
+            transition: all 0.2s ease;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
         }
-        .chat-icon-btn:hover {
-            transform: scale(1.1);
+        .chat-icon-btn svg {
+            display: block;
+        }
+        .chat-icon-btn.chat-icon-phone {
+            background: #EFF6FF;
+            color: #1D4ED8;
+        }
+        .chat-icon-btn.chat-icon-phone:hover {
+            background: #1D4ED8;
+            color: #FFFFFF;
+            transform: scale(1.12);
+        }
+        .chat-icon-btn.chat-icon-viber {
+            background: #F5F3FF;
+            color: #7360F2;
+        }
+        .chat-icon-btn.chat-icon-viber:hover {
+            background: #7360F2;
+            color: #FFFFFF;
+            transform: scale(1.12);
+        }
+        .chat-icon-btn.chat-icon-whatsapp {
+            background: #ECFDF5;
+            color: #16A34A;
+        }
+        .chat-icon-btn.chat-icon-whatsapp:hover {
+            background: #25D366;
+            color: #FFFFFF;
+            transform: scale(1.12);
         }
         .contact-email-dept {
             font-size: 0.73rem;
@@ -1649,6 +1684,52 @@
             resize: none;
             padding: 0.4rem 0.65rem;
             line-height: 1.35;
+        }
+        .contact-brands-group {
+            margin: 0.1rem 0 0.05rem;
+        }
+        .contact-brands-label {
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #0F172A;
+            margin-bottom: 0.3rem;
+        }
+        .contact-brands-checkgrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.45rem;
+        }
+        .contact-brand-checkitem {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.4rem 0.55rem;
+            border: 1px solid #CBD5E1;
+            border-radius: 6px;
+            background: #F8FAFC;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: #1E293B;
+            cursor: pointer;
+            transition: border-color 0.2s, background-color 0.2s;
+            user-select: none;
+        }
+        .contact-brand-checkitem:hover {
+            border-color: var(--brand-primary, #1261B5);
+            background: var(--brand-subtle, #EFF6FF);
+        }
+        .contact-brand-checkitem:has(input:checked) {
+            border-color: var(--brand-primary, #1261B5);
+            background: var(--brand-subtle, #EFF6FF);
+            color: var(--navy);
+        }
+        .contact-brand-checkitem input[type="checkbox"] {
+            width: 13px;
+            height: 13px;
+            margin: 0;
+            accent-color: var(--brand-primary, #1261B5);
+            cursor: pointer;
+            flex-shrink: 0;
         }
         .contact-consent-quote {
             font-size: 0.66rem;
@@ -1734,6 +1815,9 @@
             .contact-team-modal-container { padding: 1.25rem 1rem; }
             .contact-form-row { grid-template-columns: 1fr; }
         }
+        @media (max-width: 600px) {
+            .contact-brands-checkgrid { grid-template-columns: 1fr; }
+        }
     </style>
     
 <style>
@@ -1785,7 +1869,7 @@
     <nav id="navbar" role="navigation" aria-label="Main Navigation">
         <div class="nav-container">
             <!-- Logo Lockup -->
-            <a href="/" class="nav-logo" aria-label="WECON Home">
+            <a href="/" class="nav-logo" aria-label="WECON ASIA Home">
                 <img src="/images/WECON ASIA (2LINE)_Horizontal_Coloured.png" alt="WECON ASIA" class="nav-logo-img" onerror="this.style.display='none'">
             </a>
 
@@ -1804,16 +1888,16 @@
                 <li><a href="/hr-forward-asia" id="nav-hrforward" class="">HR Forward Asia</a></li>
                 <li><a href="#contact" id="nav-contact" class="open-contact-modal" onclick="document.getElementById('modal-contact-team').classList.add('open'); document.body.style.overflow='hidden'; return false;">Contact</a></li>
                 <li class="mobile-cta">
-                    <a href="https://marketech-apac.com)" target="_blank" rel="noopener noreferrer" class="nav-cta-btn">
-                        Visit Official Site &rarr;
+                    <a href="https://marketech-apac.com" target="_blank" rel="noopener noreferrer" class="nav-cta-btn">
+                        <span>Visit Official Site</span> <span class="cta-arrow">&rarr;</span>
                     </a>
                 </li>
             </ul>
 
             <!-- Right Side CTA: Link to Brand's Landing Page or Connected -->
             <div class="nav-cta-wrapper">
-                <a href="https://marketech-apac.com)" target="_blank" rel="noopener noreferrer" class="nav-cta-btn" id="nav-connected-btn">
-                    Visit Official Site &rarr;
+                <a href="https://marketech-apac.com" target="_blank" rel="noopener noreferrer" class="nav-cta-btn" id="nav-connected-btn">
+                    <span>Visit Official Site</span> <span class="cta-arrow">&rarr;</span>
                 </a>
             </div>
         </div>
@@ -1830,11 +1914,11 @@
         <!-- Hero Left Column -->
         <div class="reveal">
             <nav class="brand-breadcrumb" aria-label="Breadcrumb">
-                <a href="/">WECON Asia</a>
+                <a href="/">WECON ASIA</a>
                 <span class="sep">/</span>
                 <span>Our Brands</span>
                 <span class="sep">/</span>
-                <span class="current">Marketech APAC</span>
+                <span class="current">MARKETECH APAC</span>
             </nav>
 
             <div class="brand-hero-badge">
@@ -1846,7 +1930,7 @@
             </h1>
 
             <p class="brand-hero-desc">
-                Marketech APAC is the dedicated digital media and community platform spotlighting breakthrough innovations in marketing technology, digital advertising, consumer experience, and brand strategy across Southeast Asia, East Asia, South Asia, and ANZ.
+                MARKETECH APAC is the dedicated digital media and community platform spotlighting breakthrough innovations in marketing technology, digital advertising, consumer experience, and brand strategy across Southeast Asia, East Asia, South Asia, and ANZ.
             </p>
 
             <div class="brand-hero-actions">
@@ -1861,7 +1945,7 @@
 
         <!-- Hero Right Column: Floating Brand Icon -->
         <div class="brand-hero-logo-wrap reveal" style="transition-delay: 0.15s">
-            <img src="/images/Icons/MarkeTech Apac.png" alt="Marketech APAC Icon" class="brand-hero-floating-icon">
+            <img src="/images/Icons/MarkeTech Apac.png" alt="MARKETECH APAC Icon" class="brand-hero-floating-icon">
         </div>
     </div>
 </section>
@@ -1872,14 +1956,13 @@
         <div class="section-header reveal">
             <h2 class="section-title">Bridging Asia-Pacific's Marketing Ecosystem</h2>
             <p class="section-desc">
-                From high-growth Southeast Asian startups to multinational enterprises in Singapore, Australia, and Hong Kong, Marketech APAC delivers the actionable insights brands need to navigate digital transformation.
+                From high-growth Southeast Asian startups to multinational enterprises in Singapore, Australia, and Hong Kong, MARKETECH APAC delivers the actionable insights brands need to navigate digital transformation.
             </p>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;" class="reveal">
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🎯</div>
                     <h3 class="briefing-card-title">Our Mission</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -1889,7 +1972,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🌐</div>
                     <h3 class="briefing-card-title">Pan-Asian Reach</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -1899,7 +1981,6 @@
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <div class="briefing-icon-box">🤝</div>
                     <h3 class="briefing-card-title">Collaborative Hub</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
@@ -1917,72 +1998,68 @@
             <span class="section-tag">What The Brand Does</span>
             <h2 class="section-title">Four Foundational Content Pillars</h2>
             <p class="section-desc">
-                Marketech APAC structures its reporting, community events, and industry dialogues around four essential sectors driving business expansion across the Asia-Pacific region.
+                MARKETECH APAC centres on delivering quality content such as the latest news, reports, trends, conversations, and insights classified under four main pillars.
             </p>
         </div>
 
         <div class="pillars-grid reveal">
-            <!-- Pillar 1 -->
-            <div class="pillar-card">
+            <!-- Pillar 1: Marketing -->
+            <div class="pillar-card" id="marketing">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🎯</div>
-                    <h3 class="pillar-title">Marketing Strategy & Brand Leadership</h3>
+                    <h3 class="pillar-title">Marketing</h3>
                 </div>
                 <p class="pillar-desc">
-                    Comprehensive reporting on brand campaigns, creative effectiveness, customer engagement frameworks, and strategic pivots from top marketing officers.
+                    Where you can find perspectives on the latest happenings in the marketing and advertising scene from brands and agencies.
                 </p>
                 <ul class="pillar-bullets">
+                    <li>Brand Campaigns & Creative Effectiveness</li>
                     <li>Exclusive CMO & Brand Leader Interviews</li>
-                    <li>Omnichannel & Social Media Case Studies</li>
-                    <li>Brand Purpose, Trust & Consumer Psychology</li>
+                    <li>Agency Perspectives & Industry Strategy</li>
                 </ul>
             </div>
 
-            <!-- Pillar 2 -->
-            <div class="pillar-card">
+            <!-- Pillar 2: Technology -->
+            <div class="pillar-card" id="technology">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">⚡</div>
-                    <h3 class="pillar-title">MarTech & AdTech Disruption</h3>
+                    <h3 class="pillar-title">Technology</h3>
                 </div>
                 <p class="pillar-desc">
-                    Critical evaluations of emerging software tools, generative AI in advertising, programmatic ecosystems, customer data platforms (CDPs), and cookieless tracking.
+                    Sheds light on the different technological news & innovations, particularly in the marketing and advertising technology space.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Generative AI for Creative & Workflow Automation</li>
-                    <li>First-Party Data & Identity Resolution</li>
-                    <li>Programmatic Advertising & Retail Media Networks</li>
+                    <li>MarTech & AdTech Innovation Updates</li>
+                    <li>Generative AI, Automation & CDPs</li>
+                    <li>First-Party Data & Programmatic Ecosystems</li>
                 </ul>
             </div>
 
-            <!-- Pillar 3 -->
-            <div class="pillar-card">
+            <!-- Pillar 3: Platforms -->
+            <div class="pillar-card" id="platforms">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🌐</div>
-                    <h3 class="pillar-title">Platforms & Consumer Touchpoints</h3>
+                    <h3 class="pillar-title">Platforms</h3>
                 </div>
                 <p class="pillar-desc">
-                    Tracking dynamic shifts across e-commerce marketplaces, SuperApps, live social shopping, messaging commerce, and streaming platforms in APAC.
+                    Focuses on delivering updates on the channels where people consume or interact, such as media, apps, e-commerce, e-sports, and more.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Social Commerce & Live Shopping Trends</li>
-                    <li>Mobile App Ecosystems & Conversational AI</li>
-                    <li>Cross-Border Marketplace Expansion</li>
+                    <li>Media, Apps & Consumer Touchpoints</li>
+                    <li>E-Commerce & Social Commerce Updates</li>
+                    <li>E-Sports, Gaming & Streaming Channels</li>
                 </ul>
             </div>
 
-            <!-- Pillar 4 -->
-            <div class="pillar-card">
+            <!-- Pillar 4: SME -->
+            <div class="pillar-card" id="sme">
                 <div class="pillar-header">
-                    <div class="pillar-icon-box">🚀</div>
-                    <h3 class="pillar-title">SME & Emerging Agency Spotlights</h3>
+                    <h3 class="pillar-title">SME</h3>
                 </div>
                 <p class="pillar-desc">
-                    Demystifying modern marketing technology for growing enterprises and celebrating homegrown boutique creative shops making regional waves.
+                    Spotlights the unique marketing and digital transformation journey of small businesses across the Asia-Pacific region.
                 </p>
                 <ul class="pillar-bullets">
-                    <li>Cost-Effective Tech Stacks for SMBs</li>
-                    <li>Boutique Agency Success Stories</li>
-                    <li>Startup Growth Marketing & Scale-up Playbooks</li>
+                    <li>Small Business Marketing Spotlights</li>
+                    <li>SME Digital Transformation Journeys</li>
+                    <li>Scale-Up Growth & Emerging Agencies</li>
                 </ul>
             </div>
         </div>
@@ -1993,10 +2070,10 @@
 <section id="what-they-offer" class="section-padding offerings-section">
     <div class="container">
         <div class="section-header reveal">
-            <span class="section-tag">What Marketech APAC Offers</span>
+            <span class="section-tag">What MARKETECH APAC Offers</span>
             <h2 class="section-title">Programs, Platforms & Solutions</h2>
             <p class="section-desc">
-                From high-level executive summits and industry-standard awards to proprietary whitepapers, explore the complete portfolio offered by Marketech APAC.
+                From high-level executive summits and industry-standard awards to proprietary whitepapers, explore the complete portfolio offered by MARKETECH APAC.
             </p>
         </div>
 
@@ -2131,11 +2208,11 @@
             <div class="footer-grid">
                 <!-- Brand Column -->
                 <div class="footer-brand-col">
-                    <a href="/" class="footer-logo-link" aria-label="WECON Home">
+                    <a href="/" class="footer-logo-link" aria-label="WECON ASIA Home">
                         <img src="/images/wecon-asia-logo-tight.png" alt="WECON ASIA" class="footer-logo-img" onerror="this.style.display='none';">
                     </a>
                     <p>
-                        Wecon Asia Media Group, Inc. is an Asia-Pacific media, events, and business information ecosystem connecting leaders, ideas, and transformative opportunities.
+                        WECON ASIA Media Group, Inc. is an Asia-Pacific media, events, and business information ecosystem connecting leaders, ideas, and transformative opportunities.
                     </p>
 
                     <!-- Address Location & Company Number (Text Only) -->
@@ -2156,11 +2233,11 @@
                     </div>
                 </div>
 
-                <!-- Column 1: WECON -->
+                <!-- Column 1: WECON ASIA -->
                 <div>
-                    <h4 class="footer-col-title">WECON</h4>
+                    <h4 class="footer-col-title">WECON ASIA</h4>
                     <ul class="footer-links">
-                        <li><a href="/#about">About WECON</a></li>
+                        <li><a href="/#about">About WECON ASIA</a></li>
                         <li><a href="/vision-mission">Our Vision & Mission</a></li>
                         <li><a href="/our-story">Our Story</a></li>
                     </ul>
@@ -2170,10 +2247,10 @@
                 <div>
                     <h4 class="footer-col-title">PUBLICATIONS</h4>
                     <div class="footer-pub-dropdowns">
-                        <!-- Brand 1: Marketech APAC -->
+                        <!-- Brand 1: MARKETECH APAC -->
                         <details class="footer-pub-accordion">
                             <summary class="footer-pub-summary">
-                                <span>Marketech APAC</span>
+                                <span>MARKETECH APAC</span>
                                 <span class="footer-pub-chevron">&#9662;</span>
                             </summary>
                             <div class="footer-pub-content">
@@ -2254,11 +2331,11 @@
             <!-- Footer Bottom Bar -->
             <div class="footer-bottom">
                 <div>
-                    &copy; 2025 WECON Asia Media Group, Inc. All rights reserved.
+                    &copy; 2025 WECON ASIA Media Group, Inc. All rights reserved.
                 </div>
                 <div class="footer-legal-links">
-                    <a href="#privacy" onclick="alert('Privacy Policy: WECON adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>
-                    <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>
+                    <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>
+                    <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>
                     <a href="#sitemap">Sitemap</a>
                 </div>
             </div>
@@ -2277,7 +2354,7 @@
                         Get In Touch with Us
                     </h2>
                     <p class="contact-team-subtext">
-                        Connect with us to stay up-to-date on the latest news and events, network with industry professionals, and gain access to exclusive insights and resources across the Asia-Pacific.
+                        Connect with WECON ASIA to stay up-to-date on the latest industry news and events, network with professionals across Asia-Pacific, and gain access to exclusive insights and resources.
                     </p>
 
                     <!-- Office Card -->
@@ -2309,9 +2386,15 @@
                             +63 917 319 5762
                         </div>
                         <div class="contact-chat-icons">
-                            <a href="tel:+639173195762" class="chat-icon-btn" title="Phone Call">&#x1F4DE;</a>
-                            <a href="#" class="chat-icon-btn" title="Viber">&#x1F4AC;</a>
-                            <a href="#" class="chat-icon-btn" title="WhatsApp">&#x1F4AC;</a>
+                            <a href="tel:+639173195762" class="chat-icon-btn chat-icon-phone" title="Phone Call" aria-label="Phone Call">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </a>
+                            <a href="viber://chat?number=%2B639173195762" target="_blank" rel="noopener" class="chat-icon-btn chat-icon-viber" title="Viber" aria-label="Viber">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M11.4 0C9.473.028 5.333.344 3.02 2.467 1.302 4.187.696 6.7.633 9.817.57 12.933.488 18.776 6.12 20.36h.003l-.004 2.416s-.037.977.61 1.177c.777.242 1.234-.5 1.98-1.302.407-.44.972-1.084 1.397-1.58 3.85.326 6.812-.416 7.15-.525.776-.252 5.176-.816 5.892-6.657.74-6.02-.36-9.83-2.34-11.546-.596-.55-3.006-2.3-8.375-2.323 0 0-.395-.025-1.037-.017zm.058 1.693c.545-.004.88.017.88.017 4.542.02 6.717 1.388 7.222 1.846 1.675 1.435 2.53 4.868 1.906 9.897v.002c-.604 4.878-4.174 5.184-4.832 5.395-.28.09-2.882.737-6.153.524 0 0-2.436 2.94-3.197 3.704-.12.12-.26.167-.352.144-.13-.033-.166-.188-.165-.414l.02-4.018c-4.762-1.32-4.485-6.292-4.43-8.895.054-2.604.543-4.738 1.996-6.173 1.96-1.773 5.474-2.018 7.11-2.03zm.38 2.602c-.167 0-.303.135-.304.302 0 .167.133.303.3.305 1.624.01 2.946.537 4.028 1.592 1.073 1.046 1.62 2.468 1.633 4.334.002.167.14.3.307.3.166-.002.3-.138.3-.304-.014-1.984-.618-3.596-1.816-4.764-1.19-1.16-2.692-1.753-4.447-1.765zm-3.96.695c-.19-.032-.4.005-.616.117l-.01.002c-.43.247-.816.562-1.146.932-.002.004-.006.004-.008.008-.267.323-.42.638-.46.948-.008.046-.01.093-.007.14 0 .136.022.27.065.4l.013.01c.135.48.473 1.276 1.205 2.604.42.768.903 1.5 1.446 2.186.27.344.56.673.87.984l.132.132c.31.308.64.6.984.87.686.543 1.418 1.027 2.186 1.447 1.328.733 2.126 1.07 2.604 1.206l.01.014c.13.042.265.064.402.063.046.002.092 0 .138-.008.31-.036.627-.19.948-.46.004 0 .003-.002.008-.005.37-.33.683-.72.93-1.148l.003-.01c.225-.432.15-.842-.18-1.12-.004 0-.698-.58-1.037-.83-.36-.255-.73-.492-1.113-.71-.51-.285-1.032-.106-1.248.174l-.447.564c-.23.283-.657.246-.657.246-3.12-.796-3.955-3.955-3.955-3.955s-.037-.426.248-.656l.563-.448c.277-.215.456-.737.17-1.248-.217-.383-.454-.756-.71-1.115-.25-.34-.826-1.033-.83-1.035-.137-.165-.31-.265-.502-.297zm4.49.88c-.158.002-.29.124-.3.282-.01.167.115.312.282.324 1.16.085 2.017.466 2.645 1.15.63.688.93 1.524.906 2.57-.002.168.13.306.3.31.166.003.305-.13.31-.297.025-1.175-.334-2.193-1.067-2.994-.74-.81-1.777-1.253-3.05-1.346h-.024zm.463 1.63c-.16.002-.29.127-.3.287-.008.167.12.31.288.32.523.028.875.175 1.113.422.24.245.388.62.416 1.164.01.167.15.295.318.287.167-.008.295-.15.287-.317-.03-.644-.215-1.178-.58-1.557-.367-.378-.893-.574-1.52-.607h-.018z"/></svg>
+                            </a>
+                            <a href="https://wa.me/639173195762" target="_blank" rel="noopener" class="chat-icon-btn chat-icon-whatsapp" title="WhatsApp" aria-label="WhatsApp">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                            </a>
                         </div>
                     </div>
 
@@ -2324,16 +2407,20 @@
                             <h3 class="contact-card-title">Email Us</h3>
                         </div>
                         <div class="contact-email-dept">
-                            <span class="dept-label">General:</span>
-                            <a href="mailto:hello@wecon.asia" class="dept-email">hello@wecon.asia</a>
+                            <span class="dept-label">Editorial:</span>
+                            <a href="mailto:editorial@wecon.asia" class="dept-email">editorial@wecon.asia</a>
                         </div>
                         <div class="contact-email-dept">
-                            <span class="dept-label">Partnerships & Sales:</span>
+                            <span class="dept-label">Sales:</span>
                             <a href="mailto:sales@wecon.asia" class="dept-email">sales@wecon.asia</a>
                         </div>
                         <div class="contact-email-dept">
-                            <span class="dept-label">Editorial:</span>
-                            <a href="mailto:editorial@wecon.asia" class="dept-email">editorial@wecon.asia</a>
+                            <span class="dept-label">Subscription:</span>
+                            <a href="mailto:subscription@wecon.asia" class="dept-email">subscription@wecon.asia</a>
+                        </div>
+                        <div class="contact-email-dept">
+                            <span class="dept-label">Others:</span>
+                            <a href="mailto:management@wecon.asia" class="dept-email">management@wecon.asia</a>
                         </div>
                     </div>
                 </div>
@@ -2341,42 +2428,63 @@
                 <!-- RIGHT COLUMN: Contact Form -->
                 <div class="contact-team-right-col">
                     <h2 class="contact-form-heading">
-                        
+                        Connect with WECON ASIA TEAM
                     </h2>
 
                     <form id="contact-team-form" class="contact-team-form">
                         
                         <!-- Row 1: First Name | Last Name -->
                         <div class="contact-form-row">
-                            <input type="text" name="first_name" class="contact-input" placeholder="First Name" required>
-                            <input type="text" name="last_name" class="contact-input" placeholder="Last Name" required>
+                            <input type="text" name="first_name" class="contact-input" placeholder="First Name *" required>
+                            <input type="text" name="last_name" class="contact-input" placeholder="Last Name *" required>
                         </div>
 
                         <!-- Row 2: Business Email | Contact Number -->
                         <div class="contact-form-row">
-                            <input type="email" name="business_email" class="contact-input" placeholder="Business Email" required>
-                            <input type="tel" name="contact_number" class="contact-input" placeholder="Contact Number">
+                            <input type="email" name="business_email" class="contact-input" placeholder="Business Email *" required>
+                            <input type="tel" name="contact_number" class="contact-input" placeholder="Contact Number *" required>
                         </div>
 
                         <!-- Row 3: Job Title | Company Name -->
                         <div class="contact-form-row">
                             <input type="text" name="job_title" class="contact-input" placeholder="Job Title">
-                            <input type="text" name="company_name" class="contact-input" placeholder="Company Name">
+                            <input type="text" name="company_name" class="contact-input" placeholder="Company Name *" required>
                         </div>
 
                         <!-- Row 4: Purpose of connecting -->
                         <div class="contact-form-group">
-                            <input type="text" name="purpose" class="contact-input" placeholder="Purpose of connecting">
+                            <input type="text" name="purpose" class="contact-input" placeholder="Purpose of connecting *" required>
                         </div>
 
                         <!-- Row 5: Please share details -->
                         <div class="contact-form-group">
-                            <textarea name="details" class="contact-input contact-textarea" placeholder="Please share details"></textarea>
+                            <textarea name="details" class="contact-input contact-textarea" placeholder="Please share details *" required></textarea>
+                        </div>
+
+                        <!-- Row 6: Brand Website Checkboxes -->
+                        <div class="contact-brands-group">
+                            <div class="contact-brands-label">
+                                Select the brand website(s) you are interested in <span class="required-flag">*</span>
+                            </div>
+                            <div class="contact-brands-checkgrid">
+                                <label class="contact-brand-checkitem">
+                                    <input type="checkbox" name="brands[]" value="MARKETECH APAC">
+                                    <span>MARKETECH APAC</span>
+                                </label>
+                                <label class="contact-brand-checkitem">
+                                    <input type="checkbox" name="brands[]" value="UpTech Media">
+                                    <span>UpTech Media</span>
+                                </label>
+                                <label class="contact-brand-checkitem">
+                                    <input type="checkbox" name="brands[]" value="HR Forward Asia">
+                                    <span>HR Forward Asia</span>
+                                </label>
+                            </div>
                         </div>
 
                         <!-- Consent Quote text -->
                         <p class="contact-consent-quote">
-                            By submitting this form, I understand WECON Asia's Terms & Conditions and Cookies & Privacy Policy. Opt to receive marketing tips, insights, invitations, and product updates via email from WECON Asia and its brands.
+                            By submitting this form, I understand WECON ASIA’s Terms & Conditions and Cookies & Privacy Policy. Opt to receive industry insights, event invitations, updates, and more via email from WECON ASIA. Please note that your consent is voluntary and you are under no obligation to opt-in. Even if you choose to consent now, you are welcome to come back and opt-out at any time.
                         </p>
 
                         <!-- Consent Checkbox -->
@@ -2384,8 +2492,8 @@
                             <input type="checkbox" name="consent_agreed" value="1" required>
                             <span>
                                 I agree to the 
-                                <a href="/#final-cta" target="_blank" rel="noopener noreferrer">Terms & Conditions</a> and 
-                                <a href="/#final-cta" target="_blank" rel="noopener noreferrer">Privacy Policy</a>. 
+                                <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>, 
+                                <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy and Cookie Policy</a>. 
                                 <span class="required-flag">(Required)</span>
                             </span>
                         </label>
@@ -2640,13 +2748,24 @@
         if (contactTeamForm) {
             contactTeamForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
-                if (contactSubmitBtn) {
-                    contactSubmitBtn.disabled = true;
-                    contactSubmitBtn.textContent = 'Submitting...';
-                }
                 if (contactTeamStatus) {
                     contactTeamStatus.className = 'contact-form-status';
                     contactTeamStatus.style.display = 'none';
+                }
+
+                const checkedBrands = contactTeamForm.querySelectorAll('input[name="brands[]"]:checked');
+                if (checkedBrands.length === 0) {
+                    if (contactTeamStatus) {
+                        contactTeamStatus.textContent = 'Please select at least one brand website you are interested in.';
+                        contactTeamStatus.className = 'contact-form-status error';
+                        contactTeamStatus.style.display = 'block';
+                    }
+                    return;
+                }
+
+                if (contactSubmitBtn) {
+                    contactSubmitBtn.disabled = true;
+                    contactSubmitBtn.textContent = 'Submitting...';
                 }
 
                 try {
