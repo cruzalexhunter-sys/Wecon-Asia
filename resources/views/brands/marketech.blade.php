@@ -228,17 +228,12 @@
             <!-- Offering 1: Conferences -->
             <div class="offering-card" id="conferences">
                 <span class="offering-tag">Flagship Conferences</span>
-                <h3 class="offering-title">Regional Summits & Conferences</h3>
+                <h3 class="offering-title">Regional Summits &amp; Conferences</h3>
                 <p class="offering-desc">
-                    Premier industry gatherings convening CMOs, enterprise brands, and technology innovators for high-impact keynotes, case studies, and networking.
+                    Join marketing leaders, brand builders, and innovators across APAC for energizing keynotes, practical case studies, and meaningful connections you can put straight into action.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> What's NEXT in Marketing Summit (PH, MY, SG)</li>
-                    <li><span>•</span> Retail & E-Commerce Innovation Conference</li>
-                    <li><span>•</span> Digital Experience Asia & Advertising Summit</li>
-                </ul>
-                <a href="https://marketech-apac.com/featured-events/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    View Event Calendar &rarr;
+                <a href="https://marketech-apac.com/conferences-events/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    View Conference Event &rarr;
                 </a>
             </div>
 
@@ -247,15 +242,10 @@
                 <span class="offering-tag">Industry Recognition</span>
                 <h3 class="offering-title">Prestigious Regional Awards</h3>
                 <p class="offering-desc">
-                    Honoring groundbreaking campaigns, innovative tech vendors, forward-thinking agencies, and transformational marketing leaders across the Asia Pacific.
+                    Celebrate the bold campaigns, standout teams, and inspiring leaders shaping marketing across Asia-Pacific—and put your own team's achievements in the spotlight.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Retail & E-Commerce Excellence Awards (REA)</li>
-                    <li><span>•</span> The NEXT Awards & Marketing Tech Awards</li>
-                    <li><span>•</span> Empowered Women in Tech & Leadership</li>
-                </ul>
-                <a href="https://marketech-apac.com/awards/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Explore Award Categories &rarr;
+                <a href="https://marketech-apac.com/awards-events/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Explore Awards Line Up &rarr;
                 </a>
             </div>
 
@@ -264,66 +254,46 @@
                 <span class="offering-tag">Executive Dialogues</span>
                 <h3 class="offering-title">Closed-Door CXO Roundtables</h3>
                 <p class="offering-desc">
-                    Chatham House rule, invitation-only gatherings where senior enterprise decision-makers dissect real-world marketing technology roadblocks and shared solutions.
+                    Pull up a seat at candid, invitation-only conversations where senior leaders swap real experiences, tackle shared challenges, and build trusted peer relationships.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Intimate peer-to-peer executive dinners</li>
-                    <li><span>•</span> Curated discussions with pre-qualified buyers</li>
-                    <li><span>•</span> Executive summaries & post-event report briefs</li>
-                </ul>
-                <a href="https://marketech-apac.com/about-marketech-apac/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Request an Invitation &rarr;
+                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="MARKETECH APAC">
+                    Register Your Interest &rarr;
                 </a>
             </div>
 
             <!-- Offering 4: Research & Whitepapers -->
             <div class="offering-card">
                 <span class="offering-tag">Market Intelligence</span>
-                <h3 class="offering-title">Whitepapers & Custom Research</h3>
+                <h3 class="offering-title">Whitepapers &amp; Custom Research</h3>
                 <p class="offering-desc">
-                    Co-developed reports in collaboration with global tech giants (such as Braze, Infobip) providing data-backed benchmarks on consumer behavior and tech adoption.
+                    Get clear, practical benchmarks on consumer behavior and tech adoption through research reports co-created with global industry partners to guide your next move.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> APAC Consumer Engagement Reports</li>
-                    <li><span>•</span> Cookieless Era Preparedness Guides</li>
-                    <li><span>•</span> Social Commerce & Conversational AI Studies</li>
-                </ul>
-                <a href="https://marketech-apac.com" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Browse Research Library &rarr;
+                <a href="https://marketech-apac.com/reports/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Visit Latest Report &rarr;
                 </a>
             </div>
 
             <!-- Offering 5: Editorial & Sponsored Content -->
             <div class="offering-card">
                 <span class="offering-tag">Brand Storytelling</span>
-                <h3 class="offering-title">Editorial & Thought Leadership</h3>
+                <h3 class="offering-title">Editorial &amp; Thought Leadership</h3>
                 <p class="offering-desc">
-                    Reach over 180,000 monthly marketing leaders through sponsored editorial features, video interviews, executive spotlights, and newsletter takeovers.
+                    Share your brand's story with over 180,000 monthly marketing leaders through engaging interviews, spotlight features, and newsletters that spark real conversations.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> In-depth executive Q&A interviews</li>
-                    <li><span>•</span> Featured product launches & case studies</li>
-                    <li><span>•</span> Targeted APAC industry newsletter distribution</li>
-                </ul>
-                <a href="https://marketech-apac.com/about-marketech-apac/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Download Media Kit &rarr;
+                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="MARKETECH APAC">
+                    Request Storytelling Kit &rarr;
                 </a>
             </div>
 
-            <!-- Offering 6: Brand Partnerships -->
+            <!-- Offering 6: Sponsorship -->
             <div class="offering-card">
-                <span class="offering-tag">Integrated Partnerships</span>
-                <h3 class="offering-title">Custom Webinars & Event Sponsorship</h3>
+                <span class="offering-tag">Sponsorship</span>
+                <h3 class="offering-title">Event &amp; Brand Sponsorship</h3>
                 <p class="offering-desc">
-                    Full-service event sponsorships and bespoke virtual summits engineered to position your solution before qualified regional enterprise decision-makers.
+                    Put your brand front and center at our flagship summits and digital experiences—connect directly with decision-makers, showcase your solutions, and grow your regional presence.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Keynote speaker & panel placement</li>
-                    <li><span>•</span> High-intent B2B lead generation</li>
-                    <li><span>•</span> Multi-channel promotional campaigns across APAC</li>
-                </ul>
-                <a href="{{ route('home') }}#final-cta" class="offering-cta">
-                    Connect With Our Partnerships Team &rarr;
+                <a href="#modal-sponsor" class="offering-cta open-sponsor-modal" data-brand="MARKETECH APAC">
+                    Become a Sponsor &rarr;
                 </a>
             </div>
         </div>

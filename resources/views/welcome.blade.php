@@ -3543,7 +3543,7 @@
         <div class="section-header reveal">
             <h2 class="section-title">Let&rsquo;s Stay Connected</h2>
             <p class="section-desc">
-                Tell us about your organization&rsquo;s goals and interests across our three specialized publications. Whether you are seeking thought leadership collaborations, award nominations, summit passes, or sharing executive insights, our team will connect you with the most relevant WECON ASIA initiatives.
+                Tell us your organization’s goals and interests across our three publications so we can connect you with the most relevant WECON ASIA opportunities and initiatives.
             </p>
         </div>
 

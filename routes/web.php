@@ -70,6 +70,8 @@ Route::get('/brands/hr-forward-asia', function () {
 Route::post('/contact/submit', [ContactController::class, 'submitContact'])->name('contact.submit');
 Route::post('/newsletter/subscribe', [ContactController::class, 'subscribeNewsletter'])->name('newsletter.subscribe');
 Route::post('/interest/submit', [ContactController::class, 'submitInterest'])->name('interest.submit');
+Route::post('/storytelling-kit/submit', [ContactController::class, 'submitStorytellingKit'])->name('storytelling.submit');
+Route::post('/sponsorship/submit', [ContactController::class, 'submitSponsorship'])->name('sponsorship.submit');
 
 // Graceful redirects for legacy auth/admin endpoints
 Route::any('/login', function () {

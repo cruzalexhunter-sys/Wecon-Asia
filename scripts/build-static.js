@@ -67,7 +67,9 @@ const routeMap = {
     'brands.hrforward': '/hr-forward-asia',
     'contact.submit': '/api/contact',
     'newsletter.subscribe': '/api/newsletter',
-    'interest.submit': '/api/interest'
+    'interest.submit': '/api/interest',
+    'storytelling.submit': '/api/storytelling-kit',
+    'sponsorship.submit': '/api/sponsorship'
 };
 
 function cleanBladeSyntax(html) {

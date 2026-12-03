@@ -149,6 +149,94 @@ class ContactController extends Controller
     }
 
     /**
+     * Submit Brand Storytelling Kit request from brand pages
+     */
+    public function submitStorytellingKit(Request $request)
+    {
+        $validated = $request->validate([
+            'brand_name' => 'nullable|string|max:120',
+            'first_name' => 'required|string|max:120',
+            'last_name' => 'required|string|max:120',
+            'job_title' => 'required|string|max:150',
+            'country' => 'required|string|max:120',
+            'company_name' => 'required|string|max:150',
+            'industry' => 'required|string|max:120',
+            'business_email' => 'required|email|max:190',
+            'contact_number' => 'required|string|max:60',
+            'consent_agreed' => 'required|accepted',
+        ]);
+
+        $brand = $validated['brand_name'] ?? 'MARKETECH APAC';
+        $fullName = "{$validated['first_name']} {$validated['last_name']}";
+
+        Log::info("Storytelling Kit Request ({$brand}): {$fullName} ({$validated['job_title']}, {$validated['company_name']}) <{$validated['business_email']}> [{$validated['country']} / {$validated['industry']}]");
+
+        $staffEmail = env('MAIL_NOTIFICATION_ADDRESS', env('MAIL_FROM_ADDRESS', 'management@wecon.asia'));
+
+        $this->notifyStaff(
+            $staffEmail,
+            "New Storytelling Kit Request [{$brand}]: {$fullName} ({$validated['company_name']})",
+            "A new Brand Storytelling Kit request has been submitted on the {$brand} page:\n\n" .
+            "Brand: {$brand}\n" .
+            "Name: {$fullName}\n" .
+            "Job Title: {$validated['job_title']}\n" .
+            "Company: {$validated['company_name']}\n" .
+            "Country: {$validated['country']}\n" .
+            "Industry: {$validated['industry']}\n" .
+            "Business Email: {$validated['business_email']}\n" .
+            "Contact Number: {$validated['contact_number']}\n\n" .
+            "Submitted at: " . now()->toDayDateTimeString()
+        );
+
+        return response()->json([
+            'success' => true,
+            'message' => "Thank you! Your {$brand} Storytelling Kit request has been received. We will send it to {$validated['business_email']} shortly.",
+        ]);
+    }
+
+    /**
+     * Submit Sponsorship inquiry from brand pages
+     */
+    public function submitSponsorship(Request $request)
+    {
+        $validated = $request->validate([
+            'brand_name' => 'nullable|string|max:120',
+            'first_name' => 'required|string|max:120',
+            'last_name' => 'required|string|max:120',
+            'job_title' => 'required|string|max:150',
+            'business_email' => 'required|email|max:190',
+            'contact_number' => 'required|string|max:60',
+            'company_name' => 'required|string|max:150',
+            'consent_agreed' => 'required|accepted',
+        ]);
+
+        $brand = $validated['brand_name'] ?? 'MARKETECH APAC';
+        $fullName = "{$validated['first_name']} {$validated['last_name']}";
+
+        Log::info("Sponsorship Inquiry ({$brand}): {$fullName} ({$validated['job_title']}, {$validated['company_name']}) <{$validated['business_email']}>");
+
+        $staffEmail = env('MAIL_NOTIFICATION_ADDRESS', env('MAIL_FROM_ADDRESS', 'management@wecon.asia'));
+
+        $this->notifyStaff(
+            $staffEmail,
+            "New Sponsorship Inquiry [{$brand}]: {$fullName} ({$validated['company_name']})",
+            "A new Sponsorship inquiry has been submitted on the {$brand} page:\n\n" .
+            "Brand: {$brand}\n" .
+            "Name: {$fullName}\n" .
+            "Job Title: {$validated['job_title']}\n" .
+            "Company: {$validated['company_name']}\n" .
+            "Business Email: {$validated['business_email']}\n" .
+            "Contact Number: {$validated['contact_number']}\n\n" .
+            "Submitted at: " . now()->toDayDateTimeString()
+        );
+
+        return response()->json([
+            'success' => true,
+            'message' => "Thank you! Your {$brand} sponsorship inquiry has been submitted. Our partnerships team will connect with you shortly.",
+        ]);
+    }
+
+    /**
      * Helper to safely dispatch notification email without crashing if mail driver is unconfigured
      */
     protected function notifyStaff(string $toEmail, string $subject, string $bodyText)

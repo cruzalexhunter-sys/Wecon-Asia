@@ -258,51 +258,36 @@
             <!-- Offering 1: Daily Intelligence -->
             <div class="offering-card">
                 <span class="offering-tag">Trade Intelligence</span>
-                <h3 class="offering-title">Daily News & Technology Analysis</h3>
+                <h3 class="offering-title">Daily News &amp; Technology Analysis</h3>
                 <p class="offering-desc">
-                    Unfiltered reporting on emerging tech innovations, software product releases, venture capital rounds, and regional IT leadership transitions.
+                    Stay ahead of fast-moving tech shifts with clear, practical reporting on emerging innovations, product launches, funding rounds, and IT leadership moves.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Verified trade news across 6 core tech domains</li>
-                    <li><span>•</span> Technical deep-dives & architectural guides</li>
-                    <li><span>•</span> Weekly curated CTO briefings and digests</li>
-                </ul>
-                <a href="https://uptech-media.com" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Browse Latest News &rarr;
+                <a href="https://uptech-media.com/trending-articles/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Explore Trending Articles &rarr;
                 </a>
             </div>
 
             <!-- Offering 2: Executive Summits -->
             <div class="offering-card">
-                <span class="offering-tag">Conferences & Summits</span>
+                <span class="offering-tag">Conferences &amp; Summits</span>
                 <h3 class="offering-title">Technology Leadership Summits</h3>
                 <p class="offering-desc">
-                    Pan-Asian enterprise tech forums connecting CIOs, CTOs, CISOs, and architects to discuss infrastructure modernization, cybersecurity, and AI integration.
+                    Connect with fellow CIOs, CTOs, CISOs, and tech architects across Asia-Pacific to explore real-world AI integration, cloud modernization, and cybersecurity.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Enterprise AI & Cloud Migration Summits</li>
-                    <li><span>•</span> Cybersecurity Leadership Briefings</li>
-                    <li><span>•</span> Peer networking & live technology showcases</li>
-                </ul>
-                <a href="https://uptech-media.com" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    View Conference Schedule &rarr;
+                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="UpTech Media">
+                    Register Your Interest &rarr;
                 </a>
             </div>
 
             <!-- Offering 3: CIO Roundtables -->
             <div class="offering-card">
                 <span class="offering-tag">Closed-Door Sessions</span>
-                <h3 class="offering-title">Curated CIO & CISO Roundtables</h3>
+                <h3 class="offering-title">Curated CIO &amp; CISO Roundtables</h3>
                 <p class="offering-desc">
-                    High-level, intimate peer-to-peer dialogues connecting technology vendor sponsors directly with enterprise IT decision-makers evaluating solutions.
+                    Join focused, peer-to-peer conversations where enterprise IT leaders share candid lessons and explore practical solutions with trusted technology partners.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> 10-15 senior enterprise IT executives per session</li>
-                    <li><span>•</span> Pre-qualified attendees with active IT roadmaps</li>
-                    <li><span>•</span> Executive whitepaper & discussion summary output</li>
-                </ul>
-                <a href="https://uptech-media.com/about-us/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Inquire About Roundtables &rarr;
+                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="UpTech Media">
+                    Register Your Interest &rarr;
                 </a>
             </div>
 
@@ -311,49 +296,34 @@
                 <span class="offering-tag">B2B Content Marketing</span>
                 <h3 class="offering-title">Executive Thought Leadership</h3>
                 <p class="offering-desc">
-                    Spotlight your company's technical founders, principal architects, and leadership through sponsored interviews, case studies, and bylined articles.
+                    Bring your technical leaders' voices to life through engaging interviews, customer stories, and bylined insights tailored for enterprise IT readers.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> High-authority editorial placements</li>
-                    <li><span>•</span> Customer success story features</li>
-                    <li><span>•</span> Targeted distribution to enterprise IT audiences</li>
-                </ul>
-                <a href="https://uptech-media.com/about-us/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Media Kit Details &rarr;
+                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="UpTech Media">
+                    Request Storytelling Kit &rarr;
                 </a>
             </div>
 
             <!-- Offering 5: Technical Whitepapers -->
             <div class="offering-card">
                 <span class="offering-tag">Lead Generation</span>
-                <h3 class="offering-title">Whitepapers & Technical Reports</h3>
+                <h3 class="offering-title">Whitepapers &amp; Technical Reports</h3>
                 <p class="offering-desc">
-                    Data-driven surveys and technology implementation guides co-published with solution providers to generate high-intent enterprise pipeline.
+                    Explore data-backed industry studies and practical implementation guides designed to inform your technology roadmap and spark meaningful buyer conversations.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Regional cloud adoption & security benchmarks</li>
-                    <li><span>•</span> Gated distribution with verified lead capture</li>
-                    <li><span>•</span> Comprehensive buyer intent reporting</li>
-                </ul>
-                <a href="https://uptech-media.com" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Explore Research Library &rarr;
+                <a href="https://uptech-media.com/reports/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Visit Latest Report &rarr;
                 </a>
             </div>
 
-            <!-- Offering 6: Brand Partnerships -->
+            <!-- Offering 6: Sponsorship -->
             <div class="offering-card">
-                <span class="offering-tag">Integrated Campaigns</span>
-                <h3 class="offering-title">Webinars & Product Demos</h3>
+                <span class="offering-tag">Sponsorship</span>
+                <h3 class="offering-title">Event &amp; Tech Sponsorship</h3>
                 <p class="offering-desc">
-                    End-to-end management of targeted live digital events, including audience recruitment, moderation, interactive polling, and follow-up nurture.
+                    Showcase your technology solutions directly to senior IT decision-makers across APAC through sponsored summits, live demos, and high-impact brand activations.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Turnkey webinar hosting & production</li>
-                    <li><span>•</span> Pre-vetted IT decision-maker registrations</li>
-                    <li><span>•</span> On-demand content syndication</li>
-                </ul>
-                <a href="{{ route('home') }}#final-cta" class="offering-cta">
-                    Contact Tech Partnerships &rarr;
+                <a href="#modal-sponsor" class="offering-cta open-sponsor-modal" data-brand="UpTech Media">
+                    Become a Sponsor &rarr;
                 </a>
             </div>
         </div>

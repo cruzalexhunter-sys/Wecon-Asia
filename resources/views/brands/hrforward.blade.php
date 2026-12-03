@@ -280,18 +280,13 @@
                 <div class="offerings-slider-track">
             <!-- Offering 1: Conferences -->
             <div class="offering-card">
-                <span class="offering-tag">Conferences & Summits</span>
-                <h3 class="offering-title">People & Culture Summits</h3>
+                <span class="offering-tag">Conferences &amp; Summits</span>
+                <h3 class="offering-title">People &amp; Culture Summits</h3>
                 <p class="offering-desc">
-                    High-energy pan-Asian forums convening CHROs, Chief People Officers, and talent innovators for interactive panel debates, fireside chats, and roundtables.
+                    Come together with CHROs, Chief People Officers, and talent builders across Asia for lively panels, candid fireside chats, and hands-on workshops.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Annual Future of Work & HR Leadership Summit</li>
-                    <li><span>•</span> Pan-Asian CHRO Keynote Series</li>
-                    <li><span>•</span> Interactive workshops & masterclasses</li>
-                </ul>
-                <a href="https://hrforwardasia.com" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    View Upcoming Summits &rarr;
+                <a href="https://hrforwardasia.com/events/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    View Upcoming Events &rarr;
                 </a>
             </div>
 
@@ -300,32 +295,22 @@
                 <span class="offering-tag">Executive Dialogues</span>
                 <h3 class="offering-title">Closed-Door CHRO Roundtables</h3>
                 <p class="offering-desc">
-                    Confidential peer exchange sessions where top human capital heads tackle real-world organizational restructuring, compensation, and retention friction.
+                    Join open, confidential peer exchanges where senior HR leaders share practical ways to navigate talent retention, rewards, and organizational change.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Chatham House rule environment</li>
-                    <li><span>•</span> 12-15 verified enterprise HR executives</li>
-                    <li><span>•</span> Curated discussions with actionable takeaways</li>
-                </ul>
-                <a href="https://hrforwardasia.com/about-us/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Join CHRO Network &rarr;
+                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="HR Forward Asia">
+                    Register Your Interest &rarr;
                 </a>
             </div>
 
             <!-- Offering 3: Thought Leadership -->
             <div class="offering-card">
                 <span class="offering-tag">Thought Leadership</span>
-                <h3 class="offering-title">Executive Spotlights & Interviews</h3>
+                <h3 class="offering-title">Executive Spotlights &amp; Interviews</h3>
                 <p class="offering-desc">
-                    Share your organization's innovative people initiatives and employer culture through in-depth feature profiles, video podcasts, and guest columns.
+                    Tell the story behind your workplace culture and people-first initiatives through engaging feature profiles, podcasts, and guest columns.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Chief People Officer video interviews</li>
-                    <li><span>•</span> Employer branding showcase articles</li>
-                    <li><span>•</span> Pan-Asian reach across executive LinkedIn networks</li>
-                </ul>
-                <a href="https://hrforwardasia.com/about-us/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Submit Editorial Proposal &rarr;
+                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="HR Forward Asia">
+                    Request Storytelling Kit &rarr;
                 </a>
             </div>
 
@@ -334,51 +319,36 @@
                 <span class="offering-tag">Workplace Research</span>
                 <h3 class="offering-title">Human Capital Whitepapers</h3>
                 <p class="offering-desc">
-                    Rigorous benchmarking reports tracking salary bands, employee engagement metrics, hybrid work sentiment, and HR tech adoption across Asian markets.
+                    Explore practical benchmarking reports on salary trends, hybrid work sentiment, employee engagement, and HR tech adoption across Asia.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Pan-Asian Salary & Benefits Benchmarks</li>
-                    <li><span>•</span> APAC Hybrid Workplace Sentiment Surveys</li>
-                    <li><span>•</span> AI in Recruitment Readiness Reports</li>
-                </ul>
-                <a href="https://hrforwardasia.com" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Explore Research Library &rarr;
+                <a href="https://hrforwardasia.com/reports/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Visit Latest Report &rarr;
                 </a>
             </div>
 
-            <!-- Offering 5: HR Tech Showcases -->
+            <!-- Offering 5: Sponsorship -->
             <div class="offering-card">
-                <span class="offering-tag">Vendor Solutions</span>
-                <h3 class="offering-title">HR Tech Demos & Lead Generation</h3>
+                <span class="offering-tag">Sponsorship</span>
+                <h3 class="offering-title">HR Tech &amp; Event Sponsorship</h3>
                 <p class="offering-desc">
-                    Position your HRIS, applicant tracking, or employee engagement software before pre-qualified decision-makers actively evaluating modernization options.
+                    Connect your HR solutions and workplace brand directly with decision-making people leaders across Asia through sponsored events and showcases.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Live interactive product demonstration webinars</li>
-                    <li><span>•</span> Gated solution comparison guides</li>
-                    <li><span>•</span> High-intent B2B sales pipeline generation</li>
-                </ul>
-                <a href="https://hrforwardasia.com/about-us/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Partner With HR Forward &rarr;
+                <a href="#modal-sponsor" class="offering-cta open-sponsor-modal" data-brand="HR Forward Asia">
+                    Become a Sponsor &rarr;
                 </a>
             </div>
 
             <!-- Offering 6: Recognition & Awards -->
             <div class="offering-card">
-                <span class="offering-tag">Industry Awards</span>
+                <span class="offering-tag">Industry Insights</span>
                 <h3 class="offering-title">Excellence in People Leadership</h3>
                 <p class="offering-desc">
-                    Celebrating visionary HR leaders, transformational people initiatives, and forward-thinking corporate workplaces setting regional standards.
+                    Discover inspiring HR leaders, standout workplace cultures, and fresh stories shaping the future of work across Asia-Pacific.
                 </p>
-                <ul class="offering-highlights">
-                    <li><span>•</span> Best Employer Workplace Awards</li>
-                    <li><span>•</span> HR Innovator of the Year Accolades</li>
-                    <li><span>•</span> Gala celebration with pan-Asian leaders</li>
-                </ul>
-                <a href="{{ route('home') }}#final-cta" class="offering-cta">
-                    Inquire About Recognition &rarr;
+                <a href="https://hrforwardasia.com/recent-articles/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Explore Recent Articles &rarr;
                 </a>
-                </div>
+            </div>
 
                 <!-- Right Side Arrow -->
                 <button type="button" class="offerings-side-arrow next-arrow" aria-label="Next Slide">

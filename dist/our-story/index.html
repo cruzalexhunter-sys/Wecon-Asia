@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/assets/app-D5zPh8z1.css">
+    <link rel="stylesheet" href="/assets/app-DLa76_3V.css">
     <script type="module" src="/assets/app-DMsN-rLE.js"></script>
 
     <style>
@@ -1818,6 +1818,262 @@
         @media (max-width: 600px) {
             .contact-brands-checkgrid { grid-template-columns: 1fr; }
         }
+
+        /* ===== BRAND OFFERING MODALS (INTEREST, STORYTELLING KIT, SPONSORSHIP) ===== */
+        .brand-modal-container {
+            background: #FFFFFF;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 640px;
+            max-height: 90vh;
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transform: scale(0.95) translateY(10px);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .modal-overlay.open .brand-modal-container {
+            transform: scale(1) translateY(0);
+        }
+        .brand-modal-header {
+            padding: 2rem 3.5rem 1.2rem 2.25rem;
+            flex-shrink: 0;
+            background: #FFFFFF;
+            position: relative;
+            z-index: 5;
+            border-bottom: 1px solid var(--border-light);
+        }
+        .brand-modal-tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 0.25rem 0.7rem;
+            border-radius: 9999px;
+            background: rgba(18, 97, 181, 0.08);
+            color: var(--brand-accent, #1261B5);
+            border: 1px solid rgba(18, 97, 181, 0.2);
+            margin-bottom: 0.55rem;
+        }
+        .brand-modal-title {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 0.35rem;
+            line-height: 1.25;
+        }
+        .brand-modal-subtitle {
+            font-size: 0.9rem;
+            color: var(--text-body);
+            line-height: 1.55;
+            margin: 0;
+        }
+        .brand-modal-body {
+            padding: 1.5rem 2.25rem 2rem;
+            overflow-y: auto;
+            flex: 1;
+            scrollbar-width: none !important;
+            -ms-overflow-style: none !important;
+        }
+        .brand-modal-body::-webkit-scrollbar {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+        .brand-modal-fields {
+            display: flex;
+            flex-direction: column;
+            gap: 1.05rem;
+        }
+        .brand-modal-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        .brand-modal-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .brand-modal-group label {
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: var(--navy);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .brand-modal-group label .req {
+            color: var(--brand-accent, #1261B5);
+            margin-left: 2px;
+        }
+        .brand-modal-input {
+            width: 100%;
+            padding: 0.72rem 0.95rem;
+            border: 1.5px solid var(--border);
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-family: inherit;
+            color: var(--navy);
+            background: #F8FAFC;
+            transition: all 0.2s ease;
+        }
+        .brand-modal-input:focus {
+            outline: none;
+            border-color: var(--brand-accent, #1261B5);
+            background: #FFFFFF;
+            box-shadow: 0 0 0 3px rgba(18, 97, 181, 0.12);
+        }
+        .brand-modal-checkgrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.65rem 1rem;
+            background: #F8FAFC;
+            padding: 1rem 1.15rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+        .brand-modal-checkitem {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.88rem;
+            color: var(--navy);
+            cursor: pointer;
+            user-select: none;
+            text-transform: none !important;
+            font-weight: 500 !important;
+            letter-spacing: normal !important;
+        }
+        .brand-modal-checkitem input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            accent-color: #1261B5;
+            cursor: pointer;
+        }
+        .brand-pub-checkgrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.65rem;
+        }
+        .brand-pub-checkitem {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.65rem 0.85rem;
+            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            background: #F8FAFC;
+            cursor: pointer;
+            transition: border-color 0.2s ease;
+            user-select: none;
+        }
+        .brand-pub-checkitem:hover {
+            border-color: #CBD5E1;
+        }
+        .brand-pub-checkitem input[type="checkbox"] {
+            margin: 0;
+            width: 16px;
+            height: 16px;
+            accent-color: #1261B5;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .brand-pub-title {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+        .brand-modal-disclaimer {
+            font-size: 0.78rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin: 0.25rem 0 0;
+        }
+        .brand-modal-disclaimer a {
+            color: var(--brand-accent, #1261B5);
+            text-decoration: underline;
+        }
+        .brand-modal-consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            font-size: 0.84rem;
+            color: var(--navy);
+            cursor: pointer;
+            line-height: 1.45;
+        }
+        .brand-modal-consent input[type="checkbox"] {
+            margin-top: 0.18rem;
+            width: 16px;
+            height: 16px;
+            accent-color: var(--brand-accent, #1261B5);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .brand-modal-submit-btn {
+            width: 100%;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: var(--brand-accent, #1261B5);
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            transition: all 0.22s ease;
+            box-shadow: 0 4px 14px rgba(11, 43, 85, 0.16);
+        }
+        .brand-modal-submit-btn:hover {
+            background: var(--navy);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(11, 43, 85, 0.25);
+        }
+        .brand-modal-submit-btn:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .brand-modal-status {
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            text-align: center;
+            display: none;
+        }
+        .brand-modal-status.success {
+            display: block;
+            background: #ECFDF5;
+            color: #065F46;
+            border: 1px solid #A7F3D0;
+        }
+        .brand-modal-status.error {
+            display: block;
+            background: #FEF2F2;
+            color: #991B1B;
+            border: 1px solid #FECACA;
+        }
+        @media (max-width: 600px) {
+            .brand-modal-header {
+                padding: 1.35rem 3rem 1rem 1.25rem;
+            }
+            .brand-modal-body {
+                padding: 1.15rem 1.25rem 1.5rem;
+            }
+            .brand-modal-row,
+            .brand-modal-checkgrid,
+            .brand-pub-checkgrid {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
     
 <style>
@@ -1925,7 +2181,7 @@
         display: grid;
         grid-template-columns: 320px 1fr;
         gap: 3.5rem;
-        align-items: center;
+        align-items: stretch;
         position: relative;
         z-index: 2;
     }
@@ -1934,30 +2190,35 @@
         flex-direction: column;
         align-items: center;
         text-align: center;
+        height: 100%;
     }
     .ceo-avatar-frame {
-        width: 220px;
-        height: 220px;
+        flex: 1 1 auto;
+        min-height: 0;
+        aspect-ratio: 9 / 16;
+        max-width: 100%;
         border-radius: 24px;
         background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
         border: 2px solid rgba(255, 255, 255, 0.2);
         display: flex;
         align-items: center;
         justify-content: center;
-        margin-bottom: 1.5rem;
+        margin-bottom: 1.25rem;
         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
         position: relative;
         overflow: hidden;
     }
-    .ceo-avatar-icon {
-        width: 100px;
-        height: 100px;
-        color: var(--gold-accent);
-        opacity: 0.95;
+    .ceo-avatar-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        display: block;
     }
     .ceo-avatar-badge {
         position: absolute;
         bottom: 12px;
+        z-index: 2;
         background: var(--gold-accent);
         color: #071C38;
         font-size: 0.72rem;
@@ -1966,6 +2227,7 @@
         padding: 0.2rem 0.75rem;
         border-radius: 9999px;
         letter-spacing: 0.05em;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     .ceo-name {
         font-size: 1.6rem;
@@ -1984,6 +2246,11 @@
         color: #CBD5E1;
         text-transform: uppercase;
         letter-spacing: 0.05em;
+    }
+    .ceo-content-col {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
     }
     .ceo-quote-mark {
         font-family: Georgia, serif;
@@ -2131,6 +2398,12 @@
             grid-template-columns: 1fr;
             gap: 2.5rem;
         }
+        .ceo-avatar-frame {
+            flex: none;
+            width: 260px;
+            height: auto;
+            aspect-ratio: 9 / 16;
+        }
         .ceo-card {
             padding: 2.5rem 1.75rem;
         }
@@ -2234,12 +2507,8 @@
                 <!-- CEO Portrait / Identity -->
                 <div class="ceo-portrait-col">
                     <div class="ceo-avatar-frame">
-                        <!-- Elegant Monogram & Icon for Joven Barceñas -->
-                        <svg class="ceo-avatar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="12" cy="7" r="4"></circle>
-                        </svg>
-                        <span class="ceo-avatar-badge">Founder & CEO</span>
+                        <img src="/images/JOVEN_LI PROFILE.png" alt="Joven Barceñas - Founder &amp; CEO" class="ceo-avatar-img">
+                        <span class="ceo-avatar-badge">Founder &amp; CEO</span>
                     </div>
                     <h2 class="ceo-name">Joven Barceñas</h2>
                     <div class="ceo-role">Founder & Chief Executive Officer</div>
@@ -2656,6 +2925,283 @@
         </div>
     </div>
 
+    <!-- Interest Identification Modal ("Let's Stay Connected") -->
+    <div class="modal-overlay" id="modal-interest" role="dialog" aria-modal="true" aria-labelledby="modal-interest-title">
+        <div class="brand-modal-container">
+            <div class="brand-modal-header">
+                <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+                <span class="brand-modal-tag">Tailored Engagement</span>
+                <h3 class="brand-modal-title" id="modal-interest-title">Let&rsquo;s Stay Connected</h3>
+                <p class="brand-modal-subtitle">Tell us about your organization&rsquo;s focus and interests. We will connect you with relevant WECON ASIA initiatives.</p>
+            </div>
+
+            <div class="brand-modal-body">
+                <form id="brand-interest-modal-form" autocomplete="off">
+                    <div class="brand-modal-fields">
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="brand_interest_full_name">Full Name <span class="req">*</span></label>
+                                <input type="text" id="brand_interest_full_name" name="full_name" class="brand-modal-input" placeholder="e.g. Alexandra Chen" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="brand_interest_work_email">Work Email <span class="req">*</span></label>
+                                <input type="email" id="brand_interest_work_email" name="work_email" class="brand-modal-input" placeholder="name@company.com" required>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="brand_interest_job_title">Job Title / Type</label>
+                                <input type="text" id="brand_interest_job_title" name="job_title" class="brand-modal-input" placeholder="e.g. Regional Marketing Director">
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="brand_interest_company">Company / Organization</label>
+                                <input type="text" id="brand_interest_company" name="company" class="brand-modal-input" placeholder="e.g. Consumer Brands Alliance APAC">
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-group">
+                            <label>Publication / Brand <span class="req">*</span></label>
+                            <div class="brand-pub-checkgrid">
+                                <label class="brand-pub-checkitem">
+                                    <input type="checkbox" name="publications[]" value="MARKETECH APAC" checked>
+                                    <span class="brand-pub-title">MARKETECH APAC</span>
+                                </label>
+                                <label class="brand-pub-checkitem">
+                                    <input type="checkbox" name="publications[]" value="UpTech Media">
+                                    <span class="brand-pub-title">UpTech Media</span>
+                                </label>
+                                <label class="brand-pub-checkitem">
+                                    <input type="checkbox" name="publications[]" value="HR Forward Asia">
+                                    <span class="brand-pub-title">HR Forward Asia</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-group">
+                            <label>Areas of Interest</label>
+                            <div class="brand-modal-checkgrid">
+                                <label class="brand-modal-checkitem">
+                                    <input type="checkbox" name="interests[]" value="conference_attendance" checked>
+                                    <span>Conference Attendance</span>
+                                </label>
+                                <label class="brand-modal-checkitem">
+                                    <input type="checkbox" name="interests[]" value="awards_nominations">
+                                    <span>Awards &amp; Nominations</span>
+                                </label>
+                                <label class="brand-modal-checkitem">
+                                    <input type="checkbox" name="interests[]" value="speaking_opportunities">
+                                    <span>Speaking Opportunities</span>
+                                </label>
+                                <label class="brand-modal-checkitem">
+                                    <input type="checkbox" name="interests[]" value="sponsorship_partnerships">
+                                    <span>Sponsorship &amp; Partnerships</span>
+                                </label>
+                                <label class="brand-modal-checkitem">
+                                    <input type="checkbox" name="interests[]" value="editorial_submissions">
+                                    <span>Editorial Submissions</span>
+                                </label>
+                                <label class="brand-modal-checkitem">
+                                    <input type="checkbox" name="interests[]" value="content_collaboration">
+                                    <span>Content Collaboration</span>
+                                </label>
+                                <label class="brand-modal-checkitem" style="grid-column: 1 / -1;">
+                                    <input type="checkbox" name="interests[]" value="other_inquiries">
+                                    <span>Other Inquiries</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-group">
+                            <label for="brand_interest_message">Your Comment / Inquiry <span class="req">*</span></label>
+                            <textarea id="brand_interest_message" name="message" class="brand-modal-input" rows="3" placeholder="Share your comment, feedback, or specific engagement inquiry for the selected publication(s)..." required></textarea>
+                        </div>
+
+                        <div id="brand-interest-status" class="brand-modal-status"></div>
+
+                        <button type="submit" class="brand-modal-submit-btn" id="brand-interest-submit-btn">
+                            <span>Submit Comment &amp; Inquiry</span>
+                            <span class="cta-arrow">&rarr;</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Brand Storytelling Kit Modal (Reference: Request Nomination Kit Layout) -->
+    <div class="modal-overlay" id="modal-storytelling-kit" role="dialog" aria-modal="true" aria-labelledby="modal-storytelling-title">
+        <div class="brand-modal-container">
+            <div class="brand-modal-header">
+                <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+                <span class="brand-modal-tag" id="storytelling-brand-tag">Brand Storytelling</span>
+                <h3 class="brand-modal-title" id="modal-storytelling-title">Request Storytelling &amp; Media Kit</h3>
+                <p class="brand-modal-subtitle" id="storytelling-modal-subtitle">Share your details below to receive our editorial guidelines, audience reach overview, and storytelling opportunities.</p>
+            </div>
+
+            <div class="brand-modal-body">
+                <form id="storytelling-kit-form" autocomplete="off">
+                    <input type="hidden" name="brand_name" id="storytelling-brand-input" value="MARKETECH APAC">
+                    <div class="brand-modal-fields">
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="story_first_name">First Name <span class="req">*</span></label>
+                                <input type="text" id="story_first_name" name="first_name" class="brand-modal-input" placeholder="First Name" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="story_last_name">Last Name <span class="req">*</span></label>
+                                <input type="text" id="story_last_name" name="last_name" class="brand-modal-input" placeholder="Last Name" required>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="story_job_title">Job Title <span class="req">*</span></label>
+                                <input type="text" id="story_job_title" name="job_title" class="brand-modal-input" placeholder="Job Title" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="story_country">Country <span class="req">*</span></label>
+                                <select id="story_country" name="country" class="brand-modal-input" required>
+                                    <option value="">-- Country --</option>
+                                    <option value="Australia">Australia</option>
+                                    <option value="Hong Kong">Hong Kong</option>
+                                    <option value="India">India</option>
+                                    <option value="Indonesia">Indonesia</option>
+                                    <option value="Japan">Japan</option>
+                                    <option value="Malaysia">Malaysia</option>
+                                    <option value="Philippines">Philippines</option>
+                                    <option value="Singapore">Singapore</option>
+                                    <option value="South Korea">South Korea</option>
+                                    <option value="Taiwan">Taiwan</option>
+                                    <option value="Thailand">Thailand</option>
+                                    <option value="Vietnam">Vietnam</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="story_company_name">Company Name <span class="req">*</span></label>
+                                <input type="text" id="story_company_name" name="company_name" class="brand-modal-input" placeholder="Company Name" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="story_industry">Industry <span class="req">*</span></label>
+                                <select id="story_industry" name="industry" class="brand-modal-input" required>
+                                    <option value="">-- Industry --</option>
+                                    <option value="Advertising & Marketing">Advertising &amp; Marketing</option>
+                                    <option value="Banking & Financial Services">Banking &amp; Financial Services</option>
+                                    <option value="Consumer Goods & Retail">Consumer Goods &amp; Retail</option>
+                                    <option value="E-Commerce">E-Commerce</option>
+                                    <option value="Enterprise Technology & SaaS">Enterprise Technology &amp; SaaS</option>
+                                    <option value="HR & Workforce Solutions">HR &amp; Workforce Solutions</option>
+                                    <option value="Media & Entertainment">Media &amp; Entertainment</option>
+                                    <option value="Telecommunications">Telecommunications</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="story_business_email">Business Email Address <span class="req">*</span></label>
+                                <input type="email" id="story_business_email" name="business_email" class="brand-modal-input" placeholder="Business Email Address" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="story_contact_number">Contact Number <span class="req">*</span></label>
+                                <input type="tel" id="story_contact_number" name="contact_number" class="brand-modal-input" placeholder="Contact Number" required>
+                            </div>
+                        </div>
+
+                        <p class="brand-modal-disclaimer">
+                            By submitting this form, I understand <span class="dynamic-brand-name">MARKETECH APAC</span>&rsquo;s <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms &amp; Conditions</a> and <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>. Your consent to receive editorial insights and updates is voluntary and you may opt out at any time.
+                        </p>
+
+                        <label class="brand-modal-consent">
+                            <input type="checkbox" name="consent_agreed" value="1" required>
+                            <span>I agree to the Terms &amp; Conditions and Privacy Policy. <strong style="color: #B91C1C;">(Required)</strong></span>
+                        </label>
+
+                        <div id="storytelling-kit-status" class="brand-modal-status"></div>
+
+                        <button type="submit" class="brand-modal-submit-btn" id="storytelling-kit-submit-btn">
+                            <span>Request Now</span>
+                            <span class="cta-arrow">&rarr;</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Become a Sponsor Modal (Reference: Become a Sponsor Form Layout) -->
+    <div class="modal-overlay" id="modal-sponsor" role="dialog" aria-modal="true" aria-labelledby="modal-sponsor-title">
+        <div class="brand-modal-container">
+            <div class="brand-modal-header">
+                <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+                <span class="brand-modal-tag" id="sponsor-brand-tag">Sponsorship</span>
+                <h3 class="brand-modal-title" id="modal-sponsor-title">Become a Sponsor</h3>
+                <p class="brand-modal-subtitle" id="sponsor-modal-subtitle">Partner with us to put your brand in front of senior decision-makers across Asia-Pacific.</p>
+            </div>
+
+            <div class="brand-modal-body">
+                <form id="sponsor-modal-form" autocomplete="off">
+                    <input type="hidden" name="brand_name" id="sponsor-brand-input" value="MARKETECH APAC">
+                    <div class="brand-modal-fields">
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="sponsor_first_name">First Name <span class="req">*</span></label>
+                                <input type="text" id="sponsor_first_name" name="first_name" class="brand-modal-input" placeholder="First Name" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="sponsor_last_name">Last Name <span class="req">*</span></label>
+                                <input type="text" id="sponsor_last_name" name="last_name" class="brand-modal-input" placeholder="Last Name" required>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="sponsor_job_title">Job Title <span class="req">*</span></label>
+                                <input type="text" id="sponsor_job_title" name="job_title" class="brand-modal-input" placeholder="Job Title" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="sponsor_business_email">Business Email Address <span class="req">*</span></label>
+                                <input type="email" id="sponsor_business_email" name="business_email" class="brand-modal-input" placeholder="Business Email Address" required>
+                            </div>
+                        </div>
+
+                        <div class="brand-modal-row">
+                            <div class="brand-modal-group">
+                                <label for="sponsor_contact_number">Contact Number <span class="req">*</span></label>
+                                <input type="tel" id="sponsor_contact_number" name="contact_number" class="brand-modal-input" placeholder="Contact Number" required>
+                            </div>
+                            <div class="brand-modal-group">
+                                <label for="sponsor_company_name">Company Name <span class="req">*</span></label>
+                                <input type="text" id="sponsor_company_name" name="company_name" class="brand-modal-input" placeholder="Company Name" required>
+                            </div>
+                        </div>
+
+                        <p class="brand-modal-disclaimer">
+                            By submitting this form and checking the &lsquo;I agree&rsquo; box, I acknowledge that I have read and understood <span class="dynamic-brand-name">MARKETECH APAC</span>&rsquo;s <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms &amp; Conditions</a> &amp; <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Cookie &amp; Privacy Policy</a>, and agree to receive sponsorship updates and invitations. You may unsubscribe at any time.
+                        </p>
+
+                        <label class="brand-modal-consent">
+                            <input type="checkbox" name="consent_agreed" value="1" required>
+                            <span>I agree <strong style="color: #B91C1C;">(Required)</strong></span>
+                        </label>
+
+                        <div id="sponsor-form-status" class="brand-modal-status"></div>
+
+                        <button type="submit" class="brand-modal-submit-btn" id="sponsor-submit-btn">
+                            <span>Submit Form</span>
+                            <span class="cta-arrow">&rarr;</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
     <!-- Interactive Scripts -->
     <script>
         // 1. Scroll Progress Bar
@@ -2980,6 +3526,187 @@
                 }
             });
         });
+
+        // 8. Brand Offering Modals (Interest, Storytelling Kit, Sponsorship)
+        (function() {
+            const offeringModals = ['modal-interest', 'modal-storytelling-kit', 'modal-sponsor']
+                .map(id => document.getElementById(id))
+                .filter(Boolean);
+
+            function closeOfferingModals() {
+                offeringModals.forEach(m => m.classList.remove('open'));
+                document.body.style.overflow = '';
+            }
+
+            offeringModals.forEach(modal => {
+                const closeBtn = modal.querySelector('.modal-close-btn');
+                if (closeBtn) closeBtn.addEventListener('click', closeOfferingModals);
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) closeOfferingModals();
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    offeringModals.forEach(m => {
+                        if (m.classList.contains('open')) closeOfferingModals();
+                    });
+                }
+            });
+
+            function setBrandContext(modal, brandName) {
+                if (!modal || !brandName) return;
+                modal.querySelectorAll('.dynamic-brand-name').forEach(el => {
+                    el.textContent = brandName;
+                });
+                const hiddenBrand = modal.querySelector('input[name="brand_name"]');
+                if (hiddenBrand) hiddenBrand.value = brandName;
+            }
+
+            document.querySelectorAll('.open-interest-modal').forEach(trigger => {
+                trigger.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const modal = document.getElementById('modal-interest');
+                    if (!modal) return;
+                    const brand = trigger.dataset.brand;
+                    if (brand) {
+                        modal.querySelectorAll('input[name="publications[]"]').forEach(cb => {
+                            cb.checked = (cb.value.toLowerCase() === brand.toLowerCase());
+                        });
+                    }
+                    modal.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            document.querySelectorAll('.open-storytelling-modal').forEach(trigger => {
+                trigger.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const modal = document.getElementById('modal-storytelling-kit');
+                    if (!modal) return;
+                    setBrandContext(modal, trigger.dataset.brand || 'MARKETECH APAC');
+                    modal.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            document.querySelectorAll('.open-sponsor-modal').forEach(trigger => {
+                trigger.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const modal = document.getElementById('modal-sponsor');
+                    if (!modal) return;
+                    setBrandContext(modal, trigger.dataset.brand || 'MARKETECH APAC');
+                    modal.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            function wireBrandModalForm({ formId, statusId, btnId, defaultBtnHtml, endpoint, modalId, validateFn }) {
+                const form = document.getElementById(formId);
+                const statusEl = document.getElementById(statusId);
+                const submitBtn = document.getElementById(btnId);
+                if (!form) return;
+
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    if (statusEl) {
+                        statusEl.className = 'brand-modal-status';
+                        statusEl.style.display = 'none';
+                    }
+
+                    if (validateFn) {
+                        const errMsg = validateFn(form);
+                        if (errMsg) {
+                            if (statusEl) {
+                                statusEl.textContent = errMsg;
+                                statusEl.className = 'brand-modal-status error';
+                                statusEl.style.display = 'block';
+                            }
+                            return;
+                        }
+                    }
+
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.innerHTML = 'Submitting...';
+                    }
+
+                    try {
+                        const formData = new FormData(form);
+                        const csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+                        const response = await fetch(endpoint, {
+                            method: 'POST',
+                            headers: {
+                                'X-CSRF-TOKEN': csrfToken,
+                                'Accept': 'application/json'
+                            },
+                            body: formData
+                        });
+                        const data = await response.json();
+                        if (response.ok && data.success) {
+                            if (statusEl) {
+                                statusEl.textContent = data.message || 'Thank you! Your submission has been received.';
+                                statusEl.className = 'brand-modal-status success';
+                                statusEl.style.display = 'block';
+                            }
+                            form.reset();
+                            setTimeout(() => {
+                                const m = document.getElementById(modalId);
+                                if (m) m.classList.remove('open');
+                                document.body.style.overflow = '';
+                                if (statusEl) statusEl.style.display = 'none';
+                            }, 2400);
+                        } else {
+                            throw new Error(data.message || 'Please check your inputs and try again.');
+                        }
+                    } catch (err) {
+                        if (statusEl) {
+                            statusEl.textContent = err.message || 'An error occurred while submitting. Please try again.';
+                            statusEl.className = 'brand-modal-status error';
+                            statusEl.style.display = 'block';
+                        }
+                    } finally {
+                        if (submitBtn) {
+                            submitBtn.disabled = false;
+                            submitBtn.innerHTML = defaultBtnHtml;
+                        }
+                    }
+                });
+            }
+
+            wireBrandModalForm({
+                formId: 'brand-interest-modal-form',
+                statusId: 'brand-interest-status',
+                btnId: 'brand-interest-submit-btn',
+                defaultBtnHtml: '<span>Submit Comment &amp; Inquiry</span><span class="cta-arrow">&rarr;</span>',
+                endpoint: "/api/interest",
+                modalId: 'modal-interest',
+                validateFn: (form) => {
+                    if (form.querySelectorAll('input[name="publications[]"]:checked').length === 0) {
+                        return 'Please select at least one publication (MARKETECH APAC, UpTech Media, or HR Forward Asia).';
+                    }
+                    return null;
+                }
+            });
+
+            wireBrandModalForm({
+                formId: 'storytelling-kit-form',
+                statusId: 'storytelling-kit-status',
+                btnId: 'storytelling-kit-submit-btn',
+                defaultBtnHtml: '<span>Request Now</span><span class="cta-arrow">&rarr;</span>',
+                endpoint: "/api/storytelling-kit",
+                modalId: 'modal-storytelling-kit'
+            });
+
+            wireBrandModalForm({
+                formId: 'sponsor-modal-form',
+                statusId: 'sponsor-form-status',
+                btnId: 'sponsor-submit-btn',
+                defaultBtnHtml: '<span>Submit Form</span><span class="cta-arrow">&rarr;</span>',
+                endpoint: "/api/sponsorship",
+                modalId: 'modal-sponsor'
+            });
+        })();
     </script>
     
 </body>

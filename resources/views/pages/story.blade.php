@@ -112,7 +112,7 @@
         display: grid;
         grid-template-columns: 320px 1fr;
         gap: 3.5rem;
-        align-items: center;
+        align-items: stretch;
         position: relative;
         z-index: 2;
     }
@@ -121,30 +121,35 @@
         flex-direction: column;
         align-items: center;
         text-align: center;
+        height: 100%;
     }
     .ceo-avatar-frame {
-        width: 220px;
-        height: 220px;
+        flex: 1 1 auto;
+        min-height: 0;
+        aspect-ratio: 9 / 16;
+        max-width: 100%;
         border-radius: 24px;
         background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
         border: 2px solid rgba(255, 255, 255, 0.2);
         display: flex;
         align-items: center;
         justify-content: center;
-        margin-bottom: 1.5rem;
+        margin-bottom: 1.25rem;
         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
         position: relative;
         overflow: hidden;
     }
-    .ceo-avatar-icon {
-        width: 100px;
-        height: 100px;
-        color: var(--gold-accent);
-        opacity: 0.95;
+    .ceo-avatar-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        display: block;
     }
     .ceo-avatar-badge {
         position: absolute;
         bottom: 12px;
+        z-index: 2;
         background: var(--gold-accent);
         color: #071C38;
         font-size: 0.72rem;
@@ -153,6 +158,7 @@
         padding: 0.2rem 0.75rem;
         border-radius: 9999px;
         letter-spacing: 0.05em;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     .ceo-name {
         font-size: 1.6rem;
@@ -171,6 +177,11 @@
         color: #CBD5E1;
         text-transform: uppercase;
         letter-spacing: 0.05em;
+    }
+    .ceo-content-col {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
     }
     .ceo-quote-mark {
         font-family: Georgia, serif;
@@ -318,6 +329,12 @@
             grid-template-columns: 1fr;
             gap: 2.5rem;
         }
+        .ceo-avatar-frame {
+            flex: none;
+            width: 260px;
+            height: auto;
+            aspect-ratio: 9 / 16;
+        }
         .ceo-card {
             padding: 2.5rem 1.75rem;
         }
@@ -375,12 +392,8 @@
                 <!-- CEO Portrait / Identity -->
                 <div class="ceo-portrait-col">
                     <div class="ceo-avatar-frame">
-                        <!-- Elegant Monogram & Icon for Joven Barceñas -->
-                        <svg class="ceo-avatar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="12" cy="7" r="4"></circle>
-                        </svg>
-                        <span class="ceo-avatar-badge">Founder & CEO</span>
+                        <img src="{{ asset('images/JOVEN_LI PROFILE.png') }}" alt="Joven Barceñas - Founder &amp; CEO" class="ceo-avatar-img">
+                        <span class="ceo-avatar-badge">Founder &amp; CEO</span>
                     </div>
                     <h2 class="ceo-name">Joven Barceñas</h2>
                     <div class="ceo-role">Founder & Chief Executive Officer</div>
