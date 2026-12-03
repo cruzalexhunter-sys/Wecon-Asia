@@ -281,7 +281,7 @@
                     Share your brand's story with over 180,000 monthly marketing leaders through engaging interviews, spotlight features, and newsletters that spark real conversations.
                 </p>
                 <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="MARKETECH APAC">
-                    Request Storytelling Kit &rarr;
+                    Request Media Kit &rarr;
                 </a>
             </div>
 

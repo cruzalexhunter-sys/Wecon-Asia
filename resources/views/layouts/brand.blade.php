@@ -2537,14 +2537,14 @@
         </div>
     </div>
 
-    <!-- Brand Storytelling Kit Modal (Reference: Request Nomination Kit Layout) -->
+    <!-- Media Kit Modal (Reference: Request Nomination Kit Layout) -->
     <div class="modal-overlay" id="modal-storytelling-kit" role="dialog" aria-modal="true" aria-labelledby="modal-storytelling-title">
         <div class="brand-modal-container">
             <div class="brand-modal-header">
                 <button class="modal-close-btn" aria-label="Close modal">&times;</button>
-                <span class="brand-modal-tag" id="storytelling-brand-tag">Brand Storytelling</span>
-                <h3 class="brand-modal-title" id="modal-storytelling-title">Request Storytelling &amp; Media Kit</h3>
-                <p class="brand-modal-subtitle" id="storytelling-modal-subtitle">Share your details below to receive our editorial guidelines, audience reach overview, and storytelling opportunities.</p>
+                <span class="brand-modal-tag" id="storytelling-brand-tag">Media Kit</span>
+                <h3 class="brand-modal-title" id="modal-storytelling-title">Request Media Kit</h3>
+                <p class="brand-modal-subtitle" id="storytelling-modal-subtitle">Share your details below to receive our editorial guidelines, audience reach overview, and partnership opportunities.</p>
             </div>
 
             <div class="brand-modal-body">

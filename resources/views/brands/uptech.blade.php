@@ -299,7 +299,7 @@
                     Bring your technical leaders' voices to life through engaging interviews, customer stories, and bylined insights tailored for enterprise IT readers.
                 </p>
                 <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="UpTech Media">
-                    Request Storytelling Kit &rarr;
+                    Request Media Kit &rarr;
                 </a>
             </div>
 

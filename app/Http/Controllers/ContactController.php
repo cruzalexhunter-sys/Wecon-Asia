@@ -169,14 +169,14 @@ class ContactController extends Controller
         $brand = $validated['brand_name'] ?? 'MARKETECH APAC';
         $fullName = "{$validated['first_name']} {$validated['last_name']}";
 
-        Log::info("Storytelling Kit Request ({$brand}): {$fullName} ({$validated['job_title']}, {$validated['company_name']}) <{$validated['business_email']}> [{$validated['country']} / {$validated['industry']}]");
+        Log::info("Media Kit Request ({$brand}): {$fullName} ({$validated['job_title']}, {$validated['company_name']}) <{$validated['business_email']}> [{$validated['country']} / {$validated['industry']}]");
 
         $staffEmail = env('MAIL_NOTIFICATION_ADDRESS', env('MAIL_FROM_ADDRESS', 'management@wecon.asia'));
 
         $this->notifyStaff(
             $staffEmail,
-            "New Storytelling Kit Request [{$brand}]: {$fullName} ({$validated['company_name']})",
-            "A new Brand Storytelling Kit request has been submitted on the {$brand} page:\n\n" .
+            "New Media Kit Request [{$brand}]: {$fullName} ({$validated['company_name']})",
+            "A new Media Kit request has been submitted on the {$brand} page:\n\n" .
             "Brand: {$brand}\n" .
             "Name: {$fullName}\n" .
             "Job Title: {$validated['job_title']}\n" .
@@ -190,7 +190,7 @@ class ContactController extends Controller
 
         return response()->json([
             'success' => true,
-            'message' => "Thank you! Your {$brand} Storytelling Kit request has been received. We will send it to {$validated['business_email']} shortly.",
+            'message' => "Thank you! Your {$brand} Media Kit request has been received. We will send it to {$validated['business_email']} shortly.",
         ]);
     }
 

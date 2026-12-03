@@ -310,7 +310,7 @@
                     Tell the story behind your workplace culture and people-first initiatives through engaging feature profiles, podcasts, and guest columns.
                 </p>
                 <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="HR Forward Asia">
-                    Request Storytelling Kit &rarr;
+                    Request Media Kit &rarr;
                 </a>
             </div>
 
