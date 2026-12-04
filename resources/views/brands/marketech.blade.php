@@ -106,7 +106,7 @@
                     <h3 class="briefing-card-title">Our Mission</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
-                    To democratize marketing technology knowledge, giving every stakeholder—from boutique regional agencies and SMEs to Fortune 500 CMOs—an equal voice and access to the tools shaping commerce.
+                    To democratize marketing technology knowledge, giving every stakeholder—from boutique regional agencies and Small and Medium Enterprises (SMEs) to Fortune 500 Chief Marketing Officers (CMOs)—an equal voice and access to the tools shaping commerce.
                 </p>
             </div>
 
@@ -227,8 +227,8 @@
                 <div class="offerings-slider-track">
             <!-- Offering 1: Conferences -->
             <div class="offering-card" id="conferences">
-                <span class="offering-tag">Flagship Conferences</span>
-                <h3 class="offering-title">Regional Summits &amp; Conferences</h3>
+                <span class="offering-tag">Conferences</span>
+                <h3 class="offering-title">Summits &amp; Conferences</h3>
                 <p class="offering-desc">
                     Join marketing leaders, brand builders, and innovators across APAC for energizing keynotes, practical case studies, and meaningful connections you can put straight into action.
                 </p>
@@ -239,8 +239,8 @@
 
             <!-- Offering 2: Awards Series -->
             <div class="offering-card" id="awards">
-                <span class="offering-tag">Industry Recognition</span>
-                <h3 class="offering-title">Prestigious Regional Awards</h3>
+                <span class="offering-tag">Awards</span>
+                <h3 class="offering-title">Industry Awards</h3>
                 <p class="offering-desc">
                     Celebrate the bold campaigns, standout teams, and inspiring leaders shaping marketing across Asia-Pacific—and put your own team's achievements in the spotlight.
                 </p>
@@ -251,8 +251,8 @@
 
             <!-- Offering 3: Executive Roundtables -->
             <div class="offering-card">
-                <span class="offering-tag">Executive Dialogues</span>
-                <h3 class="offering-title">Closed-Door CXO Roundtables</h3>
+                <span class="offering-tag">Roundtables</span>
+                <h3 class="offering-title">Executive Roundtables</h3>
                 <p class="offering-desc">
                     Pull up a seat at candid, invitation-only conversations where senior leaders swap real experiences, tackle shared challenges, and build trusted peer relationships.
                 </p>
@@ -263,8 +263,8 @@
 
             <!-- Offering 4: Research & Whitepapers -->
             <div class="offering-card">
-                <span class="offering-tag">Market Intelligence</span>
-                <h3 class="offering-title">Whitepapers &amp; Custom Research</h3>
+                <span class="offering-tag">Reports</span>
+                <h3 class="offering-title">Research &amp; Reports</h3>
                 <p class="offering-desc">
                     Get clear, practical benchmarks on consumer behavior and tech adoption through research reports co-created with global industry partners to guide your next move.
                 </p>
@@ -275,8 +275,8 @@
 
             <!-- Offering 5: Editorial & Sponsored Content -->
             <div class="offering-card">
-                <span class="offering-tag">Brand Storytelling</span>
-                <h3 class="offering-title">Editorial &amp; Thought Leadership</h3>
+                <span class="offering-tag">Editorial</span>
+                <h3 class="offering-title">Media &amp; Thought Leadership</h3>
                 <p class="offering-desc">
                     Share your brand's story with over 180,000 monthly marketing leaders through engaging interviews, spotlight features, and newsletters that spark real conversations.
                 </p>
@@ -288,7 +288,7 @@
             <!-- Offering 6: Sponsorship -->
             <div class="offering-card">
                 <span class="offering-tag">Sponsorship</span>
-                <h3 class="offering-title">Event &amp; Brand Sponsorship</h3>
+                <h3 class="offering-title">Event Sponsorship</h3>
                 <p class="offering-desc">
                     Put your brand front and center at our flagship summits and digital experiences—connect directly with decision-makers, showcase your solutions, and grow your regional presence.
                 </p>

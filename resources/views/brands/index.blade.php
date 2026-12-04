@@ -452,7 +452,7 @@
                             <span class="icon-accent">&#9679;</span> Current Audiences (Reference)
                         </div>
                         <p class="audience-text">
-                            Chief Technology Officers (CTOs), CIOs, CISOs, VP Engineering, IT Directors, and Enterprise Software Architects.
+                            Chief Technology Officers (CTOs), Chief Information Officers (CIOs), Chief Information Security Officers (CISOs), VP Engineering, IT Directors, and Enterprise Software Architects.
                         </p>
                         <div class="audience-metric">140,000+ monthly APAC tech leaders</div>
                     </div>
@@ -536,7 +536,7 @@
                 <div class="card-body-area">
                     <!-- Brand Description -->
                     <p class="card-short-desc">
-                        Pan-Asian human capital publication and executive community dedicated to empowering CHROs, talent strategists, recruiters, and executive management shaping the future of work.
+                        Pan-Asian human capital publication and executive community dedicated to empowering Chief Human Resources Officers (CHROs), talent strategists, recruiters, and executive management shaping the future of work.
                     </p>
 
                     <!-- Current Audiences (for future reference) -->

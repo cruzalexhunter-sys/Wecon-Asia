@@ -78,7 +78,7 @@
             </h1>
 
             <p class="brand-hero-desc">
-                HR Forward Asia is the premier publication and professional community dedicated to chief human resources officers (CHROs), talent acquisition innovators, and modern workplace architects shaping executive leadership and organizational resilience across APAC.
+                HR Forward Asia is the premier publication and professional community dedicated to Chief Human Resources Officers (CHROs), talent acquisition innovators, and modern workplace architects shaping executive leadership and organizational resilience across APAC.
             </p>
 
             <div class="brand-hero-actions">
@@ -280,7 +280,7 @@
                 <div class="offerings-slider-track">
             <!-- Offering 1: Conferences -->
             <div class="offering-card">
-                <span class="offering-tag">Conferences &amp; Summits</span>
+                <span class="offering-tag">Conferences</span>
                 <h3 class="offering-title">People &amp; Culture Summits</h3>
                 <p class="offering-desc">
                     Come together with CHROs, Chief People Officers, and talent builders across Asia for lively panels, candid fireside chats, and hands-on workshops.
@@ -290,10 +290,22 @@
                 </a>
             </div>
 
-            <!-- Offering 2: CHRO Roundtables -->
+            <!-- Offering 2: Insights -->
             <div class="offering-card">
-                <span class="offering-tag">Executive Dialogues</span>
-                <h3 class="offering-title">Closed-Door CHRO Roundtables</h3>
+                <span class="offering-tag">Insights</span>
+                <h3 class="offering-title">People Leadership Stories</h3>
+                <p class="offering-desc">
+                    Discover inspiring HR leaders, standout workplace cultures, and fresh stories shaping the future of work across Asia-Pacific.
+                </p>
+                <a href="https://hrforwardasia.com/recent-articles/" target="_blank" rel="noopener noreferrer" class="offering-cta">
+                    Explore Recent Articles &rarr;
+                </a>
+            </div>
+
+            <!-- Offering 3: CHRO Roundtables -->
+            <div class="offering-card">
+                <span class="offering-tag">Roundtables</span>
+                <h3 class="offering-title">HR Leader Roundtables</h3>
                 <p class="offering-desc">
                     Join open, confidential peer exchanges where senior HR leaders share practical ways to navigate talent retention, rewards, and organizational change.
                 </p>
@@ -302,22 +314,10 @@
                 </a>
             </div>
 
-            <!-- Offering 3: Thought Leadership -->
+            <!-- Offering 4: Whitepapers & Research (Reports) -->
             <div class="offering-card">
-                <span class="offering-tag">Thought Leadership</span>
-                <h3 class="offering-title">Executive Spotlights &amp; Interviews</h3>
-                <p class="offering-desc">
-                    Tell the story behind your workplace culture and people-first initiatives through engaging feature profiles, podcasts, and guest columns.
-                </p>
-                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="HR Forward Asia">
-                    Request Media Kit &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 4: Whitepapers & Research -->
-            <div class="offering-card">
-                <span class="offering-tag">Workplace Research</span>
-                <h3 class="offering-title">Human Capital Whitepapers</h3>
+                <span class="offering-tag">Reports</span>
+                <h3 class="offering-title">Workplace Reports</h3>
                 <p class="offering-desc">
                     Explore practical benchmarking reports on salary trends, hybrid work sentiment, employee engagement, and HR tech adoption across Asia.
                 </p>
@@ -326,27 +326,27 @@
                 </a>
             </div>
 
-            <!-- Offering 5: Sponsorship -->
+            <!-- Offering 5: Thought Leadership (Editorial) -->
+            <div class="offering-card">
+                <span class="offering-tag">Editorial</span>
+                <h3 class="offering-title">Executive Spotlights</h3>
+                <p class="offering-desc">
+                    Tell the story behind your workplace culture and people-first initiatives through engaging feature profiles, podcasts, and guest columns.
+                </p>
+                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="HR Forward Asia">
+                    Request Media Kit &rarr;
+                </a>
+            </div>
+
+            <!-- Offering 6: Sponsorship -->
             <div class="offering-card">
                 <span class="offering-tag">Sponsorship</span>
-                <h3 class="offering-title">HR Tech &amp; Event Sponsorship</h3>
+                <h3 class="offering-title">HR &amp; Event Sponsorship</h3>
                 <p class="offering-desc">
                     Connect your HR solutions and workplace brand directly with decision-making people leaders across Asia through sponsored events and showcases.
                 </p>
                 <a href="#modal-sponsor" class="offering-cta open-sponsor-modal" data-brand="HR Forward Asia">
                     Become a Sponsor &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 6: Recognition & Awards -->
-            <div class="offering-card">
-                <span class="offering-tag">Industry Insights</span>
-                <h3 class="offering-title">Excellence in People Leadership</h3>
-                <p class="offering-desc">
-                    Discover inspiring HR leaders, standout workplace cultures, and fresh stories shaping the future of work across Asia-Pacific.
-                </p>
-                <a href="https://hrforwardasia.com/recent-articles/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Explore Recent Articles &rarr;
                 </a>
             </div>
 

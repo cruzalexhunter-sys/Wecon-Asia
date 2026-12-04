@@ -70,7 +70,7 @@
             </h1>
 
             <p class="brand-hero-desc">
-                Uptech Media is a verified technology news and trade publication equipping business leaders, CTOs, CIOs, and tech innovators with actionable intelligence on enterprise AI, cybersecurity, cloud infrastructure, and fintech across Asia Pacific.
+                Uptech Media is a verified technology news and trade publication equipping business leaders, Chief Technology Officers (CTOs), Chief Information Officers (CIOs), and tech innovators with actionable intelligence on enterprise AI, cybersecurity, cloud infrastructure, and fintech across Asia Pacific.
             </p>
 
             <div class="brand-hero-actions">
@@ -255,10 +255,22 @@
                 </button>
 
                 <div class="offerings-slider-track">
-            <!-- Offering 1: Daily Intelligence -->
+            <!-- Offering 1: Executive Summits (Conferences) -->
             <div class="offering-card">
-                <span class="offering-tag">Trade Intelligence</span>
-                <h3 class="offering-title">Daily News &amp; Technology Analysis</h3>
+                <span class="offering-tag">Conferences</span>
+                <h3 class="offering-title">Tech Leadership Summits</h3>
+                <p class="offering-desc">
+                    Connect with fellow CIOs, CTOs, and tech architects across Asia-Pacific to explore real-world AI integration, cloud modernization, and cybersecurity.
+                </p>
+                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="UpTech Media">
+                    Register Your Interest &rarr;
+                </a>
+            </div>
+
+            <!-- Offering 2: Daily Intelligence (Tech News) -->
+            <div class="offering-card">
+                <span class="offering-tag">Tech News</span>
+                <h3 class="offering-title">Daily News &amp; Analysis</h3>
                 <p class="offering-desc">
                     Stay ahead of fast-moving tech shifts with clear, practical reporting on emerging innovations, product launches, funding rounds, and IT leadership moves.
                 </p>
@@ -267,22 +279,10 @@
                 </a>
             </div>
 
-            <!-- Offering 2: Executive Summits -->
-            <div class="offering-card">
-                <span class="offering-tag">Conferences &amp; Summits</span>
-                <h3 class="offering-title">Technology Leadership Summits</h3>
-                <p class="offering-desc">
-                    Connect with fellow CIOs, CTOs, CISOs, and tech architects across Asia-Pacific to explore real-world AI integration, cloud modernization, and cybersecurity.
-                </p>
-                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="UpTech Media">
-                    Register Your Interest &rarr;
-                </a>
-            </div>
-
             <!-- Offering 3: CIO Roundtables -->
             <div class="offering-card">
-                <span class="offering-tag">Closed-Door Sessions</span>
-                <h3 class="offering-title">Curated CIO &amp; CISO Roundtables</h3>
+                <span class="offering-tag">Roundtables</span>
+                <h3 class="offering-title">Tech Leader Roundtables</h3>
                 <p class="offering-desc">
                     Join focused, peer-to-peer conversations where enterprise IT leaders share candid lessons and explore practical solutions with trusted technology partners.
                 </p>
@@ -291,27 +291,27 @@
                 </a>
             </div>
 
-            <!-- Offering 4: Thought Leadership -->
+            <!-- Offering 4: Technical Whitepapers (Reports) -->
             <div class="offering-card">
-                <span class="offering-tag">B2B Content Marketing</span>
-                <h3 class="offering-title">Executive Thought Leadership</h3>
-                <p class="offering-desc">
-                    Bring your technical leaders' voices to life through engaging interviews, customer stories, and bylined insights tailored for enterprise IT readers.
-                </p>
-                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="UpTech Media">
-                    Request Media Kit &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 5: Technical Whitepapers -->
-            <div class="offering-card">
-                <span class="offering-tag">Lead Generation</span>
-                <h3 class="offering-title">Whitepapers &amp; Technical Reports</h3>
+                <span class="offering-tag">Reports</span>
+                <h3 class="offering-title">Tech Research &amp; Reports</h3>
                 <p class="offering-desc">
                     Explore data-backed industry studies and practical implementation guides designed to inform your technology roadmap and spark meaningful buyer conversations.
                 </p>
                 <a href="https://uptech-media.com/reports/" target="_blank" rel="noopener noreferrer" class="offering-cta">
                     Visit Latest Report &rarr;
+                </a>
+            </div>
+
+            <!-- Offering 5: Thought Leadership (Editorial) -->
+            <div class="offering-card">
+                <span class="offering-tag">Editorial</span>
+                <h3 class="offering-title">Thought Leadership</h3>
+                <p class="offering-desc">
+                    Bring your technical leaders' voices to life through engaging interviews, customer stories, and bylined insights tailored for enterprise IT readers.
+                </p>
+                <a href="#modal-storytelling-kit" class="offering-cta open-storytelling-modal" data-brand="UpTech Media">
+                    Request Media Kit &rarr;
                 </a>
             </div>
 
