@@ -314,19 +314,7 @@
                 </a>
             </div>
 
-            <!-- Offering 4: Whitepapers & Research (Reports) -->
-            <div class="offering-card">
-                <span class="offering-tag">Reports</span>
-                <h3 class="offering-title">Workplace Reports</h3>
-                <p class="offering-desc">
-                    Explore practical benchmarking reports on salary trends, hybrid work sentiment, employee engagement, and HR tech adoption across Asia.
-                </p>
-                <a href="https://hrforwardasia.com/reports/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Visit Latest Report &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 5: Thought Leadership (Editorial) -->
+            <!-- Offering 4: Thought Leadership (Editorial) -->
             <div class="offering-card">
                 <span class="offering-tag">Editorial</span>
                 <h3 class="offering-title">Executive Spotlights</h3>

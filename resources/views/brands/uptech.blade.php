@@ -255,43 +255,7 @@
                 </button>
 
                 <div class="offerings-slider-track">
-            <!-- Offering 1: Executive Summits (Conferences) -->
-            <div class="offering-card">
-                <span class="offering-tag">Conferences</span>
-                <h3 class="offering-title">Tech Leadership Summits</h3>
-                <p class="offering-desc">
-                    Connect with fellow CIOs, CTOs, and tech architects across Asia-Pacific to explore real-world AI integration, cloud modernization, and cybersecurity.
-                </p>
-                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="UpTech Media">
-                    Register Your Interest &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 2: Daily Intelligence (Tech News) -->
-            <div class="offering-card">
-                <span class="offering-tag">Tech News</span>
-                <h3 class="offering-title">Daily News &amp; Analysis</h3>
-                <p class="offering-desc">
-                    Stay ahead of fast-moving tech shifts with clear, practical reporting on emerging innovations, product launches, funding rounds, and IT leadership moves.
-                </p>
-                <a href="https://uptech-media.com/trending-articles/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    Explore Trending Articles &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 3: CIO Roundtables -->
-            <div class="offering-card">
-                <span class="offering-tag">Roundtables</span>
-                <h3 class="offering-title">Tech Leader Roundtables</h3>
-                <p class="offering-desc">
-                    Join focused, peer-to-peer conversations where enterprise IT leaders share candid lessons and explore practical solutions with trusted technology partners.
-                </p>
-                <a href="#modal-interest" class="offering-cta open-interest-modal" data-brand="UpTech Media">
-                    Register Your Interest &rarr;
-                </a>
-            </div>
-
-            <!-- Offering 4: Technical Whitepapers (Reports) -->
+            <!-- Offering 1: Technical Whitepapers (Reports) -->
             <div class="offering-card">
                 <span class="offering-tag">Reports</span>
                 <h3 class="offering-title">Tech Research &amp; Reports</h3>
