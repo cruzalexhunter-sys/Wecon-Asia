@@ -24,6 +24,9 @@ class ContactController extends Controller
             'details' => 'required|string|max:5000',
             'brands' => 'nullable|array',
             'brands.*' => 'string|max:100',
+            'collaborations' => 'required|array|min:1',
+            'collaborations.*' => 'string|max:120',
+            'collaborations_other' => 'nullable|string|max:250',
             'consent_agreed' => 'required|accepted',
         ]);
 
@@ -36,8 +39,19 @@ class ContactController extends Controller
         $phone = $validated['contact_number'];
         $jobTitle = $validated['job_title'] ?? 'N/A';
         $brands = !empty($validated['brands']) ? implode(', ', $validated['brands']) : 'WECON ASIA (General)';
+        $collabList = $validated['collaborations'] ?? [];
+        if (!empty($validated['collaborations_other'])) {
+            $collabList = array_map(
+                fn($c) => $c === 'Others' ? "Others ({$validated['collaborations_other']})" : $c,
+                $collabList
+            );
+            if (!in_array('Others', $validated['collaborations'] ?? [])) {
+                $collabList[] = "Others ({$validated['collaborations_other']})";
+            }
+        }
+        $collaborations = !empty($collabList) ? implode(', ', $collabList) : 'N/A';
 
-        Log::info("Contact Inquiry Received: {$firstName} {$lastName} ({$company}) <{$email}> - {$purpose} [Brands: {$brands}]");
+        Log::info("Contact Inquiry Received: {$firstName} {$lastName} ({$company}) <{$email}> - {$purpose} [Brands: {$brands}] [Collaborations: {$collaborations}]");
 
         // Automated Email Notification to Staff (if mail driver is configured)
         $staffEmail = env('MAIL_NOTIFICATION_ADDRESS', env('MAIL_FROM_ADDRESS', 'management@wecon.asia'));
@@ -52,6 +66,7 @@ class ContactController extends Controller
             "Company: {$company}\n" .
             "Job Title: {$jobTitle}\n" .
             "Interested Brand Website(s): {$brands}\n" .
+            "Collaboration Opportunities: {$collaborations}\n" .
             "Purpose: {$purpose}\n" .
             "Details: {$details}\n\n" .
             "Submitted at: " . now()->toDayDateTimeString()

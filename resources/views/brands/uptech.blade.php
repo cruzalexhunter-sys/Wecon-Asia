@@ -66,7 +66,7 @@
             </div>
 
             <h1 class="brand-hero-title">
-                Navigating Enterprise <span style="color: var(--brand-primary);">Technology & AI</span> in APAC
+                Always Moving <span style="color: var(--brand-primary);">Upwards</span> with Technology
             </h1>
 
             <p class="brand-hero-desc">

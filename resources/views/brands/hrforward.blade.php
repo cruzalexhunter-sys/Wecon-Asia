@@ -74,7 +74,7 @@
             </div>
 
             <h1 class="brand-hero-title">
-                Championing the <span style="color: var(--brand-primary);">Future of Work</span> Across Asia Pacific
+                Shaping the <span style="color: var(--brand-primary);">Future of Work</span> in Asia
             </h1>
 
             <p class="brand-hero-desc">

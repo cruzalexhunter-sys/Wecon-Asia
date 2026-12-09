@@ -66,7 +66,7 @@
             </div>
 
             <h1 class="brand-hero-title">
-                Empowering the Future of <span style="color: var(--brand-primary);">Marketing & Tech</span> Across APAC
+                Creating a <span style="color: var(--brand-primary);">well-connected marketing</span> industry in APAC
             </h1>
 
             <p class="brand-hero-desc">
@@ -94,9 +94,9 @@
 <section id="briefing" class="section-padding" style="background: #FFFFFF;">
     <div class="container">
         <div class="section-header reveal">
-            <h2 class="section-title">Bridging Asia-Pacific's Marketing Ecosystem</h2>
+            <h2 class="section-title">Where Asia Pacific's Marketing Ecosystem Connects</h2>
             <p class="section-desc">
-                From high-growth Southeast Asian startups to multinational enterprises in Singapore, Australia, and Hong Kong, MARKETECH APAC delivers the actionable insights brands need to navigate digital transformation.
+                From Southeast Asia's fastest-growing startups to the region's biggest enterprises, MARKETECH APAC gives marketers the insights, platforms, and connections to lead through digital transformation.
             </p>
         </div>
 
@@ -106,25 +106,25 @@
                     <h3 class="briefing-card-title">Our Mission</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
-                    To democratize marketing technology knowledge, giving every stakeholder—from boutique regional agencies and Small and Medium Enterprises (SMEs) to Fortune 500 Chief Marketing Officers (CMOs)—an equal voice and access to the tools shaping commerce.
+                    To make marketing knowledge accessible to everyone who shapes the industry. Boutique agencies, growing SMEs, and Fortune 500 CMOs get the same access to the ideas, people, and tools changing how brands grow in Asia Pacific.
                 </p>
             </div>
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <h3 class="briefing-card-title">Pan-Asian Reach</h3>
+                    <h3 class="briefing-card-title">Regional Reach</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
-                    Unifying regional nuance with global best practices. Our editorial team tracks consumer behavior, data privacy compliance, retail shifts, and technological disruptions across 14 key markets in Asia Pacific.
+                    Local insight with regional scale. Our editorial team covers consumer behaviour, retail and e-commerce, data privacy, and marketing technology across 14 markets, and reaches 55,000+ newsletter subscribers and 123,000 monthly readers.
                 </p>
             </div>
 
             <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 20px; padding: 2.25rem;">
                 <div class="briefing-card-header">
-                    <h3 class="briefing-card-title">Collaborative Hub</h3>
+                    <h3 class="briefing-card-title">Where the Industry Meets</h3>
                 </div>
                 <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.7; margin-top: 0.85rem;">
-                    Connecting brand executives with best-of-breed software solutions, creative agencies, and data platforms through curated summits, prestigious awards, and data-backed market intelligence.
+                    We bring brand leaders, agencies, and technology partners together through the What's NEXT in Marketing conference series, awards like the NEXT Awards and Content Marketing Asia Awards, original video series, and research like the Brand Admiration Index.
                 </p>
             </div>
         </div>

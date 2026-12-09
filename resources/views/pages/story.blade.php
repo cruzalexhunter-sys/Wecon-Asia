@@ -440,9 +440,9 @@
             <div class="timeline-item reveal">
                 <div class="timeline-dot"></div>
                 <div class="timeline-year">2020</div>
-                <h3 class="timeline-heading">Founding & Launch of MARKETECH APAC</h3>
+                <h3 class="timeline-heading">Founding &amp; Launch of MARKETECH APAC</h3>
                 <p class="timeline-body">
-                    CEO Joven Barceñas founded the initiative to bridge the communication gap in regional marketing technology. MARKETECH APAC quickly gained acclaim as the go-to independent resource for marketing executives traversing rapid digital adoption.
+                    CEO Joven Barceñas founded <strong>MARKETECH APAC</strong> to bridge the communication gap in regional marketing technology. It quickly gained acclaim as an independent resource and community for marketing executives navigating rapid digital adoption across Asia-Pacific.
                 </p>
             </div>
 
@@ -450,9 +450,9 @@
             <div class="timeline-item reveal">
                 <div class="timeline-dot"></div>
                 <div class="timeline-year">2022</div>
-                <h3 class="timeline-heading">Scaling Regional Summits & Flagship Awards</h3>
+                <h3 class="timeline-heading">Scaling Regional Summits &amp; Flagship Awards</h3>
                 <p class="timeline-body">
-                    Expanded from digital publishing into premier conference series and prestigious industry awards, honoring top campaigns, tech innovators, and women leaders across Singapore, the Philippines, Malaysia, and Hong Kong.
+                    Expanded from digital publishing into live conferences and recognition programs—launching flagship series including <strong>What&rsquo;s NEXT in Marketing</strong>, the <strong>Retail &amp; E-Commerce Innovation Conference</strong>, <strong>Digital Experience Asia</strong>, and the <strong>Empowered Women</strong> leadership spotlights across Singapore, the Philippines, Malaysia, and Hong Kong.
                 </p>
             </div>
 
@@ -460,19 +460,29 @@
             <div class="timeline-item reveal">
                 <div class="timeline-dot"></div>
                 <div class="timeline-year">2024</div>
-                <h3 class="timeline-heading">WECON ASIA Media Group & Ecosystem Expansion</h3>
+                <h3 class="timeline-heading">WECON ASIA Media Group &amp; Ecosystem Expansion</h3>
                 <p class="timeline-body">
-                    Formally structured as WECON ASIA Media Group, Inc. to house a multi-brand ecosystem. Launched <strong>UpTech Media</strong> to serve the enterprise tech sector and <strong>HR Forward Asia</strong> to empower workplace culture and leadership.
+                    Formally structured as <strong>WECON ASIA Media Group, Inc.</strong> to house a multi-brand ecosystem—launching <strong>UpTech Media</strong> for the enterprise tech sector and <strong>HR Forward Asia</strong> for workplace culture and leadership. Scaled <strong>What&rsquo;s NEXT in Marketing</strong> into Indonesia and Malaysia alongside the <strong>NEXT Awards</strong> and <strong>Empowered Women Awards</strong> franchises.
+                </p>
+            </div>
+
+            <!-- 2026 -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">2026</div>
+                <h3 class="timeline-heading">Multi-Market Growth &amp; Inaugural APAC Awards</h3>
+                <p class="timeline-body">
+                    Marked a milestone year across Asia-Pacific with the launch of the inaugural <strong>Content Marketing Awards Asia Pacific (CMAA) 2026</strong> and <strong>Advertising Awards Asia Pacific (AAA) 2026</strong> in Singapore, the 2nd edition of the <strong>NEXT Awards Asia-Pacific</strong>, and the expanded <strong>Empowered Women Awards 2026</strong>—alongside <strong>What&rsquo;s NEXT in Marketing</strong> and the <strong>Retail &amp; E-Commerce Innovation Marketing &amp; Tech Summit</strong> across Singapore, the Philippines, Indonesia, Malaysia, Hong Kong, and Thailand.
                 </p>
             </div>
 
             <!-- Present & Future -->
             <div class="timeline-item reveal">
                 <div class="timeline-dot"></div>
-                <div class="timeline-year" style="color: var(--gold-accent);">Today & Beyond</div>
-                <h3 class="timeline-heading">Pan-Asian Convergence & Executive Communities</h3>
+                <div class="timeline-year" style="color: var(--gold-accent);">Today &amp; Beyond</div>
+                <h3 class="timeline-heading">Pan-Asian Convergence &amp; Executive Communities</h3>
                 <p class="timeline-body">
-                    Continuing to build cross-border partnerships, executive roundtables, and multimedia intelligence that empower thousands of enterprise leaders across the Asia-Pacific region.
+                    Continuing to build cross-border partnerships, executive roundtables, original video series, and benchmark research such as the <strong>Brand Admiration Index</strong>—empowering thousands of enterprise leaders across the Asia-Pacific region.
                 </p>
             </div>
         </div>
