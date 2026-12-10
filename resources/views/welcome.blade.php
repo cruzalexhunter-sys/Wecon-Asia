@@ -3943,19 +3943,19 @@
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Editorial:</span>
-                        <a href="mailto:{{ $sections['contact']['email_editorial'] ?? 'editorial@wecon.asia' }}" class="dept-email">{{ $sections['contact']['email_editorial'] ?? 'editorial@wecon.asia' }}</a>
+                        <a href="mailto:{{ $sections['contact']['email_editorial'] ?? 'editorial@weconasiamedia.com' }}" class="dept-email">{{ $sections['contact']['email_editorial'] ?? 'editorial@weconasiamedia.com' }}</a>
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Sales:</span>
-                        <a href="mailto:{{ $sections['contact']['email_sales'] ?? 'sales@wecon.asia' }}" class="dept-email">{{ $sections['contact']['email_sales'] ?? 'sales@wecon.asia' }}</a>
+                        <a href="mailto:{{ $sections['contact']['email_sales'] ?? 'sales@weconasiamedia.com' }}" class="dept-email">{{ $sections['contact']['email_sales'] ?? 'sales@weconasiamedia.com' }}</a>
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Subscription:</span>
-                        <a href="mailto:{{ $sections['contact']['email_subscription'] ?? 'subscription@wecon.asia' }}" class="dept-email">{{ $sections['contact']['email_subscription'] ?? 'subscription@wecon.asia' }}</a>
+                        <a href="mailto:{{ $sections['contact']['email_subscription'] ?? 'subscription@weconasiamedia.com' }}" class="dept-email">{{ $sections['contact']['email_subscription'] ?? 'subscription@weconasiamedia.com' }}</a>
                     </div>
                     <div class="contact-email-dept">
                         <span class="dept-label">Others:</span>
-                        <a href="mailto:{{ $sections['contact']['email_others'] ?? 'management@wecon.asia' }}" class="dept-email">{{ $sections['contact']['email_others'] ?? 'management@wecon.asia' }}</a>
+                        <a href="mailto:{{ $sections['contact']['email_others'] ?? 'management@weconasiamedia.com' }}" class="dept-email">{{ $sections['contact']['email_others'] ?? 'management@weconasiamedia.com' }}</a>
                     </div>
                 </div>
             </div>

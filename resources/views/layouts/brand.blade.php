@@ -2368,19 +2368,19 @@
                         </div>
                         <div class="contact-email-dept">
                             <span class="dept-label">Editorial:</span>
-                            <a href="mailto:editorial@wecon.asia" class="dept-email">editorial@wecon.asia</a>
+                            <a href="mailto:editorial@weconasiamedia.com" class="dept-email">editorial@weconasiamedia.com</a>
                         </div>
                         <div class="contact-email-dept">
                             <span class="dept-label">Sales:</span>
-                            <a href="mailto:sales@wecon.asia" class="dept-email">sales@wecon.asia</a>
+                            <a href="mailto:sales@weconasiamedia.com" class="dept-email">sales@weconasiamedia.com</a>
                         </div>
                         <div class="contact-email-dept">
                             <span class="dept-label">Subscription:</span>
-                            <a href="mailto:subscription@wecon.asia" class="dept-email">subscription@wecon.asia</a>
+                            <a href="mailto:subscription@weconasiamedia.com" class="dept-email">subscription@weconasiamedia.com</a>
                         </div>
                         <div class="contact-email-dept">
                             <span class="dept-label">Others:</span>
-                            <a href="mailto:management@wecon.asia" class="dept-email">management@wecon.asia</a>
+                            <a href="mailto:management@weconasiamedia.com" class="dept-email">management@weconasiamedia.com</a>
                         </div>
                     </div>
                 </div>

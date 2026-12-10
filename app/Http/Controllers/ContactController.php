@@ -36,7 +36,7 @@ class ContactController extends Controller
                 'tagline' => 'Enterprise Technology, AI, Cybersecurity, Cloud & Fintech',
                 'url' => 'https://uptech-media.com/subscribe/',
                 'color' => '#0D9488',
-                'email' => 'subscription@wecon.asia',
+                'email' => 'subscription@weconasiamedia.com',
                 'logo' => 'images/uptech-logo.png',
             ],
             'HR Forward Asia' => [
@@ -44,7 +44,7 @@ class ContactController extends Controller
                 'tagline' => 'Human Resources, People Leadership & the Future of Work in Asia',
                 'url' => 'https://hrforwardasia.com/subscribe/',
                 'color' => '#C06C44',
-                'email' => 'subscription@wecon.asia',
+                'email' => 'subscription@weconasiamedia.com',
                 'logo' => 'images/hrforward-logo.png',
             ],
         ];
@@ -175,7 +175,7 @@ class ContactController extends Controller
         }
         $collaborations = !empty($collabList) ? implode(', ', $collabList) : 'N/A';
         $submittedAt = now()->timezone(config('app.timezone', 'Asia/Manila'))->format('D, M j, Y g:i A T');
-        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@wecon.asia');
+        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@weconasiamedia.com');
         $adminEmail = $this->adminReceiverEmail();
 
         try {
@@ -287,12 +287,12 @@ class ContactController extends Controller
         } else {
             $userSubject = 'WECON ASIA Newsletter Subscription';
             $userFromName = 'WECON ASIA';
-            $replyToEmail = env('MAIL_SUBSCRIPTION_ADDRESS', 'subscription@wecon.asia');
+            $replyToEmail = env('MAIL_SUBSCRIPTION_ADDRESS', 'subscription@weconasiamedia.com');
         }
 
         $formTitle = 'WECON ASIA Newsletter Subscription';
         $submittedAt = now()->timezone(config('app.timezone', 'Asia/Manila'))->format('D, M j, Y g:i A T');
-        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@wecon.asia');
+        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@weconasiamedia.com');
 
         try {
             DB::table('newsletter_subscribers')->updateOrInsert(
@@ -382,7 +382,7 @@ class ContactController extends Controller
         $interestsList = $this->formatInterestAreas($validated['interests'] ?? []);
         $commentMessage = $validated['message'];
         $submittedAt = now()->timezone(config('app.timezone', 'Asia/Manila'))->format('D, M j, Y g:i A T');
-        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@wecon.asia');
+        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@weconasiamedia.com');
         $adminEmail = $this->adminReceiverEmail();
         $formTitle = "Let's Stay Connected / Register Your Interest";
         $signatureTeam = "{$displayBrand} Team";
@@ -491,7 +491,7 @@ class ContactController extends Controller
         $fullName = "{$firstName} {$lastName}";
         $businessEmail = $validated['business_email'];
         $submittedAt = now()->timezone(config('app.timezone', 'Asia/Manila'))->format('D, M j, Y g:i A T');
-        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@wecon.asia');
+        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@weconasiamedia.com');
         $adminEmail = $this->adminReceiverEmail();
 
         try {
@@ -588,7 +588,7 @@ class ContactController extends Controller
         $fullName = "{$firstName} {$lastName}";
         $businessEmail = $validated['business_email'];
         $submittedAt = now()->timezone(config('app.timezone', 'Asia/Manila'))->format('D, M j, Y g:i A T');
-        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@wecon.asia');
+        $smtpFromAddress = env('MAIL_FROM_ADDRESS', 'noreply@weconasiamedia.com');
         $adminEmail = $this->adminReceiverEmail();
 
         try {
