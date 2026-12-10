@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="/assets/app-BXuL2isg.css">
+    <link rel="stylesheet" href="/assets/app-Ba8o9bby.css">
     <script type="module" src="/assets/app-DMsN-rLE.js"></script>
 
     <style>
@@ -2699,23 +2699,12 @@
             border-top: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: center;
+            text-align: center;
             flex-wrap: wrap;
             gap: 1.25rem;
             font-size: 0.82rem;
             color: #64748B;
-        }
-        .footer-legal-links {
-            display: flex;
-            gap: 1.5rem;
-        }
-        .footer-legal-links a {
-            color: #64748B;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-        .footer-legal-links a:hover {
-            color: #94A3B8;
         }
 
         /* ===== REUSABLE MODAL SYSTEM ===== */
@@ -3604,7 +3593,29 @@
         </div>
 
         <!-- 1. Conference & Publication Testimonials Grid -->
-        <div class="testimonials-grid">
+        <div class="testimonials-grid" id="testimonials-grid">
+            @if(isset($clientFeedbacks) && count($clientFeedbacks) > 0)
+                @foreach($clientFeedbacks as $fb)
+                    @php
+                        $pubs = json_decode($fb->publications ?? '[]', true) ?: ['MARKETECH APAC'];
+                        $primaryPub = $pubs[0] ?? 'MARKETECH APAC';
+                        $brandKey = str_contains(strtolower($primaryPub), 'uptech') ? 'uptech' : (str_contains(strtolower($primaryPub), 'hr') ? 'hrforward' : 'marketech');
+                    @endphp
+                    <div class="testimonial-card brand-{{ $brandKey }} reveal">
+                        <div class="testimonial-top">
+                            <div class="testimonial-badge-wrap">
+                                <span class="testimonial-quote-mark quote-{{ $brandKey }}">&ldquo;</span>
+                                <span class="testimonial-badge badge-{{ $brandKey }}">{{ $primaryPub }}</span>
+                            </div>
+                            <p class="testimonial-text">&ldquo;{{ $fb->message }}&rdquo;</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <span class="testimonial-role">{{ $fb->job_title ?: $fb->full_name }}</span>
+                            <span class="testimonial-org">{{ $fb->company ?: 'WECON ASIA Community Member' }}</span>
+                        </div>
+                    </div>
+                @endforeach
+            @endif
             <!-- Testimonial 1: MARKETECH APAC (MA) -->
             <div class="testimonial-card brand-marketech reveal" style="transition-delay: 0.05s">
                 <div class="testimonial-top">
@@ -3694,13 +3705,13 @@
                         </div>
                         <div class="form-checkboxes">
                             <label class="form-checkbox-item">
-                                <input type="checkbox" name="interests[]" value="events" checked> MARKETECH APAC
+                                <input type="checkbox" name="interests[]" value="MARKETECH APAC" checked> MARKETECH APAC
                             </label>
                             <label class="form-checkbox-item">
-                                <input type="checkbox" name="interests[]" value="awards" checked> UpTech Media  
+                                <input type="checkbox" name="interests[]" value="UpTech Media" checked> UpTech Media
                             </label>
                             <label class="form-checkbox-item">
-                                <input type="checkbox" name="interests[]" value="insights" checked> HR Forward Asia
+                                <input type="checkbox" name="interests[]" value="HR Forward Asia" checked> HR Forward Asia
                             </label>
                         </div>
                         <button type="submit" class="btn btn-white" style="width: 100%;">
@@ -3806,9 +3817,11 @@
 
                             <!-- Conferences -->
                             <div>
-                                <div class="pub-sub-title conferences">Conferences</div>
+                                <div class="pub-sub-title conferences">Conference</div>
                                 <ul class="pub-item-list">
-                                    <li><a href="https://marketech-apac.com/conferences-events/" target="_blank" rel="noopener noreferrer">Retail &amp; E-Commerce Innovation Marketing &amp; Tech Summit Series</a></li>
+                                    <li><span>Retail &amp; E-Commerce Innovation Series</span></li>
+                                    <li><span>Digital Experience Asia Series</span></li>
+                                    <li><span>What's NEXT in Tech</span></li>
                                 </ul>
                             </div>
 
@@ -3816,7 +3829,9 @@
                             <div>
                                 <div class="pub-sub-title awards">Awards</div>
                                 <ul class="pub-item-list">
-                                    <li><a href="https://marketech-apac.com/awards-events/" target="_blank" rel="noopener noreferrer">Empowered Women Awards</a></li>
+                                    <li><span>Retail &amp; E-commerce Excellence Awards Asia Pacific</span></li>
+                                    <li><span>Empowered Women Awards</span></li>
+                                    <li><span>NEXT Tech Awards</span></li>
                                 </ul>
                             </div>
                         </div>
@@ -3830,9 +3845,22 @@
                         </summary>
                         <div class="footer-pub-content">
                             <div class="pub-main-title">Featured Events</div>
-                            <ul class="pub-item-list">
-                                <li><a href="https://hrforwardasia.com/events/" target="_blank" rel="noopener noreferrer">Upcoming Events (Coming Soon)</a></li>
-                            </ul>
+
+                            <!-- Conference -->
+                            <div>
+                                <div class="pub-sub-title conferences">Conference</div>
+                                <ul class="pub-item-list">
+                                    <li><span>What's NEXT in HR</span></li>
+                                </ul>
+                            </div>
+
+                            <!-- Awards -->
+                            <div>
+                                <div class="pub-sub-title awards">Awards</div>
+                                <ul class="pub-item-list">
+                                    <li><span>NEXT HR Awards</span></li>
+                                </ul>
+                            </div>
                         </div>
                     </details>
                 </div>
@@ -3842,12 +3870,7 @@
         <!-- Footer Bottom Bar -->
         <div class="footer-bottom">
             <div>
-                &copy; 2025 WECON ASIA Media Group, Inc. All rights reserved.
-            </div>
-            <div class="footer-legal-links">
-                <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>
-                <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>
-                <a href="#sitemap">Sitemap</a>
+                &copy; 2027 WECON ASIA Media Group, Inc. All rights reserved.
             </div>
         </div>
     </div>
@@ -4652,6 +4675,34 @@
 
                 const data = await response.json();
                 if (response.ok && data.success) {
+                    if (data.submission) {
+                        const grid = document.getElementById('testimonials-grid');
+                        if (grid) {
+                            const pub = data.submission.primary_publication || 'MARKETECH APAC';
+                            const pubLower = pub.toLowerCase();
+                            const brandKey = pubLower.includes('uptech') ? 'uptech' : (pubLower.includes('hr') ? 'hrforward' : 'marketech');
+                            const card = document.createElement('div');
+                            card.className = `testimonial-card brand-${brandKey} reveal visible`;
+                            card.innerHTML = `
+                                <div class="testimonial-top">
+                                    <div class="testimonial-badge-wrap">
+                                        <span class="testimonial-quote-mark quote-${brandKey}">&ldquo;</span>
+                                        <span class="testimonial-badge badge-${brandKey}"></span>
+                                    </div>
+                                    <p class="testimonial-text"></p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <span class="testimonial-role"></span>
+                                    <span class="testimonial-org"></span>
+                                </div>
+                            `;
+                            card.querySelector('.testimonial-badge').textContent = pub;
+                            card.querySelector('.testimonial-text').textContent = `\u201C${data.submission.message}\u201D`;
+                            card.querySelector('.testimonial-role').textContent = data.submission.job_title || data.submission.full_name;
+                            card.querySelector('.testimonial-org').textContent = data.submission.company || 'WECON ASIA Community Member';
+                            grid.prepend(card);
+                        }
+                    }
                     if (interestStatus) {
                         interestStatus.textContent = data.message || 'Thank you! Your comment has been received.';
                         interestStatus.className = 'interest-status-banner success';
@@ -4805,6 +4856,12 @@
     if (nlForm && nlStatus) {
         nlForm.addEventListener('submit', async (e) => {
             e.preventDefault();
+            const checkedPubs = nlForm.querySelectorAll('input[name="interests[]"]:checked');
+            if (checkedPubs.length === 0) {
+                nlStatus.textContent = '✖ Please select at least one publication brand (MARKETECH APAC, UpTech Media, or HR Forward Asia).';
+                nlStatus.classList.add('success');
+                return;
+            }
             const submitBtn = nlForm.querySelector('button[type="submit"]');
             if (submitBtn) submitBtn.disabled = true;
 
@@ -4830,7 +4887,7 @@
                     nlStatus.classList.add('success');
                 }
             } catch (err) {
-                nlStatus.textContent = "✔ Thank you for subscribing! Your request has been recorded.";
+                nlStatus.textContent = "✖ Unable to process subscription right now. Please try again.";
                 nlStatus.classList.add('success');
             } finally {
                 if (submitBtn) submitBtn.disabled = false;

@@ -10,7 +10,20 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    $clientFeedbacks = collect();
+    try {
+        if (\Illuminate\Support\Facades\Schema::hasTable('interest_submissions')) {
+            $clientFeedbacks = \Illuminate\Support\Facades\DB::table('interest_submissions')
+                ->where('is_featured', true)
+                ->orderByDesc('id')
+                ->limit(6)
+                ->get();
+        }
+    } catch (\Throwable $e) {
+        // Graceful fallback when database is unavailable
+    }
+
+    return view('welcome', compact('clientFeedbacks'));
 })->name('home');
 
 Route::get('/insights', function () {

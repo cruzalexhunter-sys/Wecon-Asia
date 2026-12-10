@@ -447,28 +447,28 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 2.5rem 1.5rem;
+            padding: 1.5rem 1rem;
             background: transparent;
         }
         .brand-hero-logo-wrap::before {
             content: '';
             position: absolute;
-            width: 320px;
-            height: 320px;
+            width: 420px;
+            height: 420px;
             border-radius: 50%;
             background: radial-gradient(circle, var(--brand-glow, rgba(18, 97, 181, 0.22)) 0%, transparent 70%);
             z-index: 0;
             pointer-events: none;
-            filter: blur(16px);
+            filter: blur(18px);
         }
         .brand-hero-floating-logo,
         .brand-hero-floating-icon {
             position: relative;
             z-index: 1;
-            max-width: 280px;
+            max-width: 400px;
             width: 100%;
             height: auto;
-            max-height: 280px;
+            max-height: 400px;
             object-fit: contain;
             display: block;
             background: transparent;
@@ -1323,22 +1323,13 @@
             border-top: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: center;
+            text-align: center;
             font-size: 0.84rem;
             color: #64748B;
             flex-wrap: wrap;
             gap: 1rem;
         }
-        .footer-legal-links {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-        }
-        .footer-legal-links a {
-            color: #64748B;
-            text-decoration: none;
-        }
-        .footer-legal-links a:hover { color: #FFFFFF; }
 
         /* ===== RESPONSIVE MEDIA QUERIES ===== */
         @media (max-width: 1024px) {
@@ -1391,8 +1382,8 @@
 
             .brand-hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
             .brand-hero-logo-wrap { padding: 1.5rem 0; }
-            .brand-hero-logo-wrap::before { width: 220px; height: 220px; }
-            .brand-hero-floating-logo, .brand-hero-floating-icon { max-width: 200px; max-height: 200px; margin: 0 auto; }
+            .brand-hero-logo-wrap::before { width: 290px; height: 290px; }
+            .brand-hero-floating-logo, .brand-hero-floating-icon { max-width: 260px; max-height: 260px; margin: 0 auto; }
             .sister-grid { grid-template-columns: 1fr; }
             .offerings-grid { grid-template-columns: 1fr; }
             .articles-grid { grid-template-columns: 1fr; }
@@ -1404,7 +1395,7 @@
             .brand-hero-stats { grid-template-columns: 1fr; gap: 1rem; }
             .hub-banner { padding: 2.25rem 1.75rem; }
             .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
-            .footer-bottom { flex-direction: column; align-items: flex-start; }
+            .footer-bottom { flex-direction: column; align-items: center; justify-content: center; text-align: center; }
         }
 
         /* ===== CONTACT TEAM POPUP MODAL ===== */
@@ -2250,11 +2241,13 @@
                             <div class="footer-pub-content">
                                 <div class="pub-main-title">Featured Events</div>
 
-                                <!-- Conferences -->
+                                <!-- Conference -->
                                 <div>
-                                    <div class="pub-sub-title conferences">Conferences</div>
+                                    <div class="pub-sub-title conferences">Conference</div>
                                     <ul class="pub-item-list">
-                                        <li><a href="https://marketech-apac.com/conferences-events/" target="_blank" rel="noopener noreferrer">Retail &amp; E-Commerce Innovation Marketing &amp; Tech Summit Series</a></li>
+                                        <li><span>Retail &amp; E-Commerce Innovation Series</span></li>
+                                        <li><span>Digital Experience Asia Series</span></li>
+                                        <li><span>What's NEXT in Tech</span></li>
                                     </ul>
                                 </div>
 
@@ -2262,7 +2255,9 @@
                                 <div>
                                     <div class="pub-sub-title awards">Awards</div>
                                     <ul class="pub-item-list">
-                                        <li><a href="https://marketech-apac.com/awards-events/" target="_blank" rel="noopener noreferrer">Empowered Women Awards</a></li>
+                                        <li><span>Retail &amp; E-commerce Excellence Awards Asia Pacific</span></li>
+                                        <li><span>Empowered Women Awards</span></li>
+                                        <li><span>NEXT Tech Awards</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -2276,9 +2271,22 @@
                             </summary>
                             <div class="footer-pub-content">
                                 <div class="pub-main-title">Featured Events</div>
-                                <ul class="pub-item-list">
-                                    <li><a href="https://hrforwardasia.com/events/" target="_blank" rel="noopener noreferrer">Upcoming Events (Coming Soon)</a></li>
-                                </ul>
+
+                                <!-- Conference -->
+                                <div>
+                                    <div class="pub-sub-title conferences">Conference</div>
+                                    <ul class="pub-item-list">
+                                        <li><span>What's NEXT in HR</span></li>
+                                    </ul>
+                                </div>
+
+                                <!-- Awards -->
+                                <div>
+                                    <div class="pub-sub-title awards">Awards</div>
+                                    <ul class="pub-item-list">
+                                        <li><span>NEXT HR Awards</span></li>
+                                    </ul>
+                                </div>
                             </div>
                         </details>
                     </div>
@@ -2288,12 +2296,7 @@
             <!-- Footer Bottom Bar -->
             <div class="footer-bottom">
                 <div>
-                    &copy; 2025 WECON ASIA Media Group, Inc. All rights reserved.
-                </div>
-                <div class="footer-legal-links">
-                    <a href="#privacy" onclick="alert('Privacy Policy: WECON ASIA adheres strictly to international data privacy regulations including GDPR and regional personal data protection acts.'); return false;">Privacy Policy</a>
-                    <a href="#terms" onclick="alert('Terms & Conditions: Content published across WECON ASIA channels is protected by copyright and intellectual property treaties.'); return false;">Terms & Conditions</a>
-                    <a href="#sitemap">Sitemap</a>
+                    &copy; 2027 WECON ASIA Media Group, Inc. All rights reserved.
                 </div>
             </div>
         </div>
