@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="/assets/app-Ba8o9bby.css">
+    <link rel="stylesheet" href="/assets/app-CMSud7nc.css">
     <script type="module" src="/assets/app-DMsN-rLE.js"></script>
 
     <style>
@@ -3594,28 +3594,6 @@
 
         <!-- 1. Conference & Publication Testimonials Grid -->
         <div class="testimonials-grid" id="testimonials-grid">
-            @if(isset($clientFeedbacks) && count($clientFeedbacks) > 0)
-                @foreach($clientFeedbacks as $fb)
-                    @php
-                        $pubs = json_decode($fb->publications ?? '[]', true) ?: ['MARKETECH APAC'];
-                        $primaryPub = $pubs[0] ?? 'MARKETECH APAC';
-                        $brandKey = str_contains(strtolower($primaryPub), 'uptech') ? 'uptech' : (str_contains(strtolower($primaryPub), 'hr') ? 'hrforward' : 'marketech');
-                    @endphp
-                    <div class="testimonial-card brand-{{ $brandKey }} reveal">
-                        <div class="testimonial-top">
-                            <div class="testimonial-badge-wrap">
-                                <span class="testimonial-quote-mark quote-{{ $brandKey }}">&ldquo;</span>
-                                <span class="testimonial-badge badge-{{ $brandKey }}">{{ $primaryPub }}</span>
-                            </div>
-                            <p class="testimonial-text">&ldquo;{{ $fb->message }}&rdquo;</p>
-                        </div>
-                        <div class="testimonial-author">
-                            <span class="testimonial-role">{{ $fb->job_title ?: $fb->full_name }}</span>
-                            <span class="testimonial-org">{{ $fb->company ?: 'WECON ASIA Community Member' }}</span>
-                        </div>
-                    </div>
-                @endforeach
-            @endif
             <!-- Testimonial 1: MARKETECH APAC (MA) -->
             <div class="testimonial-card brand-marketech reveal" style="transition-delay: 0.05s">
                 <div class="testimonial-top">

@@ -164,6 +164,7 @@ const careersStaticBlock = `
                     </div>
                 </div>`;
 homeHtml = homeHtml.replace(/@php[\s\S]*?\$careersList[\s\S]*?@endphp\s*@foreach\(\$careersList\s+as\s+\$job\)[\s\S]*?@endforeach/, careersStaticBlock.trim());
+homeHtml = homeHtml.replace(/[ \t]*@if\s*\(\s*isset\(\$clientFeedbacks\)[\s\S]*?@endforeach\s*@endif[ \t]*\r?\n?/, '');
 homeHtml = cleanBladeSyntax(homeHtml);
 
 fs.writeFileSync(path.join(distDir, 'index.html'), homeHtml, 'utf8');
