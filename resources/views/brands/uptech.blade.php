@@ -255,7 +255,27 @@
                 </button>
 
                 <div class="offerings-slider-track">
-            <!-- Offering 1: Technical Whitepapers (Reports) -->
+            <!-- Offering 1: Conferences -->
+            <div class="offering-card" id="conferences">
+                <span class="offering-tag">Conferences</span>
+                <h3 class="offering-title">Summits &amp; Conferences</h3>
+                <p class="offering-desc">
+                    Join enterprise tech leaders, digital architects, and innovators across APAC for energizing keynotes, practical case studies, and meaningful connections you can put straight into action.
+                </p>
+                <span class="offering-cta offering-cta-static">Coming Soon</span>
+            </div>
+
+            <!-- Offering 2: Awards -->
+            <div class="offering-card" id="awards">
+                <span class="offering-tag">Awards</span>
+                <h3 class="offering-title">Industry Awards</h3>
+                <p class="offering-desc">
+                    Celebrate the bold technology transformations, standout tech teams, and inspiring leaders shaping digital excellence across Asia-Pacific&mdash;and put your own achievements in the spotlight.
+                </p>
+                <span class="offering-cta offering-cta-static">Coming Soon</span>
+            </div>
+
+            <!-- Offering 3: Technical Whitepapers (Reports) -->
             <div class="offering-card">
                 <span class="offering-tag">Reports</span>
                 <h3 class="offering-title">Tech Research &amp; Reports</h3>

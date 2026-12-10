@@ -866,6 +866,10 @@
         .offering-card:hover .offering-cta {
             gap: 0.65rem;
         }
+        .offering-cta-static {
+            cursor: default;
+            pointer-events: none;
+        }
 
         /* ===== OFFICIAL LANDING PAGE HUB SECTION ===== */
         .hub-banner {

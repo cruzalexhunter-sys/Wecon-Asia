@@ -279,18 +279,26 @@
 
                 <div class="offerings-slider-track">
             <!-- Offering 1: Conferences -->
-            <div class="offering-card">
+            <div class="offering-card" id="conferences">
                 <span class="offering-tag">Conferences</span>
-                <h3 class="offering-title">People &amp; Culture Summits</h3>
+                <h3 class="offering-title">Summits &amp; Conferences</h3>
                 <p class="offering-desc">
                     Come together with CHROs, Chief People Officers, and talent builders across Asia for lively panels, candid fireside chats, and hands-on workshops.
                 </p>
-                <a href="https://hrforwardasia.com/events/" target="_blank" rel="noopener noreferrer" class="offering-cta">
-                    View Upcoming Events &rarr;
-                </a>
+                <span class="offering-cta offering-cta-static">Coming Soon</span>
             </div>
 
-            <!-- Offering 2: Insights -->
+            <!-- Offering 2: Awards -->
+            <div class="offering-card" id="awards">
+                <span class="offering-tag">Awards</span>
+                <h3 class="offering-title">Industry Awards</h3>
+                <p class="offering-desc">
+                    Celebrate the pioneering HR leaders, standout people teams, and forward-thinking workplace initiatives shaping Asia-Pacific&mdash;and put your organization&rsquo;s impact in the spotlight.
+                </p>
+                <span class="offering-cta offering-cta-static">Coming Soon</span>
+            </div>
+
+            <!-- Offering 3: Insights -->
             <div class="offering-card">
                 <span class="offering-tag">Insights</span>
                 <h3 class="offering-title">People Leadership Stories</h3>
